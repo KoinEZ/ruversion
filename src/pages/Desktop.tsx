@@ -54,7 +54,7 @@ export default function Desktop({ onOpen, onInfo }: PageProps) {
   return <div className="desktop-page desktop-blueprint">
     <header className="desktop-menubar"><a className="desktop-system-logo" href="./"><span>✳</span>ПереводыОС<sup>761</sup></a><nav><button onClick={openArchive}>Архив</button><button onClick={() => onInfo('help')}>Справка</button><button onClick={() => onInfo('about')}>О системе</button></nav><div className="desktop-menu-right"><span><i />В сети</span><span className="desktop-language">RU</span><Volume2 size={15} /><time>{clock.toLocaleTimeString('ru', { hour: '2-digit', minute: '2-digit' })}</time></div></header>
     <main className="desktop-workspace"><div className="desktop-wallpaper" aria-hidden="true"><div className="desktop-wallpaper-sun" /><div className="desktop-wallpaper-grid" /><div className="desktop-wallpaper-type">LOCAL<br /><em>FILES / RU</em></div><div className="desktop-wallpaper-label">BLUEPRINT / LANGUAGE ENGINEERING DEPT.<br />VERSION 761 / LANGUAGE: RUSSIAN</div></div>
-      <div className="desktop-shortcuts"><button onClick={openArchive}><PixelFolder /><span>Мои переводы</span></button><button onClick={() => onInfo('help')}><span className="desktop-shortcut-art"><BookOpen size={38} strokeWidth={1.3} /></span><span>Прочти меня.txt</span></button><a href="https://github.com/KoinEZ" target="_blank" rel="noreferrer"><span className="desktop-shortcut-art globe-shortcut"><Globe2 size={42} strokeWidth={1.3} /><ArrowUpRight size={16} /></span><span>Интернет</span></a><a href="https://boosty.to/koinez" target="_blank" rel="noreferrer"><span className="desktop-shortcut-art support-shortcut"><HandCoins size={38} strokeWidth={1.4} /></span><span>Поддержать</span></a></div>
+      <div className="desktop-shortcuts"><button onClick={openArchive}><PixelFolder /><span>Мои переводы</span></button><button onClick={() => onInfo('help')}><span className="desktop-shortcut-art"><BookOpen size={38} strokeWidth={1.3} /></span><span>Справка</span></button><a href="https://github.com/KoinEZ" target="_blank" rel="noreferrer"><span className="desktop-shortcut-art globe-shortcut"><Globe2 size={42} strokeWidth={1.3} /><ArrowUpRight size={16} /></span><span>Интернет</span></a><a href="https://boosty.to/koinez" target="_blank" rel="noreferrer"><span className="desktop-shortcut-art support-shortcut"><HandCoins size={38} strokeWidth={1.4} /></span><span>Поддержать</span></a></div>
       {showWelcome && <section
         className="retro-window welcome-window"
         style={{ ...welcomeDrag.style, zIndex: activeWindow === 'welcome' ? 7 : 4 }}
@@ -69,7 +69,7 @@ export default function Desktop({ onOpen, onInfo }: PageProps) {
           <div className="welcome-disk"><HardDrive size={42} strokeWidth={1.5} /><span>РУ</span></div>
           <p className="welcome-kicker">НЕЗАВИСИМАЯ ЛОКАЛИЗАЦИЯ</p>
           <h1>Игры.<br />На вашем<br /><em>языке.</em></h1>
-          <p>Русификаторы для инди-игр.<br />Файлы, версии и инструкции.</p>
+          <p>Перевожу инди-игры на русский.<br />Делюсь файлами и инструкциями.</p>
           <button className="retro-button welcome-open" onClick={openArchive}><PixelFolder small />Открыть архив<CornerDownLeft size={15} /></button>
           <div className="welcome-stats"><span>{games.length} игр</span><span>100% бесплатно</span><span>EN → RU</span></div>
         </div>
@@ -88,7 +88,7 @@ export default function Desktop({ onOpen, onInfo }: PageProps) {
             <button aria-label="Закрыть архив" onClick={() => setShowArchive(false)}><X size={13} /></button>
           </div>
         </div>
-        <div className="explorer-menu"><button onClick={catalog.reset}>Все файлы</button><button onClick={() => setListView(!listView)}>Вид</button><button onClick={() => onInfo('help')}>Установка</button><button onClick={() => onInfo('about')}>Свойства</button></div>
+        <div className="explorer-menu"><button onClick={catalog.reset}>Все файлы</button><button onClick={() => setListView(!listView)}>Вид</button><button onClick={() => onInfo('help')}>Справка</button><button onClick={() => onInfo('about')}>Свойства</button></div>
         <div className="explorer-address"><span>Адрес</span><div><PixelFolder small /><span>KoinEZ<ChevronRight size={12} />Русификаторы</span></div><button aria-label="Сбросить фильтры" onClick={catalog.reset}><ChevronUp size={16} /></button></div>
         <div className="explorer-toolbar">
           <div className="explorer-search"><Search size={14} /><input type="search" placeholder="Найти игру…" aria-label="Поиск игры" value={catalog.query} onChange={e => catalog.setQuery(e.target.value)} /></div>
@@ -100,13 +100,13 @@ export default function Desktop({ onOpen, onInfo }: PageProps) {
       <div className="desktop-postit"><span className="postit-tape" /><Pin size={18} /><p>Переводы игр.<br />Открытый архив.<br /><strong>Без регистрации.</strong></p><span>KOINEZ / EN → RU</span></div>
       {!showArchive && <button className="desktop-restore" onClick={openArchive}><PixelFolder />Архив свёрнут. Открыть?</button>}
     </main>
-    {startMenu && <><button className="desktop-menu-backdrop" aria-label="Закрыть меню Пуск" onClick={() => setStartMenu(false)} /><div className="desktop-start-menu"><div className="start-menu-brand">ПереводыОС<span>761</span></div><div><button onClick={openArchive}><FolderOpen size={19} />Мои переводы<ChevronRight size={14} /></button><button onClick={() => { setShowWelcome(true); setStartMenu(false) }}><Star size={19} />Приветствие</button><button onClick={() => { onInfo('help'); setStartMenu(false) }}><BookOpen size={19} />Как установить</button><button onClick={() => { onInfo('about'); setStartMenu(false) }}><Info size={19} />О системе</button><a href="https://github.com/KoinEZ" target="_blank" rel="noreferrer"><Globe2 size={19} />GitHub<ArrowUpRight size={14} /></a></div></div></>}
+    {startMenu && <><button className="desktop-menu-backdrop" aria-label="Закрыть меню Пуск" onClick={() => setStartMenu(false)} /><div className="desktop-start-menu"><div className="start-menu-brand">ПереводыОС<span>761</span></div><div><button onClick={openArchive}><FolderOpen size={19} />Мои переводы<ChevronRight size={14} /></button><button onClick={() => { setShowWelcome(true); setStartMenu(false) }}><Star size={19} />Приветствие</button><button onClick={() => { onInfo('help'); setStartMenu(false) }}><BookOpen size={19} />Справка</button><button onClick={() => { onInfo('about'); setStartMenu(false) }}><Info size={19} />О системе</button><a href="https://github.com/KoinEZ" target="_blank" rel="noreferrer"><Globe2 size={19} />GitHub<ArrowUpRight size={14} /></a></div></div></>}
     <footer className="desktop-taskbar">
       <button className={`desktop-start retro-button ${startMenu ? 'active' : ''}`} aria-expanded={startMenu} onClick={() => setStartMenu(!startMenu)}><span aria-hidden="true">✳</span>Пуск</button>
       <span className="taskbar-separator" />
       <button className={`desktop-task ${showArchive ? 'task-active' : ''}`} onClick={() => { setShowArchive(!showArchive); setActiveWindow('archive') }}><PixelFolder small />Мои переводы</button>
       <button className={`desktop-task welcome-task ${showWelcome ? 'task-active' : ''}`} onClick={() => { setShowWelcome(!showWelcome); setActiveWindow('welcome') }}><Star size={14} />Добро пожаловать!</button>
-      <span className="taskbar-right"><span>Любительские переводы KoinEZ</span><i />RU</span>
+      <span className="taskbar-right"><span>Мои любительские переводы</span><i />RU</span>
     </footer>
   </div>
 }
