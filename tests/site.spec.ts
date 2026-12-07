@@ -140,7 +140,7 @@ test('Blueprint: help, about and welcome remain available', async ({ page }) => 
   await page.locator('.desktop-menubar').getByRole('button', { name: 'Справка', exact: true }).click()
   const help = page.getByRole('dialog')
   await expect(help).toContainText('Способ установки зависит от игры')
-  await expect(help.locator('.eyebrow')).toHaveText('KOINEZ / СПРАВКА')
+  await expect(help.locator('.eyebrow')).toHaveText('СПРАВКА')
   await expect(help.getByRole('heading', { level: 2 })).toHaveText('Всё гениальное просто')
   await page.keyboard.press('Escape')
   await page.getByRole('button', { name: 'О системе', exact: true }).click()

@@ -106,7 +106,7 @@ export default function Desktop({ onOpen, onInfo }: PageProps) {
       <span className="taskbar-separator" />
       <button className={`desktop-task ${showArchive ? 'task-active' : ''}`} onClick={() => { setShowArchive(!showArchive); setActiveWindow('archive') }}><PixelFolder small />Мои переводы</button>
       <button className={`desktop-task welcome-task ${showWelcome ? 'task-active' : ''}`} onClick={() => { setShowWelcome(!showWelcome); setActiveWindow('welcome') }}><Star size={14} />Добро пожаловать!</button>
-      <span className="taskbar-right"><span>Мои любительские переводы</span><i />RU</span>
+      <span className="taskbar-right"><span>Неофициальные переводы. Все права на игру принадлежат правообладателям</span><i />RU</span>
     </footer>
   </div>
 }
