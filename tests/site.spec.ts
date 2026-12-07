@@ -17,7 +17,7 @@ for (const size of [
     await page.evaluate(() => document.fonts.ready)
     await expect(page.locator('.desktop-blueprint')).toBeVisible()
     await expect(page.locator('.desktop-wallpaper')).toHaveCSS('background-color', 'rgb(38, 61, 86)')
-    await expect(page.getByRole('link', { name: '✳ ПереводыОС 761' })).toBeVisible()
+    await expect(page.getByRole('link', { name: '✳ ПереводыОС 671' })).toBeVisible()
     await expect(page.getByRole('heading', { level: 1 })).toContainText('На вашем')
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
     await expect(page.getByRole('navigation', { name: 'Выбор версии сайта' })).toHaveCount(0)
@@ -84,7 +84,7 @@ test('Blueprint is the only layout, including at old theme addresses and after r
   await page.reload()
   await expect(page.locator('.desktop-blueprint')).toBeVisible()
   await expect(page).toHaveTitle('RUversion - Русификаторы для игр')
-  await page.getByRole('link', { name: '✳ ПереводыОС 761' }).click()
+  await page.getByRole('link', { name: '✳ ПереводыОС 671' }).click()
   await expect(page).toHaveURL(/\/$/)
 })
 
