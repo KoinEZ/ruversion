@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ruversion-suggestions",
+  "account_id": "d710a5d13d6df659de0999cb1ec44fd1",
   "main": "scripts/suggestions-worker.mjs",
   "compatibility_date": "2026-12-07",
   "workers_dev": true,
@@ -11,7 +12,7 @@
     {
       "binding": "DB",
       "database_name": "ruversion-suggestions",
-      "database_id": "00000000-0000-0000-0000-000000000000"
+      "database_id": "cd5eefc3-f2c5-417e-b319-5c4430bf4d71"
     }
   ]
 }
