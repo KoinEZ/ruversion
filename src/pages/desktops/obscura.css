@@ -1,0 +1,157 @@
+.obscura-desktop-page {
+  --os-bg: #151014; --os-window: #211a1f; --os-title: #291e24; --os-input: #191419;
+  --os-border: #60493d; --os-text: #d6c6b6; --os-muted: #9a857c; --os-accent: #c2a078;
+  --os-ready: #a3af88; --os-hover: #c8a77b09; --os-shadow: 0 12px 50px #0006, 3px 3px 0 #120d10;
+}
+.obscura-topbar { height: 68px; padding: 0 33px; display: flex; align-items: center; gap: 25px; border-bottom: 1px solid #624c3b85; background: #191318; position: relative; z-index: 55; }
+.obscura-seal { display: grid; place-items: center; width: 30px; height: 36px; color: #c5a681; position: relative; }
+.obscura-seal > svg { position: absolute; width: 30px; height: 36px; }
+.obscura-seal > span { font-family: 'Literata', serif; font-size: 16px; font-style: italic; }
+.obscura-topbar nav { display: flex; align-items: center; gap: 24px; }
+.obscura-topbar nav > button { font-family: 'Literata', serif; font-size: 11px; color: #a68b7a; padding: 8px 0; }
+.obscura-topbar nav > button:hover { color: #dac7ad; }
+.obscura-wordmark { position: absolute; left: 50%; transform: translateX(-50%); text-align: center; font-family: 'Literata', serif; letter-spacing: 7px; font-size: 22px; color: #d1b898; }
+.obscura-wordmark > span { display: block; font-family: 'Golos Text', sans-serif; font-size: 5px; letter-spacing: 2.5px; margin-top: 6px; color: #8e7569; }
+.obscura-top-right { margin-left: auto; display: flex; align-items: center; gap: 25px; color: #a18a75; font-family: 'Literata', serif; font-size: 11px; }
+.obscura-top-right > span { font-family: 'Golos Text', sans-serif; font-size: 8px; letter-spacing: 1px; }
+.obscura-top-right > button { display: flex; align-items: center; padding: 0; color: #a38a6c; }
+.obscura-workspace { height: max(810px, calc(100svh - 68px)); }
+.obscura-wallpaper { background: radial-gradient(ellipse at 45% 41%, #322127, #181115 65%); }
+.obscura-wallpaper::after { content: ''; position: absolute; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.76' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E"); opacity: .08; mix-blend-mode: screen; }
+.obscura-cathedral { position: absolute; top: -6%; left: 1%; width: 74%; height: 105%; color: #b2915f23; }
+.obscura-wallpaper-type { position: absolute; left: 5%; bottom: 11%; font-family: 'Literata', serif; font-size: clamp(55px, 8vw, 120px); letter-spacing: -6px; line-height: 1.05; color: #b99b7914; }
+.obscura-wallpaper-type > em { font-weight: 400; }
+.obscura-wallpaper-caption { position: absolute; bottom: 33px; left: 50%; transform: translateX(-50%); font-size: 6px; letter-spacing: 3px; color: #7b6255; }
+.obscura-stars { position: absolute; right: 3%; top: 65px; height: 90px; display: flex; flex-direction: column; gap: 10px; color: #9c7d52; font-size: 12px; }
+.obscura-stars > span { font-size: 9px; opacity: .45; }
+.obscura-margin-left { position: absolute; left: 30px; top: 88px; bottom: 110px; display: flex; align-items: center; gap: 20px; writing-mode: vertical-rl; font-size: 6px; letter-spacing: 2px; color: #8f735a; transform: rotate(180deg); }
+.obscura-margin-left > i { height: 90px; width: 1px; background: #795d435c; }
+.obscura-desktop-page .os-window { border-color: #785d48; border-radius: 5px 5px 1px 1px; }
+.obscura-desktop-page .os-window-title { height: 35px; background: #2a1d24; border-bottom: 1px solid #705240; gap: 8px; }
+.obscura-desktop-page .os-window-name { font-family: 'Literata', serif; font-size: 10px; letter-spacing: .3px; color: #b29a85; }
+.obscura-desktop-page .os-window-title-icon { color: #b59268; }
+.obscura-desktop-page .os-title-decoration { height: 1px; background: linear-gradient(90deg, #9f76522b, #9f765200); }
+.obscura-desktop-page .os-window-buttons > button { border: 0; background: transparent; color: #a98971; width: 18px; }
+.obscura-desktop-page .os-window-buttons > button:hover { color: #efcf9f; background: #b6967620; }
+.obscura-desktop-page .os-window-active { border-color: #a07f58; }
+.obscura-desktop-page .os-welcome-window { left: 9.5%; top: 135px; width: min(325px, 25.5%); }
+.obscura-welcome { padding: 30px 26px 25px; text-align: center; position: relative; background: #271b21; }
+.obscura-welcome::before { content: ''; position: absolute; inset: 10px; border: 1px solid #785c4133; pointer-events: none; }
+.obscura-welcome::after { content: '✧'; position: absolute; top: 7px; left: 5px; font-size: 17px; color: #96754a; }
+.obscura-welcome-moon { display: inline-flex; align-items: center; position: relative; width: 52px; height: 48px; justify-content: center; color: #c6a67c; margin-bottom: 23px; }
+.obscura-welcome-moon > svg:last-child { position: absolute; top: 5px; right: 0; }
+.obscura-welcome > .os-eyebrow { font-family: 'Golos Text', sans-serif; font-size: 6px; letter-spacing: 1.5px; margin-bottom: 18px; color: #997c68; }
+.obscura-welcome h1 { font-family: 'Literata', serif; font-size: clamp(30px, 3.3vw, 47px); line-height: 1.17; letter-spacing: -1.8px; font-weight: 400; color: #decfbd; }
+.obscura-welcome h1 em { color: #bf8f94; font-weight: 400; }
+.obscura-ornament { display: block; font-family: 'Literata', serif; font-size: 10px; letter-spacing: 1px; color: #9b775c; margin: 20px 0 17px; }
+.obscura-welcome > p:not(.os-eyebrow) { font-family: 'Literata', serif; font-size: 10px; line-height: 1.95; color: #a08a80; }
+.obscura-welcome .os-primary-button { font-family: 'Literata', serif; font-size: 11px; background: #73513d36; border-color: #8e6d4e; color: #d4b492; margin: 26px 0 21px; padding: 12px 14px; }
+.obscura-welcome .os-primary-button:hover { background: #8e6d4e; color: #1b1518; }
+.obscura-welcome-signature { font-family: 'Literata', serif; font-style: italic; font-size: 8px; color: #92725e; }
+.obscura-desktop-page .os-catalog-window { top: 70px; right: 5%; width: 59.5%; height: clamp(570px, calc(100svh - 240px), 680px); }
+.obscura-desktop-page .os-catalog-path { background: #1e171c; padding-block: 10px; font-size: 9px; }
+.obscura-library-heading { display: flex; align-items: center; gap: 13px; padding: 21px 22px 8px; color: #b79772; }
+.obscura-library-heading h2 { font-family: 'Literata', serif; font-weight: 400; font-size: 19px; letter-spacing: -.6px; color: #d4bfab; }
+.obscura-library-heading p { font-family: 'Literata', serif; font-size: 8px; color: #9f8477; margin-top: 7px; }
+.obscura-library-heading > span { margin-left: auto; font-family: 'Literata', serif; font-size: 13px; letter-spacing: 3px; color: #80634e; }
+.obscura-desktop-page .os-catalog-toolbar { padding: 15px 22px; border-bottom-color: #6c514233; }
+.obscura-desktop-page .os-search { background: #191217; border-color: #69503f; padding-block: 8px; }
+.obscura-desktop-page .os-search > input { font-family: 'Literata', serif; font-size: 10px; }
+.obscura-desktop-page .os-catalog-toolbar > select { font-family: 'Literata', serif; font-size: 9px; background: #21171d; border-color: #654b3a; }
+.obscura-desktop-page .os-view-toggle > button.active { background: #50352938; }
+.obscura-desktop-page .os-view-grid { padding: 13px 23px 22px; gap: 27px 28px; background: repeating-linear-gradient(0deg, transparent 0 276px, #100c0e55 276px 279px); }
+.obscura-desktop-page .os-view-grid .os-game { border: 0; background: transparent; padding: 0 6px; }
+.obscura-desktop-page .os-view-grid .os-game-art { aspect-ratio: 1.02; border: 1px solid #9b78574f; padding: 5px; background: #362429; box-shadow: 5px 4px 0 #0f0b0b77, 1px 0 0 #9a79566b; overflow: visible; }
+.obscura-desktop-page .os-view-grid .os-game-art::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 8px; background: linear-gradient(90deg, #80604455, #160f15a8, #9e795638); border-right: 1px solid #c19b6733; z-index: 2; }
+.obscura-desktop-page .os-view-grid .os-game-art::after { content: ''; position: absolute; inset: 8px; border: 1px solid #dec5a140; pointer-events: none; }
+.obscura-desktop-page .os-game-art > img { filter: sepia(.3) saturate(.65) brightness(.78); transition: filter .3s; }
+.obscura-desktop-page .os-game:hover .os-game-art > img { filter: sepia(.15) saturate(.85) brightness(.95); }
+.obscura-desktop-page .os-view-grid .os-game-art-mark { bottom: 12px; left: 12px; right: 12px; text-align: center; font-size: 5px; letter-spacing: 1px; padding: 6px 3px; background: #21151ce6; border-color: #a47b4d61; }
+.obscura-desktop-page .os-view-grid .os-file-number { top: 10px; left: auto; right: 14px; font-family: 'Literata', serif; font-style: italic; color: #d6b58d; font-size: 9px; background: #21151cbb; }
+.obscura-desktop-page .os-view-grid .os-game-info { padding: 13px 0 0; }
+.obscura-desktop-page .os-game-info > h3 { font-family: 'Literata', serif; font-size: 16px; letter-spacing: -.45px; line-height: 1.3; color: #dac7b4; }
+.obscura-desktop-page .os-game-version { font-size: 7px; color: #8f7568; margin-top: 6px; }
+.obscura-desktop-page .os-view-grid .os-game-genre { display: none; }
+.obscura-desktop-page .os-view-grid .os-game-status { font-size: 7px; margin: 10px 0 0; color: #a9947b; }
+.obscura-desktop-page .os-view-grid .os-game-status > i { width: 3px; height: 3px; }
+.obscura-desktop-page .os-view-grid .os-game-action { bottom: 0; right: 7px; color: #ac8b68; }
+.obscura-desktop-page .os-catalog-status { background: #21161c; border-top-color: #76523870; color: #977c6b; }
+.obscura-desktop-note { position: absolute; left: 10%; top: 708px; display: flex; align-items: center; gap: 16px; color: #a3846e; }
+.obscura-desktop-note > span { font-size: 37px; font-weight: 300; color: #ae8b60; }
+.obscura-desktop-note > p { font-family: 'Literata', serif; font-size: 12px; line-height: 1.9; }
+.obscura-desktop-note em { color: #bb9b8f; }
+.obscura-dock { position: absolute; left: 50%; bottom: 98px; transform: translateX(-50%); border: 1px solid #97724855; background: #20171de8; box-shadow: 0 10px 28px #0004; padding: 12px 17px 15px; gap: 25px; }
+.obscura-dock::before, .obscura-dock::after { content: '✧'; position: absolute; top: 50%; color: #ac8e64; transform: translateY(-50%); font-size: 17px; }
+.obscura-dock::before { left: -28px; }.obscura-dock::after { right: -28px; }
+.obscura-dock .dock-item { color: #b79b80; padding: 0; }
+.obscura-dock .dock-item > span { width: 37px; height: 33px; }
+.obscura-dock .dock-item > small { font-family: 'Literata', serif; font-size: 8px; color: #9b7f6c; }
+.obscura-dock .dock-item:hover { color: #e9c89f; }
+.obscura-dock .dock-running::after { bottom: -7px; background: #a47c50; width: 2px; height: 2px; }
+.obscura-bottom-note { position: absolute; bottom: 24px; left: 33px; right: 33px; display: flex; justify-content: space-between; font-size: 6px; letter-spacing: 1.6px; color: #7f6454; }
+@media (max-width: 1150px) {
+  .obscura-topbar { padding-inline: 22px; gap: 17px; }
+  .obscura-topbar nav { gap: 19px; }
+  .obscura-topbar nav > button { font-size: 10px; }
+  .obscura-wordmark { font-size: 19px; letter-spacing: 5px; }
+  .obscura-wordmark > span { font-size: 4px; letter-spacing: 1.7px; }
+  .obscura-top-right { gap: 17px; font-size: 10px; }
+  .obscura-margin-left { left: 20px; font-size: 5px; }
+  .obscura-desktop-page .os-welcome-window { left: 9%; width: 26%; top: 120px; }
+  .obscura-welcome { padding: 26px 18px 23px; }
+  .obscura-welcome h1 { font-size: clamp(30px, 3.8vw, 42px); }
+  .obscura-welcome > p:not(.os-eyebrow) { font-size: 9px; }
+  .obscura-welcome .os-primary-button { font-size: 10px; padding: 11px; gap: 8px; }
+  .obscura-welcome > .os-eyebrow { font-size: 5px; letter-spacing: .7px; }
+  .obscura-desktop-page .os-catalog-window { right: 4%; width: 61%; height: clamp(570px, calc(100svh - 220px), 680px); }
+  .obscura-library-heading { padding: 19px 16px 8px; }
+  .obscura-library-heading h2 { font-size: 17px; }
+  .obscura-library-heading p { font-size: 7px; }
+  .obscura-library-heading > span { font-size: 10px; }
+  .obscura-desktop-page .os-catalog-toolbar { padding: 13px 15px; }
+  .obscura-desktop-page .os-view-grid { gap: 22px 16px; padding: 13px 16px 20px; }
+  .obscura-desktop-page .os-game-info > h3 { font-size: 14px; }
+  .obscura-desktop-page .os-view-grid .os-game { padding-inline: 2px; }
+  .obscura-desktop-page .os-view-grid .os-game-art-mark { font-size: 4px; letter-spacing: .5px; left: 10px; right: 8px; }
+  .obscura-desktop-note { top: 660px; left: 9%; }
+  .obscura-desktop-note > p { font-size: 9px; }
+  .obscura-dock { gap: 22px; bottom: 90px; }
+}
+@media (max-width: 760px) {
+  .obscura-topbar { height: 60px; padding-inline: 15px; gap: 15px; }
+  .obscura-topbar nav { display: none; }
+  .obscura-wordmark { font-size: 20px; letter-spacing: 5px; }
+  .obscura-wordmark > span { letter-spacing: 1.3px; font-size: 4px; }
+  .obscura-top-right { font-size: 10px; margin-left: auto; }
+  .obscura-top-right > span, .obscura-top-right > button { display: none; }
+  .obscura-seal { width: 26px; }
+  .obscura-seal > svg { width: 26px; }
+  .obscura-workspace { gap: 25px; }
+  .obscura-margin-left, .obscura-stars { display: none; }
+  .obscura-cathedral { width: 170%; height: 100%; left: -35%; top: -16%; opacity: .8; }
+  .obscura-dock { padding: 12px 14px 15px; gap: 21px; }
+  .obscura-dock .dock-item > span { width: 33px; height: 28px; }
+  .obscura-dock .dock-item > span > svg { width: 22px; }
+  .obscura-dock::before, .obscura-dock::after { display: none; }
+  .obscura-welcome { padding: 29px 30px; }
+  .obscura-welcome-moon { margin-bottom: 23px; }
+  .obscura-welcome > .os-eyebrow { font-size: 6px; letter-spacing: 1.5px; }
+  .obscura-welcome h1 { font-size: 48px; line-height: 1.16; }
+  .obscura-welcome > p:not(.os-eyebrow) { font-size: 11px; }
+  .obscura-welcome .os-primary-button { margin: 25px 0 21px; font-size: 12px; padding: 14px; }
+  .obscura-welcome-signature { font-size: 9px; }
+  .obscura-desktop-page .os-catalog-window { height: 725px !important; }
+  .obscura-library-heading { padding: 20px 16px 6px; gap: 11px; }
+  .obscura-library-heading h2 { font-size: 18px; }
+  .obscura-library-heading p { font-size: 7px; line-height: 1.6; max-width: 210px; }
+  .obscura-library-heading > span { display: none; }
+  .obscura-desktop-page .os-catalog-toolbar { padding: 13px 12px; }
+  .obscura-desktop-page .os-view-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 19px; padding: 15px 19px 24px; }
+  .obscura-desktop-page .os-game-info > h3 { font-size: 16px; }
+  .obscura-desktop-page .os-view-grid .os-game-art-mark { font-size: 5px; }
+  .obscura-desktop-note { position: relative; inset: auto; order: 4; justify-content: center; margin-top: 5px; }
+  .obscura-desktop-note > p { font-size: 12px; }
+  .obscura-bottom-note { display: none; }
+  .obscura-wallpaper-caption { bottom: 30px; font-size: 5px; letter-spacing: 2px; white-space: nowrap; }
+  .obscura-wallpaper-type { font-size: 78px; left: -15px; bottom: 45px; }
+}

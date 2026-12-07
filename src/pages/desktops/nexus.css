@@ -1,0 +1,187 @@
+.nexus-desktop-page {
+  --os-bg: #141619; --os-window: #202327; --os-title: #282c30; --os-input: #191c1f;
+  --os-border: #42483e; --os-text: #e7e9df; --os-muted: #929a8e; --os-accent: #d4ee68;
+  --os-ready: #c1d975; --os-hover: #d4ee680a; --os-shadow: 7px 7px 0 #090b0c80;
+}
+.nexus-topbar { height: 76px; display: flex; align-items: center; gap: 30px; padding: 0 30px; position: relative; z-index: 55; border-bottom: 1px solid #4d5541; background: #1b1e21; }
+.nexus-brand { display: flex; align-items: center; gap: 12px; padding: 0; text-align: left; }
+.nexus-brand > span { display: grid; place-items: center; width: 39px; height: 39px; color: #171b10; background: #d4ee68; }
+.nexus-brand > strong { font-family: 'Unbounded', sans-serif; font-size: 23px; font-weight: 600; letter-spacing: -1.5px; }
+.nexus-brand small { display: block; font-family: 'IBM Plex Mono', monospace; font-weight: 400; font-size: 5px; letter-spacing: .9px; color: #949d88; margin-top: 7px; }
+.nexus-header-label { padding-left: 28px; border-left: 1px solid #454b3e; }
+.nexus-header-label > span { display: block; font-family: 'IBM Plex Mono', monospace; font-size: 6px; letter-spacing: 1px; color: #89917e; }
+.nexus-header-label > strong { display: block; font-size: 10px; font-weight: 500; margin-top: 7px; }
+.nexus-topbar nav { display: flex; gap: 28px; margin-left: auto; }
+.nexus-topbar nav > button { display: flex; align-items: center; gap: 12px; padding: 10px 0; font-family: 'IBM Plex Mono', monospace; font-size: 8px; color: #a5ad98; }
+.nexus-topbar nav > button:hover { color: #d4ee68; }
+.nexus-topbar > .os-clock { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #b8c2a7; }
+.nexus-header-ru { display: grid; place-items: center; width: 29px; height: 29px; border: 1px solid #647144; font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #d4ee68; }
+.nexus-workspace { height: max(810px, calc(100svh - 108px)); }
+.nexus-wallpaper { background: linear-gradient(130deg, #1e2322, #141719 60%, #1c221b); }
+.nexus-matrix { position: absolute; inset: 0; background-image: linear-gradient(#a0af5e09 1px, transparent 1px), linear-gradient(90deg, #a0af5e09 1px, transparent 1px); background-size: 56px 56px; mask-image: linear-gradient(120deg, #000, transparent 80%); }
+.nexus-wallpaper-number { position: absolute; right: -20px; bottom: -65px; font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: clamp(240px, 31vw, 490px); line-height: 1; letter-spacing: -45px; color: #c5dd6807; }
+.nexus-circuit { position: absolute; top: 7%; left: -9%; width: 600px; height: 600px; color: #cadf6e12; transform: rotate(-15deg); }
+.nexus-wallpaper-bottom { position: absolute; bottom: 20px; left: 8%; right: 3%; display: flex; justify-content: space-between; gap: 20px; font-family: 'IBM Plex Mono', monospace; font-size: 6px; letter-spacing: 1.3px; color: #6e795c; }
+.nexus-dock { position: absolute; top: 42px; left: 18px; flex-direction: column; gap: 23px; padding: 17px 10px; border: 1px solid #47503b; background: #1c211de6; }
+.nexus-dock .dock-item { color: #a6b18d; padding: 0; }
+.nexus-dock .dock-item > span { width: 37px; height: 35px; }
+.nexus-dock .dock-item > small { font-family: 'IBM Plex Mono', monospace; font-size: 6px; }
+.nexus-dock .dock-item:hover { color: #d4ee68; }
+.nexus-dock .dock-running::after { left: -6px; top: 16px; bottom: auto; border-radius: 0; }
+.nexus-dock .dock-separator { width: 25px; height: 1px; margin-block: -4px; }
+.nexus-desktop-page .os-window { border-color: #596346; }
+.nexus-desktop-page .os-window-active { border-color: #9da866; }
+.nexus-desktop-page .os-window-title { height: 33px; font-family: 'IBM Plex Mono', monospace; background: #282d27; border-bottom-color: #4c553e; }
+.nexus-desktop-page .os-window-name { font-size: 8px; letter-spacing: .4px; }
+.nexus-desktop-page .os-window-title-icon { color: #b4c475; }
+.nexus-desktop-page .os-title-decoration { height: 6px; background: repeating-linear-gradient(90deg, #9aad632b 0 2px, transparent 2px 5px); }
+.nexus-desktop-page .os-window-buttons > button { width: 19px; height: 18px; border-color: #5a6448; }
+.nexus-desktop-page .os-welcome-window { top: 42px; left: 9%; width: 31%; }
+.nexus-welcome { padding: 25px 26px 27px; position: relative; background: linear-gradient(125deg, #2a3024, #222721); }
+.nexus-welcome-tag { display: flex; align-items: center; gap: 7px; font-family: 'IBM Plex Mono', monospace; font-size: 6px; letter-spacing: .4px; color: #bbc89d; }
+.nexus-welcome-tag > i { width: 4px; height: 4px; background: #d4ee68; }
+.nexus-welcome-tag > span { margin-left: auto; color: #8a9675; }
+.nexus-welcome h1 { margin: 33px 0 22px; font-family: 'Unbounded', sans-serif; font-size: clamp(22px, 2.55vw, 39px); font-weight: 600; line-height: 1.4; letter-spacing: -1.8px; }
+.nexus-welcome h1 > em { color: #d4ee68; font-style: normal; }
+.nexus-welcome > p { color: #a7b09a; font-size: 12px; line-height: 1.9; }
+.nexus-welcome .os-primary-button { margin-top: 29px; background: #d4ee68; color: #1d2411; border-color: #d4ee68; font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 500; padding: 14px; }
+.nexus-welcome .os-primary-button:hover { background: #e3fa91; }
+.nexus-welcome-side { position: absolute; right: 18px; bottom: 102px; writing-mode: vertical-rl; font-family: 'IBM Plex Mono', monospace; font-size: 7px; letter-spacing: 3px; color: #7f8f63; }
+.nexus-system-stats { position: absolute; left: 9%; top: 445px; width: 31%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid #48523b; background: #1b201be6; }
+.nexus-system-stats > div { padding: 15px 13px 12px; min-width: 0; }
+.nexus-system-stats > div + div { border-left: 1px solid #48523b; }
+.nexus-system-stats > div > span { font-family: 'IBM Plex Mono', monospace; font-size: 5px; color: #919d7b; }
+.nexus-system-stats strong { display: flex; align-items: center; gap: 6px; margin-top: 13px; color: #d4ee68; font-family: 'Unbounded', sans-serif; font-weight: 400; font-size: 24px; }
+.nexus-system-stats small { font-family: 'IBM Plex Mono', monospace; font-size: 5px; color: #8b9872; }
+.nexus-system-stats i { display: block; width: 23px; height: 2px; background: #697b3a; margin-top: 15px; }
+.nexus-desktop-page .os-catalog-window { top: 63px; right: 3%; width: 55%; height: clamp(575px, calc(100svh - 240px), 700px); }
+.nexus-desktop-page .os-catalog-path { font-family: 'IBM Plex Mono', monospace; font-size: 8px; background: #1b1f1b; }
+.nexus-desktop-page .os-path-count { font-size: 7px; }
+.nexus-desktop-page .os-catalog-toolbar { padding: 13px; }
+.nexus-desktop-page .os-search { border-color: #4e5840; }
+.nexus-desktop-page .os-search > input { font-family: 'IBM Plex Mono', monospace; font-size: 10px; }
+.nexus-desktop-page .os-catalog-toolbar > select { font-family: 'IBM Plex Mono', monospace; font-size: 8px; max-width: 112px; }
+.nexus-catalog-tabs { display: flex; align-items: stretch; gap: 20px; padding: 0 15px; border-bottom: 1px solid #414b35; font-family: 'IBM Plex Mono', monospace; }
+.nexus-catalog-tabs > button { position: relative; display: flex; align-items: center; gap: 7px; padding: 12px 0; font-size: 8px; color: #939f82; }
+.nexus-catalog-tabs > button > span { color: #72805b; font-size: 7px; }
+.nexus-catalog-tabs > button.active { color: #d4ee68; }
+.nexus-catalog-tabs > button.active::after { content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 2px; background: #d4ee68; }
+.nexus-catalog-tabs > span { display: flex; align-items: center; gap: 4px; margin-left: auto; color: #7c8a64; font-size: 7px; }
+.nexus-desktop-page .os-view-grid { gap: 16px 12px; padding: 15px; }
+.nexus-desktop-page .os-view-grid .os-game-art { aspect-ratio: 1.55; }
+.nexus-desktop-page .os-game-art > img { filter: saturate(.55) brightness(.8); transition: filter .2s; }
+.nexus-desktop-page .os-game:hover .os-game-art > img { filter: saturate(.9) brightness(1); }
+.nexus-card-cross { position: absolute; top: 3px; right: 7px; font-family: 'IBM Plex Mono', monospace; font-size: 16px; color: #e4f59f; text-shadow: 0 1px 5px #000; }
+.nexus-desktop-page .os-game-art-mark { border: 0; background: #d4ee68; color: #202714; font-size: 6px; padding: 4px 5px; }
+.nexus-desktop-page .os-game-info > h3 { font-size: 13px; font-weight: 500; }
+.nexus-desktop-page .os-view-grid .os-game-genre { font-family: 'IBM Plex Mono', monospace; font-size: 6px; }
+.nexus-desktop-page .os-view-grid .os-game-status { font-family: 'IBM Plex Mono', monospace; font-size: 6px; margin-right: 24px; }
+.nexus-desktop-page .os-view-list .nexus-card-cross { display: none; }
+.nexus-desktop-page .os-view-list .os-game { grid-template-columns: 22px 49px minmax(0, 1fr) 85px 20px; }
+.nexus-desktop-page .os-view-list .os-game-genre, .nexus-desktop-page .os-list-heading > span:nth-child(2) { display: none; }
+.nexus-desktop-page .os-list-heading { grid-template-columns: 1fr 85px 20px; }
+.nexus-desktop-page .os-catalog-status { background: #252b21; font-family: 'IBM Plex Mono', monospace; font-size: 7px; }
+.nexus-desktop-page .os-featured-window { left: 11%; top: 595px; width: 29%; }
+.nexus-featured { display: flex; width: 100%; padding: 0; text-align: left; background: #232920; }
+.nexus-featured-image { width: 40%; position: relative; overflow: hidden; }
+.nexus-featured-image > img { width: 100%; height: 100%; min-height: 145px; object-fit: cover; filter: saturate(.6) brightness(.65); }
+.nexus-featured-image > span { position: absolute; left: 12px; top: 12px; font-family: 'Unbounded', sans-serif; font-size: 12px; line-height: 1.4; color: #e0edaf; }
+.nexus-featured > div:last-child { flex: 1; padding: 16px; }
+.nexus-featured .os-eyebrow { font-size: 5px; letter-spacing: .5px; }
+.nexus-featured h2 { font-family: 'Unbounded', sans-serif; font-weight: 400; font-size: 19px; line-height: 1.35; letter-spacing: -.8px; margin: 10px 0; }
+.nexus-featured p { color: #8c997a; font-size: 8px; line-height: 1.7; }
+.nexus-featured-action { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-family: 'IBM Plex Mono', monospace; font-size: 6px; color: #d4ee68; margin-top: 15px; }
+.nexus-featured:hover { background: #2e3726; }
+.nexus-featured-foot { display: flex; align-items: center; gap: 7px; padding: 8px 11px; border-top: 1px solid #48523a; color: #9fae82; font-family: 'IBM Plex Mono', monospace; font-size: 6px; }
+.nexus-featured-foot > i { margin-left: auto; width: 4px; height: 4px; background: #c3df68; }
+.nexus-statusbar { height: 32px; display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 0 22px; border-top: 1px solid #414b35; background: #1b201a; font-family: 'IBM Plex Mono', monospace; font-size: 6px; color: #8a9873; }
+.nexus-statusbar > span, .nexus-statusbar > button { display: flex; align-items: center; gap: 9px; font-size: inherit; }
+.nexus-statusbar > button:hover { color: #d4ee68; }
+.nexus-statusbar i { width: 4px; height: 4px; background: #b8d267; }
+@media (max-width: 1150px) {
+  .nexus-topbar { gap: 20px; padding-inline: 20px; }
+  .nexus-header-label { display: none; }
+  .nexus-topbar nav { gap: 20px; }
+  .nexus-topbar nav > button { font-size: 7px; gap: 7px; }
+  .nexus-dock { left: 10px; padding-inline: 7px; }
+  .nexus-dock .dock-item > span { width: 30px; }
+  .nexus-dock .dock-item > span > svg { width: 21px; }
+  .nexus-dock .dock-item > small { font-size: 5px; }
+  .nexus-welcome { padding: 23px 18px; }
+  .nexus-welcome-tag { font-size: 5px; letter-spacing: 0; }
+  .nexus-welcome-tag > span { display: none; }
+  .nexus-welcome h1 { font-size: clamp(19px, 2.55vw, 29px); letter-spacing: -1.3px; }
+  .nexus-welcome > p { font-size: 10px; }
+  .nexus-welcome .os-primary-button { font-size: 7px; padding: 12px; gap: 10px; }
+  .nexus-system-stats { top: 405px; }
+  .nexus-system-stats > div { padding: 13px 8px 11px; }
+  .nexus-system-stats > div > span { font-size: 4px; }
+  .nexus-system-stats strong { font-size: 19px; gap: 4px; }
+  .nexus-system-stats strong > svg { width: 15px; }
+  .nexus-system-stats small { font-size: 4px; }
+  .nexus-desktop-page .os-catalog-window { right: 2%; width: 56%; }
+  .nexus-desktop-page .os-view-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nexus-catalog-tabs { gap: 15px; padding-inline: 12px; }
+  .nexus-catalog-tabs > button { font-size: 7px; }
+  .nexus-desktop-page .os-featured-window { left: 9%; top: 540px; width: 31%; }
+  .nexus-featured > div:last-child { padding: 13px 10px; }
+  .nexus-featured h2 { font-size: 16px; }
+  .nexus-featured .os-eyebrow { font-size: 4px; }
+  .nexus-featured-image > span { font-size: 9px; left: 8px; }
+}
+@media (max-width: 760px) {
+  .nexus-topbar { height: 62px; padding-inline: 15px; gap: 14px; }
+  .nexus-brand { gap: 9px; }
+  .nexus-brand > span { width: 31px; height: 31px; }
+  .nexus-brand > span > svg { width: 21px; }
+  .nexus-brand > strong { font-size: 19px; letter-spacing: -1px; }
+  .nexus-brand small { font-size: 4px; margin-top: 5px; letter-spacing: .4px; }
+  .nexus-topbar nav { display: none; }
+  .nexus-topbar > .os-clock { margin-left: auto; font-size: 10px; }
+  .nexus-header-ru { width: 25px; height: 25px; font-size: 8px; }
+  .nexus-dock { gap: 19px; padding: 11px 15px 14px; }
+  .nexus-dock .dock-item > span { width: 31px; height: 29px; }
+  .nexus-dock .dock-item > small { font-size: 6px; }
+  .nexus-dock .dock-running::after { top: auto; left: calc(50% - 1px); bottom: -7px; }
+  .nexus-dock .dock-separator { width: 1px; height: 25px; margin: 0 -4px; }
+  .nexus-welcome { padding: 26px 23px; }
+  .nexus-welcome-tag { font-size: 6px; }
+  .nexus-welcome-tag > span { display: inline; }
+  .nexus-welcome h1 { margin: 32px 0 22px; font-size: clamp(24px, 7.2vw, 46px); letter-spacing: -1.7px; }
+  .nexus-welcome > p { font-size: 12px; }
+  .nexus-welcome .os-primary-button { font-size: 9px; padding: 15px; margin-top: 27px; }
+  .nexus-welcome-side { bottom: 105px; }
+  .nexus-system-stats { position: relative; inset: auto; width: 100%; order: 1; }
+  .nexus-system-stats > div { padding: 17px 12px; }
+  .nexus-system-stats > div > span { font-size: 5px; }
+  .nexus-system-stats strong { font-size: 26px; margin-top: 12px; gap: 7px; }
+  .nexus-system-stats small { font-size: 5px; }
+  .nexus-system-stats strong > svg { width: 18px; }
+  .nexus-desktop-page .os-catalog-window { height: 690px !important; }
+  .nexus-desktop-page .os-catalog-toolbar { padding: 10px; }
+  .nexus-desktop-page .os-search > input { font-size: 9px; }
+  .nexus-desktop-page .os-catalog-toolbar > select { width: 94px; font-size: 7px; }
+  .nexus-catalog-tabs { gap: 18px; }
+  .nexus-catalog-tabs > span { display: none; }
+  .nexus-desktop-page .os-view-grid { gap: 15px 10px; padding: 12px; }
+  .nexus-desktop-page .os-game-info > h3 { font-size: 12px; }
+  .nexus-desktop-page .os-view-grid .os-game-status { font-size: 6px; }
+  .nexus-desktop-page .os-view-list .os-game { grid-template-columns: 43px minmax(0, 1fr) 76px 18px; }
+  .nexus-desktop-page .os-list-heading { grid-template-columns: 1fr 76px 18px; }
+  .nexus-desktop-page .os-catalog-status { font-size: 6px; }
+  .nexus-featured-image { width: 42%; }
+  .nexus-featured-image > img { min-height: 170px; }
+  .nexus-featured-image > span { font-size: 12px; left: 13px; }
+  .nexus-featured > div:last-child { padding: 20px 18px; }
+  .nexus-featured .os-eyebrow { font-size: 5px; }
+  .nexus-featured h2 { font-size: 22px; }
+  .nexus-featured p { font-size: 9px; }
+  .nexus-featured-action { font-size: 7px; }
+  .nexus-featured-foot { padding: 10px 13px; font-size: 7px; }
+  .nexus-circuit { left: -85%; top: 1%; opacity: .8; }
+  .nexus-wallpaper-number { font-size: 250px; bottom: 10px; right: 0; }
+  .nexus-wallpaper-bottom { left: 18px; bottom: 25px; font-size: 5px; }
+  .nexus-wallpaper-bottom > span:last-child { display: none; }
+  .nexus-statusbar { height: 34px; padding-inline: 13px; font-size: 5px; }
+  .nexus-statusbar > span:first-child { display: none; }
+}

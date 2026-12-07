@@ -1,0 +1,210 @@
+.midnight-desktop-page {
+  --os-bg: #101523; --os-window: #252b38; --os-title: #303747; --os-input: #1d2330;
+  --os-border: #485066; --os-text: #e3e6f0; --os-muted: #9ba4bc; --os-accent: #b4bfea;
+  --os-ready: #a9c3a8; --os-hover: #bbc9ff09; --os-shadow: 0 20px 65px #070a1366, 0 2px 8px #0003;
+}
+.midnight-topbar { height: 38px; display: flex; align-items: center; gap: 26px; padding: 0 24px; background: #1c2232eb; border-bottom: 1px solid #d1dbff1c; position: relative; z-index: 55; }
+.midnight-brand { display: flex; align-items: center; gap: 12px; padding: 0; }
+.midnight-brand > span { font-family: 'Literata', serif; font-style: italic; font-size: 25px; color: #c4cdee; line-height: 1; }
+.midnight-brand > strong { font-size: 11px; font-weight: 500; }
+.midnight-topbar nav { display: flex; align-items: center; gap: 23px; }
+.midnight-topbar nav > button { padding: 7px 0; font-size: 10px; color: #acb5cc; }
+.midnight-topbar nav > button:hover { color: #eef0fa; }
+.midnight-header-right { margin-left: auto; display: flex; align-items: center; gap: 16px; color: #aeb8d2; font-size: 9px; }
+.midnight-header-right > span:first-of-type { font-size: 8px; }
+.midnight-language { font-family: 'IBM Plex Mono', monospace; font-size: 8px; border: 1px solid #7281a255; border-radius: 3px; padding: 2px 4px; }
+.midnight-header-right .os-clock { gap: 12px; font-size: 10px; }
+.midnight-header-right .os-clock > span { color: #929fbd; font-size: 9px; }
+.midnight-workspace { height: max(855px, calc(100svh - 38px)); }
+.midnight-wallpaper { background: #182136; }
+.midnight-wallpaper > svg { width: 100%; height: 100%; position: absolute; inset: 0; }
+.midnight-wallpaper::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #11182940, transparent 60%), linear-gradient(0deg, #0b122766, transparent 50%); }
+.midnight-wallpaper-type { position: absolute; left: 8%; bottom: 17%; font-family: 'Literata', serif; font-size: clamp(55px, 7vw, 100px); letter-spacing: -5px; line-height: 1.08; color: #c5ceed12; }
+.midnight-wallpaper-type > em { font-weight: 400; }
+.midnight-wallpaper-caption { position: absolute; right: 30px; bottom: 24px; font-size: 6px; letter-spacing: 2.5px; color: #8998c066; }
+.midnight-desktop-shortcuts { position: absolute; right: 28px; top: 34px; display: flex; flex-direction: column; align-items: center; gap: 27px; width: 82px; z-index: 5; }
+.midnight-desktop-shortcuts > button, .midnight-desktop-shortcuts > a { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0; font-size: 10px; color: #e0e5f3; text-shadow: 0 1px 6px #101628; }
+.midnight-desktop-shortcuts > button > span, .midnight-desktop-shortcuts > a > span { display: grid; place-items: center; width: 55px; height: 50px; border-radius: 10px; color: #c2cdef; background: linear-gradient(145deg, #91a5d347, #46557860); border: 1px solid #d3e0ff35; box-shadow: 0 5px 12px #0b10252b, inset 0 1px 0 #e5edff16; }
+.midnight-desktop-shortcuts small { font-size: 7px; color: #9caaca; }
+.midnight-desktop-shortcuts > button:hover > span, .midnight-desktop-shortcuts > a:hover > span { background: #a1b4e052; }
+.midnight-desktop-page .os-window { border: 1px solid #8792b34f; border-radius: 11px; }
+.midnight-desktop-page .os-window-title { height: 39px; background: linear-gradient(#343c4e, #2c3444); border-bottom: 1px solid #11192980; padding-inline: 12px; }
+.midnight-desktop-page .os-window-title-icon { display: none; }
+.midnight-desktop-page .os-window-name { order: 2; flex: 1; text-align: center; font-size: 10px; color: #b5bfd8; padding-right: 45px; }
+.midnight-desktop-page .os-title-decoration { display: none; }
+.midnight-desktop-page .os-window-buttons { order: 1; margin-left: 0; flex-direction: row-reverse; gap: 7px; }
+.midnight-desktop-page .os-window-buttons > button { width: 11px; height: 11px; border: 1px solid #ffffff24; border-radius: 50%; background: #a2b3a0; color: #26312a; }
+.midnight-desktop-page .os-window-buttons > .os-window-minimize { background: #c9b68c; color: #443b26; }
+.midnight-desktop-page .os-window-buttons > .os-window-close { background: #bf8e99; color: #482833; }
+.midnight-desktop-page .os-window-buttons > button > svg { width: 8px; height: 8px; opacity: 0; }
+.midnight-desktop-page .os-window-buttons:hover > button > svg, .midnight-desktop-page .os-window-buttons > button:focus-visible > svg { opacity: 1; }
+.midnight-desktop-page .os-window-active { border-color: #a6b6e17a; }
+.midnight-desktop-page .os-welcome-window { top: 94px; left: 6%; width: min(330px, 27%); }
+.midnight-welcome { position: relative; padding: 30px 28px 21px; background: linear-gradient(140deg, #2b3143, #252b3c); }
+.midnight-welcome-icon { display: grid; place-items: center; width: 54px; height: 54px; border: 1px solid #b4bfe530; border-radius: 16px; color: #bec9ed; background: #a1b3ed0a; margin-bottom: 25px; }
+.midnight-welcome > .os-eyebrow { font-family: 'Golos Text', sans-serif; font-size: 6px; letter-spacing: 1.1px; color: #9ba7c8; }
+.midnight-welcome h1 { font-family: 'Literata', serif; font-size: clamp(31px, 3.5vw, 48px); font-weight: 400; letter-spacing: -1.8px; line-height: 1.17; margin: 20px 0; color: #e0e5f4; }
+.midnight-welcome h1 > em { color: #b6c3e9; font-weight: 400; }
+.midnight-welcome > p:not(.os-eyebrow) { font-size: 11px; line-height: 1.9; color: #a3aec8; }
+.midnight-welcome .os-primary-button { margin-top: 27px; border-color: #97a8dd55; border-radius: 7px; background: #a7b6e5; color: #242d48; font-size: 11px; padding: 13px 15px; }
+.midnight-welcome .os-primary-button:hover { background: #c0cdf0; }
+.midnight-welcome-footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 25px; padding-top: 15px; border-top: 1px solid #8795ba26; color: #818fac; font-size: 7px; }
+.midnight-welcome-footer > span { display: flex; align-items: center; gap: 5px; }
+.midnight-desktop-page .os-catalog-window { top: 58px; right: 10%; width: 57%; height: clamp(570px, calc(100svh - 240px), 690px); }
+.midnight-finder-sidebar { display: flex; flex-direction: column; width: 145px; flex-shrink: 0; padding: 20px 9px 16px; border-right: 1px solid #404960; background: linear-gradient(120deg, #30394b, #293243); }
+.midnight-finder-sidebar > p { padding-inline: 10px; font-size: 6px; font-weight: 500; letter-spacing: 1px; color: #8493b1; margin-bottom: 12px; }
+.midnight-finder-sidebar > button, .midnight-finder-sidebar > a { display: flex; align-items: center; gap: 7px; padding: 9px; text-align: left; font-size: 9px; color: #b3bfd9; border-radius: 5px; }
+.midnight-finder-sidebar > button > span { flex: 1; }
+.midnight-finder-sidebar > button > small { font-size: 7px; color: #8c9bb9; }
+.midnight-finder-sidebar > button > svg { color: #9db1e6; }
+.midnight-finder-sidebar > button.active { color: #e0e6f6; background: #a6bce626; }
+.midnight-finder-sidebar > button:hover, .midnight-finder-sidebar > a:hover { background: #a6bce614; }
+.midnight-finder-sidebar > .midnight-sidebar-bottom-label { margin-top: 30px; }
+.midnight-finder-sidebar > a > svg:last-child { margin-left: auto; width: 10px; }
+.midnight-sidebar-note { margin: auto 10px 0; padding-top: 35px; }
+.midnight-sidebar-note > span { display: grid; place-items: center; width: 31px; height: 31px; border: 1px solid #9eafda42; border-radius: 8px; font-family: 'Literata', serif; font-size: 12px; color: #a6b9e2; }
+.midnight-sidebar-note > p { font-family: 'Literata', serif; font-style: italic; font-size: 9px; line-height: 1.9; color: #899bbc; margin-top: 10px; }
+.midnight-desktop-page .os-catalog-path { padding: 13px 15px; font-size: 9px; background: #2a3242; border-bottom-color: #47516b80; }
+.midnight-desktop-page .os-path-count { font-size: 7px; }
+.midnight-desktop-page .os-catalog-toolbar { padding: 12px; border-bottom-color: #404a6080; }
+.midnight-desktop-page .os-search { border-radius: 5px; background: #1c2434; border-color: #52608066; }
+.midnight-desktop-page .os-search > input { font-size: 10px; }
+.midnight-desktop-page .os-view-toggle { gap: 3px; }
+.midnight-desktop-page .os-view-toggle > button { width: 27px; border-radius: 4px; }
+.midnight-desktop-page .os-view-toggle > button.active { background: #7083ad24; border-color: #9bafd333; }
+.midnight-desktop-page .os-files { background: #232b3b; }
+.midnight-desktop-page .os-view-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 19px 15px; padding: 17px; }
+.midnight-desktop-page .os-view-grid .os-game { border: 1px solid transparent; border-radius: 7px; padding: 5px; background: transparent; }
+.midnight-desktop-page .os-view-grid .os-game:hover { background: #acbff312; border-color: #a6b4de42; }
+.midnight-desktop-page .os-view-grid .os-game-art { aspect-ratio: 1.8; border: 1px solid #9faed02e; border-radius: 5px; box-shadow: 0 4px 8px #0b102533; }
+.midnight-desktop-page .os-game-art > img { filter: saturate(.65) brightness(.85); transition: filter .2s; }
+.midnight-desktop-page .os-game:hover .os-game-art > img { filter: saturate(.9) brightness(1); }
+.midnight-desktop-page .os-game-art-mark { border-radius: 3px; border-color: #bbc9ec40; font-size: 6px; background: #27334de6; padding: 4px 5px; }
+.midnight-desktop-page .os-view-grid .os-file-number { display: none; }
+.midnight-desktop-page .os-view-grid .os-game-info { padding: 10px 3px 7px; }
+.midnight-desktop-page .os-game-info > h3 { font-size: 13px; }
+.midnight-desktop-page .os-game-version { font-size: 7px; color: #8494b7; }
+.midnight-desktop-page .os-view-grid .os-game-genre { display: none; }
+.midnight-desktop-page .os-view-grid .os-game-status { margin: 3px 3px 4px; font-size: 7px; }
+.midnight-desktop-page .os-view-grid .os-game-action { bottom: 8px; right: 7px; }
+.midnight-desktop-page .os-view-list { padding-inline: 12px; }
+.midnight-desktop-page .os-view-list .os-game { grid-template-columns: 46px minmax(0, 1fr) 82px 20px; }
+.midnight-desktop-page .os-view-list .os-file-number, .midnight-desktop-page .os-view-list .os-game-genre, .midnight-desktop-page .os-list-heading > span:nth-child(2) { display: none; }
+.midnight-desktop-page .os-list-heading { grid-template-columns: 1fr 82px 20px; background: #232b3b; font-size: 6px; }
+.midnight-desktop-page .os-view-list .os-game-info h3 { font-size: 10px; }
+.midnight-desktop-page .os-view-list .os-game-status { font-size: 7px; }
+.midnight-desktop-page .os-catalog-status { background: #2a3344; font-size: 7px; padding: 10px 12px; border-top-color: #4b587980; }
+.midnight-desktop-page .os-catalog-status > span:last-child { display: none; }
+.midnight-feature-card { position: absolute; top: 675px; left: 6%; display: flex; align-items: stretch; width: min(330px, 27%); padding: 0; background: #29344be8; border: 1px solid #b7c7ef38; border-radius: 9px; box-shadow: 0 10px 35px #0b102533; overflow: hidden; text-align: left; }
+.midnight-feature-art { width: 105px; position: relative; flex-shrink: 0; }
+.midnight-feature-art > img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.55) brightness(.75); }
+.midnight-feature-art > span { display: flex; align-items: center; gap: 4px; position: absolute; bottom: 8px; left: 7px; color: #fff; font-size: 4px; letter-spacing: .5px; text-shadow: 0 1px 5px #000; }
+.midnight-feature-art > span > svg { width: 9px; }
+.midnight-feature-card > div:last-child { position: relative; flex: 1; padding: 19px 16px 24px; }
+.midnight-feature-card > div:last-child > span { font-family: 'Literata', serif; font-size: 16px; color: #dbe2f5; }
+.midnight-feature-card small { display: block; font-size: 7px; color: #9caccd; margin-top: 9px; }
+.midnight-feature-card > div:last-child > svg { position: absolute; right: 10px; bottom: 7px; width: 13px; color: #95a9d9; }
+.midnight-feature-card:hover { background: #35425ce8; border-color: #b7c7ef75; }
+.midnight-dock { position: absolute; left: 50%; bottom: 99px; transform: translateX(-50%); gap: 17px; padding: 11px 18px 14px; border: 1px solid #c1d2ff33; border-radius: 17px; background: #52608445; backdrop-filter: blur(20px); box-shadow: 0 10px 30px #080e2640, inset 0 1px 0 #d9e6ff12; }
+.midnight-dock .dock-item { padding: 0; color: #c2cdec; transition: transform .2s; }
+.midnight-dock .dock-item > span { width: 46px; height: 43px; border: 1px solid #c2d1ff29; border-radius: 11px; background: linear-gradient(140deg, #b6c8f229, #a3b0e009); box-shadow: 0 3px 5px #0b112422; }
+.midnight-dock .dock-item > small { font-size: 7px; color: #a8b8dc; }
+.midnight-dock .dock-item:hover { transform: translateY(-4px); color: #eef2ff; }
+.midnight-dock .dock-running::after { bottom: -8px; width: 3px; height: 3px; background: #bfd1fb; }
+.midnight-dock .dock-separator { height: 38px; margin-inline: -4px; background: #c0cfff26; }
+.midnight-desktop-caption { position: absolute; left: 6%; bottom: 35px; font-family: 'Literata', serif; font-style: italic; font-size: 10px; color: #8b9dc180; }
+.midnight-desktop-page .os-system-menu { top: 43px; border-radius: 10px; background: #283144f5; backdrop-filter: blur(20px); }
+.midnight-desktop-page .os-system-menu > button, .midnight-desktop-page .os-system-menu > a { border-radius: 5px; }
+.midnight-desktop-page .os-system-menu-heading > span { border-radius: 9px; }
+.midnight-desktop-page .os-restore-catalog { border-radius: 10px; background: #293348f0; }
+@media (max-width: 1150px) {
+  .midnight-topbar { padding-inline: 18px; gap: 20px; }
+  .midnight-topbar nav { gap: 18px; }
+  .midnight-header-right { gap: 12px; }
+  .midnight-header-right > span:first-of-type { display: none; }
+  .midnight-desktop-shortcuts { right: 9px; width: 65px; }
+  .midnight-desktop-shortcuts > button, .midnight-desktop-shortcuts > a { font-size: 8px; }
+  .midnight-desktop-shortcuts > button > span, .midnight-desktop-shortcuts > a > span { width: 44px; height: 43px; }
+  .midnight-desktop-shortcuts small { font-size: 5px; }
+  .midnight-desktop-page .os-welcome-window { left: 4%; width: 27%; }
+  .midnight-welcome { padding: 24px 19px 20px; }
+  .midnight-welcome > .os-eyebrow { font-size: 5px; letter-spacing: .5px; }
+  .midnight-welcome h1 { font-size: clamp(30px, 3.8vw, 42px); }
+  .midnight-welcome > p:not(.os-eyebrow) { font-size: 10px; }
+  .midnight-welcome .os-primary-button { font-size: 10px; padding: 12px; gap: 8px; }
+  .midnight-welcome-footer { font-size: 6px; }
+  .midnight-desktop-page .os-catalog-window { right: 9%; width: 60%; }
+  .midnight-finder-sidebar { width: 118px; padding-inline: 6px; }
+  .midnight-finder-sidebar > button, .midnight-finder-sidebar > a { font-size: 8px; gap: 5px; padding-inline: 7px; }
+  .midnight-finder-sidebar > button > svg { width: 13px; }
+  .midnight-finder-sidebar > button > small { font-size: 6px; }
+  .midnight-desktop-page .os-catalog-path { padding-inline: 11px; font-size: 8px; gap: 6px; }
+  .midnight-desktop-page .os-path-count { display: none; }
+  .midnight-desktop-page .os-view-grid { gap: 16px 8px; padding: 11px; }
+  .midnight-desktop-page .os-game-info > h3 { font-size: 12px; }
+  .midnight-desktop-page .os-view-grid .os-game-status { font-size: 6px; }
+  .midnight-desktop-page .os-catalog-status { font-size: 6px; padding-inline: 10px; }
+  .midnight-feature-card { left: 4%; }
+  .midnight-feature-art { width: 35%; }
+  .midnight-dock { gap: 15px; }
+}
+@media (max-width: 760px) {
+  .midnight-topbar { height: 40px; padding-inline: 14px; gap: 18px; }
+  .midnight-brand { gap: 8px; }
+  .midnight-brand > strong { font-size: 10px; }
+  .midnight-brand > span { font-size: 23px; }
+  .midnight-topbar nav { gap: 14px; }
+  .midnight-topbar nav > button { font-size: 8px; }
+  .midnight-topbar nav > button:nth-child(2) { display: none; }
+  .midnight-header-right { gap: 9px; }
+  .midnight-header-right > svg, .midnight-language, .midnight-header-right .os-clock > span { display: none; }
+  .midnight-header-right .os-clock { font-size: 9px; }
+  .midnight-workspace { gap: 24px; }
+  .midnight-wallpaper > svg { position: fixed; height: 100svh; width: 100%; }
+  .midnight-wallpaper::after { background: linear-gradient(0deg, #152035d9, transparent); }
+  .midnight-desktop-shortcuts { display: none; }
+  .midnight-dock { padding: 11px 13px 14px; gap: 13px; border-radius: 14px; }
+  .midnight-dock .dock-item > span { width: 41px; height: 39px; border-radius: 9px; }
+  .midnight-dock .dock-item > span > svg { width: 23px; }
+  .midnight-dock .dock-item > small { font-size: 6px; }
+  .midnight-dock .dock-separator { margin-inline: -4px; height: 30px; }
+  .midnight-desktop-page .os-window-title { height: 40px; }
+  .midnight-desktop-page .os-window-buttons { gap: 6px; }
+  .midnight-desktop-page .os-window-buttons > button { width: 22px; height: 22px; }
+  .midnight-desktop-page .os-window-buttons > button > svg { width: 10px; height: 10px; opacity: .75; }
+  .midnight-desktop-page .os-window-name { font-size: 9px; padding-right: 20px; }
+  .midnight-welcome { padding: 29px 27px 23px; }
+  .midnight-welcome-icon { margin-bottom: 25px; }
+  .midnight-welcome > .os-eyebrow { font-size: 6px; letter-spacing: .8px; }
+  .midnight-welcome h1 { font-size: 48px; line-height: 1.18; margin-top: 21px; }
+  .midnight-welcome > p:not(.os-eyebrow) { font-size: 12px; }
+  .midnight-welcome .os-primary-button { padding: 15px; font-size: 12px; }
+  .midnight-welcome-footer { font-size: 7px; }
+  .midnight-desktop-page .os-catalog-window { height: 735px !important; }
+  .midnight-desktop-page .os-catalog-body { flex-direction: column; }
+  .midnight-finder-sidebar { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 5px; width: 100%; padding: 11px; border-right: 0; border-bottom: 1px solid #52618066; }
+  .midnight-finder-sidebar > p, .midnight-finder-sidebar > a, .midnight-sidebar-note { display: none; }
+  .midnight-finder-sidebar > button { padding: 8px; gap: 5px; font-size: 8px; }
+  .midnight-finder-sidebar > button > svg { display: none; }
+  .midnight-finder-sidebar > button > small { font-size: 7px; }
+  .midnight-desktop-page .os-catalog-path { padding: 11px 13px; font-size: 9px; }
+  .midnight-desktop-page .os-catalog-toolbar { padding: 11px; gap: 9px; }
+  .midnight-desktop-page .os-search { padding: 10px; }
+  .midnight-desktop-page .os-search > input { font-size: 11px; }
+  .midnight-desktop-page .os-view-toggle > button { width: 28px; }
+  .midnight-desktop-page .os-view-grid { padding: 12px; gap: 17px 10px; }
+  .midnight-desktop-page .os-game-info > h3 { font-size: 13px; }
+  .midnight-desktop-page .os-view-grid .os-game-status { font-size: 7px; }
+  .midnight-desktop-page .os-view-list .os-game { grid-template-columns: 43px minmax(0, 1fr) 76px 18px; }
+  .midnight-desktop-page .os-list-heading { grid-template-columns: 1fr 76px 18px; }
+  .midnight-desktop-page .os-catalog-status { padding: 11px; font-size: 7px; }
+  .midnight-feature-card { position: relative; inset: auto; width: 100%; order: 3; }
+  .midnight-feature-card > div:last-child { padding: 22px 18px 27px; }
+  .midnight-feature-card > div:last-child > span { font-size: 18px; }
+  .midnight-feature-card small { font-size: 8px; }
+  .midnight-feature-art { width: 110px; }
+  .midnight-feature-art > span { font-size: 5px; }
+  .midnight-desktop-caption { display: none; }
+  .midnight-wallpaper-type { font-size: 80px; bottom: 40px; left: -10px; }
+  .midnight-wallpaper-caption { font-size: 5px; bottom: 26px; left: 18px; right: auto; letter-spacing: 1.6px; }
+}

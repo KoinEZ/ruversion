@@ -1,0 +1,155 @@
+.desktop-page { min-height: 100svh; background: #b2b7d2; color: #303047; font-family: 'Golos Text', sans-serif; position: relative; }
+.desktop-menubar { display: flex; align-items: center; gap: 31px; height: 38px; background: #f1eee4; border-bottom: 2px solid #353247; padding: 0 22px; position: relative; z-index: 12; box-shadow: 0 2px 0 #ffffff70; font-size: 11px; }
+.desktop-system-logo { display: flex; align-items: center; gap: 8px; font-weight: 700; letter-spacing: -.3px; }
+.desktop-system-logo > span { font-size: 23px; color: #505c8a; line-height: 1; }
+.desktop-system-logo > sup { font-size: 7px; align-self: flex-start; margin: 5px 0 0 -5px; font-weight: 400; }
+.desktop-menubar nav { display: flex; gap: 25px; }
+.desktop-menubar nav > button { padding: 9px 0; font-size: 10px; }
+.desktop-menu-right { margin-left: auto; display: flex; gap: 17px; align-items: center; font-size: 9px; }
+.desktop-menu-right > span:first-child { display: flex; align-items: center; gap: 5px; color: #747669; }
+.desktop-menu-right i, .explorer-statusbar i { width: 5px; height: 5px; border-radius: 50%; background: #669373; display: inline-block; }
+.desktop-language { padding: 2px 4px; border: 1px solid #787685; font-size: 8px; }
+.desktop-menu-right time { font-family: 'IBM Plex Mono', monospace; font-size: 10px; }
+.desktop-workspace { position: relative; min-height: max(650px, calc(100svh - 78px)); overflow: hidden; }
+.desktop-wallpaper { position: absolute; inset: 0; overflow: hidden; background: #acb3d0; pointer-events: none; }
+.desktop-wallpaper::after { content: ''; position: absolute; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E"); mix-blend-mode: multiply; opacity: .13; }
+.desktop-wallpaper-sun { position: absolute; width: 380px; height: 380px; border-radius: 50%; background: #ead2b6; left: 18%; top: 13%; opacity: .85; }
+.desktop-mountain { position: absolute; bottom: -5%; left: -5%; width: 70%; height: 58%; background: #7e92a9; clip-path: polygon(0 67%, 9% 67%, 9% 59%, 16% 59%, 16% 48%, 22% 48%, 22% 35%, 29% 35%, 29% 22%, 36% 22%, 36% 14%, 44% 14%, 44% 28%, 51% 28%, 51% 40%, 60% 40%, 60% 48%, 70% 48%, 70% 61%, 80% 61%, 80% 70%, 100% 70%, 100% 100%, 0 100%); }
+.mountain-two { width: 85%; left: 33%; bottom: -8%; height: 65%; background: #909fb5; transform: scaleX(-1); }
+.desktop-wallpaper-grid { position: absolute; bottom: -34%; left: -50%; width: 200%; height: 70%; background-image: linear-gradient(#d8ddeb29 1px, transparent 1px), linear-gradient(90deg, #d8ddeb29 1px, transparent 1px); background-size: 60px 60px; transform: perspective(240px) rotateX(43deg); transform-origin: 50% 0; }
+.desktop-wallpaper-type { position: absolute; bottom: 12%; left: 12%; font-family: 'Literata', serif; font-size: clamp(52px, 6.1vw, 92px); line-height: 1.15; letter-spacing: -4px; color: #edf0e8a0; transform: rotate(-5deg); }
+.desktop-wallpaper-type em { font-weight: 500; }
+.desktop-wallpaper-label { position: absolute; right: 22px; bottom: 25px; font-family: 'IBM Plex Mono', monospace; font-size: 7px; line-height: 1.8; letter-spacing: 1px; color: #e7ebf2a0; text-align: right; }
+.desktop-shortcuts { position: absolute; top: 28px; left: 22px; display: flex; flex-direction: column; gap: 26px; z-index: 3; }
+.desktop-shortcuts > button, .desktop-shortcuts > a { display: flex; align-items: center; flex-direction: column; gap: 9px; width: 84px; padding: 4px; font-size: 9px; text-align: center; }
+.desktop-shortcuts > button:hover, .desktop-shortcuts > a:hover { background: #efedf526; outline: 1px dotted #33384c; }
+.desktop-shortcuts > button > span:last-child, .desktop-shortcuts > a > span:last-child { background: #b4bbd5b3; padding: 2px 3px; color: #333852; }
+.pixel-folder { width: 47px; height: 42px; display: block; filter: drop-shadow(2px 2px 0 #39456022); }
+.pixel-folder.small { width: 19px; height: 17px; filter: none; }
+.desktop-shortcut-art { display: flex; align-items: center; justify-content: center; width: 49px; height: 44px; color: #3c405b; filter: drop-shadow(2px 2px 0 #eef0ee5a); }
+.desktop-shortcut-art > svg { background: #edede7; }
+.globe-shortcut { position: relative; }.globe-shortcut > svg { background: transparent; color: #2f5362; fill: #9dccc8; }
+.globe-shortcut > svg:last-child { position: absolute; background: #f6f5e9; bottom: 1px; left: 1px; border: 1px solid #3c405b; color: #3c405b; }
+.support-shortcut > svg { background: transparent; }
+.retro-window { position: absolute; border: 2px solid #353247; background: #f2efe5; box-shadow: 5px 5px 0 #35324748; padding: 3px; }
+.retro-titlebar { height: 27px; background: #5b638b; border: 1px solid #353247; display: flex; align-items: center; justify-content: space-between; padding: 3px 4px 3px 7px; color: #faf7e9; user-select: none; cursor: grab; touch-action: none; }
+.retro-titlebar:active { cursor: grabbing; }
+.retro-titlebar > span { display: flex; align-items: center; gap: 6px; font-size: 9px; line-height: 1; font-weight: 500; }
+.retro-titlebar > button, .retro-window-controls > button { display: grid; place-items: center; width: 17px; height: 17px; border: 1px solid #353247; background: #f0ecdf; color: #353247; padding: 0; box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #b5b0a2; }
+.retro-titlebar button:active { box-shadow: inset 1px 1px 0 #777, inset -1px -1px 0 #fff; }
+.retro-window-controls { display: flex; gap: 3px; }
+.welcome-window { left: 12%; top: 69px; width: 326px; z-index: 4; }
+.welcome-window .retro-titlebar { background: #84859e; }
+.welcome-content { padding: 27px 24px 18px; text-align: center; background-image: radial-gradient(#36324713 .65px, transparent .65px); background-size: 4px 4px; }
+.welcome-disk { width: 61px; height: 61px; margin: 0 auto 20px; position: relative; display: grid; place-items: center; color: #52597c; }
+.welcome-disk > span { position: absolute; top: 15px; background: #ebe9dd; font-size: 9px; padding: 0 4px; font-weight: 700; }
+.welcome-kicker { font-family: 'IBM Plex Mono', monospace; font-size: 7px; letter-spacing: .7px; color: #91909a; }
+.welcome-content h1 { font-size: 43px; line-height: 1.13; letter-spacing: -2px; font-weight: 500; margin: 16px 0 18px; }
+.welcome-content h1 em { font-family: 'Literata', serif; color: #96535c; font-weight: 500; font-size: .95em; letter-spacing: -2px; }
+.welcome-content > p:not(.welcome-kicker) { font-size: 10px; line-height: 1.8; color: #8f8b8e; }
+.retro-button { background: #ece9df; border: 1px solid #353247; box-shadow: inset 2px 2px 0 #fff, inset -2px -2px 0 #b7b3aa, 1px 1px 0 #353247; padding: 8px 13px; font-size: 10px; }
+.retro-button:active { box-shadow: inset 2px 2px 0 #aaa, inset -2px -2px 0 #fff; }
+.welcome-open { margin: 23px auto; width: 100%; display: flex; gap: 9px; align-items: center; justify-content: center; font-weight: 500; padding: 9px 12px; }
+.welcome-open > svg:last-child { margin-left: auto; color: #96929b; }.welcome-open .pixel-folder { margin-right: auto; }
+.welcome-stats { border-top: 1px solid #c9c4bc; display: flex; justify-content: space-between; padding-top: 13px; font-size: 7px; color: #908a8e; }
+.explorer-window { z-index: 5; top: 41px; right: 4%; width: 62%; max-width: 930px; }
+.explorer-window.maximized { top: 12px; left: 12px; right: 12px; width: auto; max-width: none; }
+.explorer-menu { display: flex; align-items: center; gap: 20px; height: 29px; padding-left: 9px; border-bottom: 1px solid #c2bcb4; }
+.explorer-menu > button { padding: 4px 0; font-size: 9px; }
+.explorer-menu > button:hover { text-decoration: underline; }
+.explorer-address { display: flex; align-items: center; gap: 9px; padding: 6px; font-size: 9px; border-bottom: 1px solid #c2bcb4; }
+.explorer-address > span { color: #8e8990; font-size: 8px; padding: 0 2px; }
+.explorer-address > div { display: flex; align-items: center; gap: 7px; background: #fbf9f0; border: 1px solid #bdb8b2; box-shadow: inset 1px 1px 0 #d1cdc5; padding: 4px 6px; flex: 1; }
+.explorer-address > div > span { display: flex; align-items: center; gap: 6px; font-size: 9px; }
+.explorer-address > button { border: 1px solid #b3aeb0; display: grid; place-items: center; width: 25px; height: 25px; box-shadow: inset 1px 1px 0 #fff; }
+.explorer-toolbar { display: flex; align-items: center; gap: 10px; padding: 9px 10px; background: #eae6dc; border-bottom: 1px solid #bdb8b2; }
+.explorer-search { display: flex; align-items: center; gap: 8px; padding: 6px 8px; background: #faf8ef; border: 1px solid #bcb6b0; min-width: 0; flex: 1; }
+.explorer-search > svg { color: #9a949b; }
+.explorer-search > input { background: transparent; border: 0; outline: none; width: 100%; font-size: 10px; min-width: 0; color: #454354; }
+.explorer-toolbar > select { padding: 6px; border: 1px solid #bcb6b0; background: #faf8ef; font-size: 9px; color: #605c6a; }
+.explorer-view { display: flex; gap: 3px; }
+.explorer-view > button { display: grid; place-items: center; width: 27px; height: 27px; border: 1px solid transparent; padding: 0; color: #96909a; }
+.explorer-view > button.active { border: 1px solid #b6afb2; box-shadow: inset 1px 1px 0 #aaa49d, inset -1px -1px 0 #faf7ee; color: #464459; }
+.explorer-files { padding: 17px 15px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 17px; height: clamp(300px, calc(100svh - 315px), 510px); overflow-y: auto; align-content: start; background: #faf8ef; scrollbar-color: #b9b4bc #e8e4d9; scrollbar-width: thin; border: 1px solid #bdb8b2; border-top: 0; }
+.desktop-game { display: flex; flex-direction: column; align-items: center; padding: 5px; min-width: 0; border: 1px solid transparent; }
+.desktop-game:hover, .desktop-game:focus-visible { border: 1px dotted #6e6d91; background: #e7e6f2; }
+.desktop-game-thumbnail { width: 100%; aspect-ratio: 2; border: 1px solid #aaa4ae; box-shadow: 2px 2px 0 #e0dbd0; position: relative; margin-bottom: 9px; }
+.desktop-game-thumbnail > img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.7); }
+.desktop-game:hover img { filter: saturate(1); }
+.desktop-game-thumbnail > span { position: absolute; right: 4px; bottom: 4px; font-family: 'IBM Plex Mono', monospace; font-size: 6px; background: #f0efe5; color: #5b5670; border: 1px solid #7f798f; padding: 2px 3px; }
+.desktop-game-name { font-size: 10px; letter-spacing: -.2px; text-align: center; line-height: 1.5; padding: 0 2px; }
+.desktop-game-genre { display: none; }
+.desktop-file-status { display: flex; align-items: center; justify-content: center; gap: 4px; font-size: 7px; color: #7c8b7a; margin-top: 5px; }
+.desktop-file-status i { width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+.file-beta { color: #a88a4f; }.file-partial { color: #b98069; }.file-archive { color: #969097; }
+.explorer-statusbar { display: flex; gap: 3px; padding-top: 3px; font-size: 8px; color: #847f89; }
+.explorer-statusbar > span { padding: 6px 8px; border: 1px solid #c6c0b9; box-shadow: inset 1px 1px 0 #d9d3ca; display: flex; align-items: center; gap: 5px; }
+.explorer-statusbar > span:first-child { flex: 1; }.explorer-statusbar > span:nth-child(2) { flex: 1.4; }.explorer-statusbar > span:last-child { min-width: 57px; justify-content: space-between; }
+.explorer-statusbar i { width: 4px; height: 4px; }
+.resize-grip { background: repeating-linear-gradient(135deg, transparent 0 2px, #aaa3ae 2px 3px); width: 12px; height: 12px; clip-path: polygon(100% 0, 100% 100%, 0 100%); }
+.explorer-files.list-view { display: flex; flex-direction: column; gap: 0; padding: 0; }
+.explorer-list-heading { display: grid; grid-template-columns: 1fr 120px 110px; padding: 9px 17px; font-size: 8px; background: #f0ede2; border-bottom: 1px solid #cec8c3; position: sticky; top: 0; z-index: 1; }
+.list-view .desktop-game { display: grid; grid-template-columns: 37px 1fr 120px 110px; padding: 8px 15px; border: 0; border-bottom: 1px solid #e6e0d7; gap: 7px; }
+.list-view .desktop-game-thumbnail { width: 30px; height: 20px; margin: 0; }
+.list-view .desktop-game-thumbnail > span { display: none; }
+.list-view .desktop-game-name { text-align: left; font-size: 11px; }
+.list-view .desktop-game-genre { display: block; font-size: 8px; color: #9d969e; text-align: left; }
+.list-view .desktop-file-status { justify-content: flex-start; margin: 0; }
+.desktop-postit { position: absolute; z-index: 4; left: 22%; bottom: 32px; background: #f3dc9e; width: 165px; padding: 19px 17px 13px; transform: rotate(7deg); box-shadow: 2px 3px 0 #34324725; }
+.postit-tape { position: absolute; left: 50%; top: -8px; transform: translateX(-50%) rotate(-4deg); width: 63px; height: 18px; background: #f5ead690; }
+.desktop-postit > svg { position: absolute; right: 11px; top: 11px; color: #a17b4b; }
+.desktop-postit > p { font-family: 'Golos Text', sans-serif; font-size: 11px; line-height: 1.6; color: #8e7149; }
+.desktop-postit > p > strong { font-weight: 500; color: #685a4b; }
+.desktop-postit > span:last-child { display: block; text-align: right; font-size: 8px; margin-top: 7px; color: #a18760; }
+.desktop-restore { position: absolute; top: 30%; right: 27%; z-index: 3; display: flex; flex-direction: column; align-items: center; gap: 15px; color: #f6f1e8; font-size: 12px; padding: 20px; }
+.desktop-taskbar { display: flex; align-items: center; gap: 8px; background: #e9e5dc; border-top: 2px solid #f8f5e9; box-shadow: 0 -1px 0 #353247; padding: 4px 7px; height: 40px; position: relative; z-index: 15; }
+.desktop-start { font-weight: 600; font-size: 11px; display: flex; align-items: center; gap: 6px; padding: 4px 10px; height: 29px; }
+.desktop-start > span { font-size: 20px; color: #505c8a; line-height: 1; }
+.desktop-start.active { box-shadow: inset 2px 2px 0 #9a94a3, inset -2px -2px 0 #fff; }
+.taskbar-separator { height: 27px; width: 2px; border-left: 1px solid #b2acac; border-right: 1px solid #fffaf0; margin-inline: 2px; }
+.desktop-task { border: 1px solid #c0b9b9; box-shadow: inset 1px 1px 0 #fffaf0, 1px 1px 0 #9b95a0; min-width: 170px; height: 28px; display: flex; align-items: center; gap: 7px; font-size: 9px; padding: 5px 10px; text-align: left; }
+.desktop-task.task-active { box-shadow: inset 1px 1px 0 #9b95a0, 1px 1px 0 #fffaf0; background: #f8f4e8; border-color: #b1aab1; }
+.taskbar-right { margin-left: auto; display: flex; align-items: center; gap: 9px; border: 1px solid #c6c0bd; box-shadow: inset 1px 1px 0 #d2ccc5; padding: 6px 10px; font-size: 8px; color: #8b838c; }
+.taskbar-right > i { height: 13px; border-left: 1px solid #c1b9c0; }
+.theme-desktop .version-switcher { bottom: 58px; }
+.desktop-start-menu { position: absolute; left: 6px; bottom: 41px; z-index: 35; display: flex; width: 255px; border: 2px solid #353247; background: #ede9de; box-shadow: inset 2px 2px 0 #fff, 4px 4px 0 #35324744; padding: 3px; }
+.start-menu-brand { writing-mode: vertical-rl; transform: rotate(180deg); background: #5b638b; color: #dddde9; font-size: 22px; font-weight: 650; padding: 10px 7px; letter-spacing: 1px; }
+.start-menu-brand > span { font-weight: 400; font-size: 16px; margin-top: 5px; }
+.desktop-start-menu > div:last-child { flex: 1; }
+.desktop-start-menu button, .desktop-start-menu a { display: flex; align-items: center; gap: 12px; padding: 15px 12px; width: 100%; font-size: 10px; text-align: left; }
+.desktop-start-menu button:hover, .desktop-start-menu a:hover { background: #5b638b; color: #fff7e8; }
+.desktop-start-menu button > svg:last-child:not(:first-child) { margin-left: auto; }
+.desktop-menu-backdrop { position: fixed; inset: 38px 0 40px; z-index: 30; cursor: default; }
+@media (min-width: 1600px) { .welcome-window { left: 14%; top: 95px; width: 350px; }.welcome-content { padding: 35px 28px 22px; }.welcome-content h1 { font-size: 46px; }.explorer-window { top: 58px; right: 6%; width: 60%; }.explorer-files { height: clamp(380px, calc(100svh - 340px), 610px); } }
+@media (max-width: 1150px) { .desktop-shortcuts { left: 14px; }.welcome-window { left: 11%; width: 287px; top: 81px; }.welcome-content { padding: 23px 19px 17px; }.welcome-content h1 { font-size: 37px; }.explorer-window { width: 62%; right: 3%; }.explorer-files { gap: 16px 10px; padding: 14px 10px; }.desktop-game-name { font-size: 9px; }.desktop-file-status { font-size: 6px; }.desktop-game-thumbnail { margin-bottom: 7px; }.desktop-postit { right: 6%; width: 150px; }.desktop-wallpaper-type { left: 13%; bottom: 13%; font-size: 66px; } }
+@media (min-width: 761px) and (max-height: 800px) { .desktop-postit { display: none; } }
+@media (max-width: 760px) {
+  .desktop-workspace { min-height: 1290px; }
+  .desktop-shortcuts { flex-direction: row; left: 30px; right: 30px; top: 24px; justify-content: space-between; gap: 15px; }
+  .desktop-shortcuts > button, .desktop-shortcuts > a { width: 100px; }
+  .desktop-menubar { gap: 23px; padding-inline: 17px; }
+  .desktop-menubar nav { gap: 17px; }
+  .desktop-menu-right { gap: 11px; }
+  .welcome-window { left: 8%; top: 142px; width: 300px; }
+  .welcome-content { padding-top: 21px; }
+  .welcome-content h1 { font-size: 40px; }
+  .welcome-disk { margin-bottom: 12px; height: 50px; }
+  .explorer-window { top: 515px; left: 7%; right: 7%; width: auto; }
+  .explorer-files { height: 440px; gap: 22px 16px; }
+  .explorer-window.maximized { top: 140px; left: 15px; right: 15px; }
+  .explorer-window.maximized .explorer-files { height: 900px; }
+  .desktop-postit { top: 212px; left: auto; bottom: auto; right: 8%; width: 175px; }
+  .desktop-postit > p { font-size: 12px; }
+  .desktop-wallpaper-type { bottom: 4%; font-size: 60px; left: 10%; }
+  .desktop-wallpaper-sun { top: 19%; left: 24%; }
+  .desktop-wallpaper-label { bottom: 14px; }
+  .desktop-wallpaper-grid { bottom: -18%; height: 45%; }
+  .desktop-mountain { height: 44%; bottom: 0; }
+  .desktop-restore { top: 55%; right: 27%; }
+  .desktop-task { min-width: 145px; }
+  .taskbar-right > span, .taskbar-right > i { display: none; }
+  .desktop-taskbar { padding-right: 10px; }
+  .list-view .desktop-game { grid-template-columns: 37px 1fr 110px 90px; }
+  .explorer-list-heading { grid-template-columns: 1fr 110px 90px; }
+}
+@media (max-width: 580px) { .desktop-menubar { height: 35px; gap: 18px; padding-inline: 10px; font-size: 9px; }.desktop-system-logo { font-size: 10px; gap: 5px; }.desktop-system-logo > span { font-size: 21px; }.desktop-system-logo > sup { font-size: 6px; margin-left: -2px; }.desktop-menubar nav { gap: 13px; }.desktop-menubar nav > button { font-size: 8px; }.desktop-menubar nav > button:last-child { display: none; }.desktop-menu-right { gap: 9px; }.desktop-menu-right > span:first-child { display: none; }.desktop-menu-right time { font-size: 8px; }.desktop-menu-right > svg { display: none; }.desktop-language { font-size: 7px; padding: 1px 3px; }.desktop-workspace { min-height: 1325px; }.desktop-shortcuts { left: 12px; right: 12px; top: 21px; gap: 10px; }.desktop-shortcuts > button, .desktop-shortcuts > a { width: 76px; font-size: 7px; gap: 7px; padding-inline: 0; }.desktop-shortcuts .pixel-folder { width: 39px; height: 37px; }.desktop-shortcut-art { height: 37px; width: 40px; }.desktop-shortcut-art > svg { width: 33px; }.globe-shortcut > svg:last-child { width: 13px; }.welcome-window { width: 275px; left: 50%; top: 127px; margin-left: -137.5px; }.welcome-content { padding: 20px 20px 14px; }.welcome-content h1 { font-size: 37px; margin: 13px 0 15px; }.welcome-content > p:not(.welcome-kicker) { font-size: 9px; }.welcome-open { margin: 19px auto; padding-block: 8px; font-size: 9px; }.welcome-stats { font-size: 6px; }.welcome-kicker { font-size: 6px; }.welcome-disk { height: 45px; margin-bottom: 13px; }.welcome-disk > svg { width: 36px; }.welcome-disk > span { font-size: 8px; top: 10px; }.desktop-postit { top: 1140px; right: 8%; width: 145px; z-index: 2; }.desktop-postit > p { font-size: 12px; }.explorer-window { top: 532px; left: 10px; right: 10px; width: auto; }.retro-titlebar > span { font-size: 8px; }.retro-titlebar { height: 26px; }.explorer-menu { gap: 18px; height: 27px; }.explorer-menu > button { font-size: 8px; }.explorer-address { padding: 5px; gap: 6px; }.explorer-address > span { font-size: 7px; }.explorer-address > div > span { font-size: 8px; }.explorer-toolbar { padding: 7px; gap: 6px; }.explorer-search { padding: 6px; gap: 5px; }.explorer-search > input { font-size: 9px; }.explorer-toolbar > select { font-size: 8px; padding: 6px 2px; width: 88px; }.explorer-view { gap: 1px; }.explorer-view > button { width: 22px; height: 25px; }.explorer-view > button > svg { width: 13px; }.explorer-files { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 12px 9px; gap: 15px 10px; height: 435px; }.desktop-game-name { font-size: 9px; }.desktop-file-status { font-size: 6px; }.explorer-statusbar { font-size: 6px; }.explorer-statusbar > span { padding: 5px; }.explorer-statusbar > span:last-child { min-width: 39px; }.explorer-window.maximized { top: 117px; left: 7px; right: 7px; }.explorer-window.maximized .explorer-files { height: 940px; }.list-view .desktop-game { grid-template-columns: 30px 1fr 67px; padding: 9px 7px; gap: 6px; }.list-view .desktop-game-name { font-size: 9px; }.list-view .desktop-game-genre { display: none; }.list-view .desktop-file-status { font-size: 6px; }.explorer-list-heading { grid-template-columns: 1fr 67px; padding-inline: 10px; font-size: 7px; }.explorer-list-heading > span:nth-child(2) { display: none; }.desktop-wallpaper-type { bottom: 14%; left: 10%; font-size: 43px; letter-spacing: -2px; opacity: .7; }.desktop-wallpaper-sun { top: 15%; width: 290px; height: 290px; left: 27%; }.desktop-wallpaper-label { font-size: 5px; bottom: 15px; right: 15px; }.desktop-taskbar { height: 39px; gap: 7px; padding-inline: 6px; }.desktop-start { padding-inline: 7px; font-size: 9px; }.desktop-start > span { font-size: 18px; }.desktop-task { min-width: 0; padding-inline: 7px; flex: 1; font-size: 8px; }.welcome-task { display: none; }.taskbar-right { font-size: 7px; padding: 6px; }.desktop-restore { top: 50%; left: 20%; right: 20%; font-size: 10px; }.desktop-start-menu { width: 240px; }.desktop-menu-backdrop { inset-top: 35px; }.theme-desktop .version-switcher { bottom: 53px; } }

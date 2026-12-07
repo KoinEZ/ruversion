@@ -1,0 +1,445 @@
+[
+  {
+    "slug": "fooles-world",
+    "title": "Foole’s World",
+    "appId": 5134970,
+    "genre": "Новелла",
+    "status": "ready",
+    "version": "",
+    "description": "Небольшая тест-новелла с приятным визуалом. Теперь и на русском.",
+    "installation": [
+      "Распакуйте архив.",
+      "Скопируйте содержимое в папку игры с заменой файлов."
+    ],
+    "note": "",
+    "downloads": [
+      {
+        "label": "Foole's World RU.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/fooles-world/refs/heads/main/Foole's%20World%20RU.zip"
+      }
+    ],
+    "image": "/images/fooles-world.jpg",
+    "screenshot": "/images/fooles-world-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/bb307c2c-4a2f-4131-90fc-ed9a56649486",
+    "repository": "https://github.com/KoinEZ/fooles-world"
+  },
+  {
+    "slug": "babbdi",
+    "title": "BABBDI",
+    "appId": 2240530,
+    "genre": "Приключение",
+    "status": "ready",
+    "version": "1.0",
+    "description": "Затерянный город, странные жители и путь наружу. Атмосфера оригинала сохранена — вместе с его опечатками.",
+    "installation": [
+      "Распакуйте архив.",
+      "Перенесите содержимое в папку с игрой, подтвердив замену файлов."
+    ],
+    "note": "",
+    "downloads": [
+      {
+        "label": "BabbdiRu_v1.0.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/babbdi/refs/heads/main/BabbdiRu_v1.0.zip"
+      }
+    ],
+    "image": "/images/babbdi.jpg",
+    "screenshot": "/images/babbdi-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/1340913d-a01a-4408-8133-0959a44b230d",
+    "repository": "https://github.com/KoinEZ/babbdi"
+  },
+  {
+    "slug": "missed-messages",
+    "title": "missed messages.",
+    "appId": 812810,
+    "genre": "Новелла",
+    "status": "ready",
+    "version": "",
+    "description": "Тихая история о сообщениях, которые могут изменить всё.",
+    "installation": [
+      "Распакуйте архив.",
+      "Скопируйте содержимое архива в папку с игрой."
+    ],
+    "note": "",
+    "downloads": [
+      {
+        "label": "missedmessages_ru.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/missed-messages/refs/heads/main/missedmessages_ru.zip"
+      }
+    ],
+    "image": "/images/missed-messages.jpg",
+    "screenshot": "/images/missed-messages-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/e9bb9cda-be3e-4a16-bf47-eb0994df6eb1",
+    "repository": "https://github.com/KoinEZ/missed-messages"
+  },
+  {
+    "slug": "nowhere-prophet",
+    "title": "Nowhere Prophet",
+    "appId": 681730,
+    "genre": "Стратегия",
+    "status": "ready",
+    "version": "1.1",
+    "description": "Проведите свой караван через постапокалипсис. Переведены диалоги, события, карты и интерфейс — 1505 строк.",
+    "installation": [
+      "Откройте папку игры через Steam → Свойства → Установленные файлы → Обзор.",
+      "В подпапке NowhereProphet_Data замените resources.assets файлом из архива.",
+      "В игре выберите OPTIONS → GAME → LANGUAGE → Русский."
+    ],
+    "note": "",
+    "downloads": [
+      {
+        "label": "NowhereProphet-RU-v1.1.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/nowhere-prophet/refs/heads/main/NowhereProphet-RU-v1.1.zip"
+      }
+    ],
+    "image": "/images/nowhere-prophet.jpg",
+    "screenshot": "/images/nowhere-prophet-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/2723d74f-487c-4453-8829-6ea36eefc202",
+    "repository": "https://github.com/KoinEZ/nowhere-prophet"
+  },
+  {
+    "slug": "virtual-cottage",
+    "title": "Virtual Cottage",
+    "appId": 1369320,
+    "genre": "Медитативная",
+    "status": "ready",
+    "version": "",
+    "description": "Маленький уютный дом для больших планов. Перевод интерфейса вашего тихого рабочего пространства.",
+    "installation": [],
+    "note": "В репозитории нет отдельной инструкции по установке. Сверьтесь с файлами внутри архива и исходной публикацией автора.",
+    "downloads": [
+      {
+        "label": "Virtual Cottage.zip",
+        "url": "https://github.com/KoinEZ/virtual-cottage/releases/download/virtual-cottage/Virtual.Cottage.zip"
+      }
+    ],
+    "image": "/images/virtual-cottage.jpg",
+    "screenshot": "/images/virtual-cottage.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/d402bf7d-6f81-4c7a-a529-7cec3e8773e0",
+    "repository": "https://github.com/KoinEZ/virtual-cottage"
+  },
+  {
+    "slug": "lost-in-vivo",
+    "title": "Lost in Vivo",
+    "appId": 963710,
+    "genre": "Хоррор",
+    "status": "ready",
+    "version": "3.0.3",
+    "description": "Камерный хоррор от первого лица. Переведены текст и часть текстур; версия для Steam 3.0.3.",
+    "installation": [],
+    "note": "Нужно начать новую игру: старые сохранения несовместимы с переведёнными названиями предметов. Если пропал звук, измените громкость в игровом микшере. Инструкция по установке в README не указана.",
+    "downloads": [
+      {
+        "label": "Lost.in.Vivo.RU-3.0.3.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/lost-in-vivo/refs/heads/main/Lost.in.Vivo.RU-3.0.3.zip"
+      }
+    ],
+    "image": "/images/lost-in-vivo.jpg",
+    "screenshot": "/images/lost-in-vivo.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/64329f76-c3ee-41f3-b3ed-c304baeb1436",
+    "repository": "https://github.com/KoinEZ/lost-in-vivo"
+  },
+  {
+    "slug": "the-letter-horror-visual-novel",
+    "title": "The Letter",
+    "appId": 460430,
+    "genre": "Новелла",
+    "status": "ready",
+    "version": "2.3.3",
+    "description": "Семь судеб и одно проклятое письмо. Доработан частичный перевод, переведены оставшиеся главы.",
+    "installation": [
+      "Распакуйте архив для вашей версии игры в папку с игрой.",
+      "Запустите батник установки: он также очищает кэш локализации.",
+      "В настройках выберите «русский» с маленькой буквы, без пометки BETA."
+    ],
+    "note": "Машинный перевод с проверкой. Если язык не появился, повторно запустите очистку кэша из архива.",
+    "downloads": [
+      {
+        "label": "The Letter 2.3.3 русификатор.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/the-letter-horror-visual-novel/refs/heads/main/The%20Letter%202.3.3%20%D1%80%D1%83%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80.zip"
+      },
+      {
+        "label": "The Letter русификатор.zip",
+        "url": "https://github.com/KoinEZ/the-letter-horror-visual-novel/releases/download/the-letter-horror-visual-novel/The.Letter.zip"
+      }
+    ],
+    "image": "/images/the-letter-horror-visual-novel.jpg",
+    "screenshot": "/images/the-letter-horror-visual-novel.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/4f2eea23-9be4-4e61-915d-a5d3d8194c35",
+    "repository": "https://github.com/KoinEZ/the-letter-horror-visual-novel"
+  },
+  {
+    "slug": "beecarbonize",
+    "title": "Beecarbonize",
+    "appId": 2486750,
+    "genre": "Стратегия",
+    "status": "ready",
+    "version": "1.1",
+    "description": "Будущее планеты в ваших картах. Переведены меню, карты, события, обучение и энциклопедия — более 6000 слов.",
+    "installation": [
+      "Откройте папку игры через Steam → Свойства → Установленные файлы → Обзор.",
+      "Поместите оба файла из архива в подпапку Beecarbonize_Data с заменой.",
+      "Запустите игру и выберите язык кнопкой RU."
+    ],
+    "note": "",
+    "downloads": [
+      {
+        "label": "Beecarbonize-RU-v1.1.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/beecarbonize/refs/heads/main/Beecarbonize-RU-v1.1.zip"
+      }
+    ],
+    "image": "/images/beecarbonize.jpg",
+    "screenshot": "/images/beecarbonize.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/83afd626-35ab-4a42-aa0a-add6e31c1a71",
+    "repository": "https://github.com/KoinEZ/beecarbonize"
+  },
+  {
+    "slug": "alice-nation",
+    "title": "Alice Nation",
+    "appId": 3755350,
+    "genre": "Приключение",
+    "status": "ready",
+    "version": "1.0.6",
+    "description": "Причудливые диалоги и игра слов. Две версии перевода: для 1.0.6 и универсальный рантайм-патч.",
+    "installation": [
+      "Выберите архив для версии 1.0.6 или универсальный патч v2.",
+      "Перенесите файлы из архива в папку с игрой."
+    ],
+    "note": "В универсальном патче около 90 строк останутся на английском.",
+    "downloads": [
+      {
+        "label": "AliceNation_RUS_1.0.6.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/alice-nation/refs/heads/main/AliceNation_RUS_1.0.6.zip"
+      },
+      {
+        "label": "AliceNation_RUS_v2.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/alice-nation/refs/heads/main/AliceNation_RUS_v2.zip"
+      }
+    ],
+    "image": "/images/alice-nation.jpg",
+    "screenshot": "/images/alice-nation-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/832d9610-74ce-42c0-92fb-b511d7dbe0bf",
+    "repository": "https://github.com/KoinEZ/alice-nation"
+  },
+  {
+    "slug": "repel-the-rifts",
+    "title": "Repel The Rifts",
+    "appId": 3686580,
+    "genre": "Стратегия",
+    "status": "ready",
+    "version": "",
+    "description": "Защитите свой мир от разломов в этом tower defense рогалике.",
+    "installation": [],
+    "note": "Обновления игры могут сбрасывать перевод. Отдельная инструкция по установке в README не опубликована; проверьте содержимое архива и исходный пост.",
+    "downloads": [
+      {
+        "label": "Repel_The_Rifts_RU.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/repel-the-rifts/refs/heads/main/Repel_The_Rifts_RU.zip"
+      }
+    ],
+    "image": "/images/repel-the-rifts.jpg",
+    "screenshot": "/images/repel-the-rifts.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/dee0429c-3a8f-488f-9c75-09ebecc53511",
+    "repository": "https://github.com/KoinEZ/repel-the-rifts"
+  },
+  {
+    "slug": "playable-archive",
+    "title": "Playable Archive",
+    "appId": 5356470,
+    "genre": "Хоррор",
+    "status": "ready",
+    "version": "",
+    "description": "Короткий мини-хоррор по мотивам отменённой Paranormal Activity: Threshold.",
+    "installation": [],
+    "note": "Отдельная инструкция по установке в README не опубликована. Проверьте содержимое архива и исходную публикацию автора.",
+    "downloads": [
+      {
+        "label": "Playable_Archive_ru.zip",
+        "url": "https://github.com/KoinEZ/playable-archive/releases/download/playable-archive/Playable_Archive_ru.zip"
+      }
+    ],
+    "image": "/images/playable-archive.jpg",
+    "screenshot": "/images/playable-archive-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/e3b3d239-7cf9-4ba3-b00a-229ce45137af",
+    "repository": "https://github.com/KoinEZ/playable-archive"
+  },
+  {
+    "slug": "the-yawhg",
+    "title": "The Yawhg",
+    "appId": 269030,
+    "genre": "Приключение",
+    "status": "ready",
+    "version": "",
+    "description": "Шесть недель до катастрофы. Текстовый квест с кооперативом, неожиданными развилками и яркими иллюстрациями.",
+    "installation": [],
+    "note": "Перевод сделан на основе более ранней версии: возможен конфликт с актуальной версией в Steam. Инструкция по установке в README не указана.",
+    "downloads": [
+      {
+        "label": "The Yawhg русификатор.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/the-yawhg/refs/heads/main/The%20Yawhg%20%D1%80%D1%83%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80.zip"
+      }
+    ],
+    "image": "/images/the-yawhg.jpg",
+    "screenshot": "/images/the-yawhg.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/3172b612-6650-46bc-bd79-095d34a33f58",
+    "repository": "https://github.com/KoinEZ/the-yawhg"
+  },
+  {
+    "slug": "the-test",
+    "title": "The Test",
+    "appId": 1241510,
+    "genre": "Хоррор",
+    "status": "ready",
+    "version": "",
+    "description": "Готовы ответить на несколько вопросов? Русский перевод первой части с адаптацией под контекст.",
+    "installation": [],
+    "note": "Отдельная инструкция по установке в README не опубликована. Проверьте содержимое архива и исходную публикацию.",
+    "downloads": [
+      {
+        "label": "The Test русификатор.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/the-test/refs/heads/main/The%20Test%20%D1%80%D1%83%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80.zip"
+      }
+    ],
+    "image": "/images/the-test.jpg",
+    "screenshot": "/images/the-test.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/c4711447-f549-4d61-bcf6-569fefdd362e",
+    "repository": "https://github.com/KoinEZ/the-test"
+  },
+  {
+    "slug": "chinese-parents",
+    "title": "Chinese Parents",
+    "appId": 736190,
+    "genre": "Симулятор",
+    "status": "ready",
+    "version": "1.1",
+    "description": "История взросления, семейных ожиданий и собственных решений. Переведены основной текст и изображения.",
+    "installation": [
+      "Распакуйте содержимое архива в папку игры.",
+      "Подтвердите замену файлов."
+    ],
+    "note": "",
+    "downloads": [
+      {
+        "label": "ChineseParents-RU-v1.1.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/chinese-parents/refs/heads/main/ChineseParents-RU-v1.1.zip"
+      }
+    ],
+    "image": "/images/chinese-parents.jpg",
+    "screenshot": "/images/chinese-parents.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/9199adf1-0b41-4109-8a07-8229a7a9365c",
+    "repository": "https://github.com/KoinEZ/chinese-parents"
+  },
+  {
+    "slug": "sisyphus-reborn",
+    "title": "Sisyphus Reborn",
+    "appId": 517910,
+    "genre": "Приключение",
+    "status": "ready",
+    "version": "1.0",
+    "description": "Небольшая история о смысле и бесконечности. Переведены реплики, описания комнат, предметов и меню.",
+    "installation": [
+      "Распакуйте архив в папку с игрой: шрифты должны находиться рядом с .exe.",
+      "Запустите файл «Установить русификатор»."
+    ],
+    "note": "",
+    "downloads": [
+      {
+        "label": "Sisyphus.Reborn.RU.1.0.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/sisyphus-reborn/refs/heads/main/Sisyphus.Reborn.RU.1.0.zip"
+      }
+    ],
+    "image": "/images/sisyphus-reborn.jpg",
+    "screenshot": "/images/sisyphus-reborn.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/0c5ea437-e7ca-432c-9ac3-c397d4af2abc",
+    "repository": "https://github.com/KoinEZ/sisyphus-reborn"
+  },
+  {
+    "slug": "out-there-somewhere",
+    "title": "Out There Somewhere",
+    "appId": 263980,
+    "genre": "Платформер",
+    "status": "ready",
+    "version": "",
+    "description": "Пазл-платформер с портальной пушкой. Диалоги, интерфейс, меню и обучение на русском.",
+    "installation": [
+      "Перенесите ots.swf из архива в папку игры или запустите install.bat.",
+      "В настройках выберите русский язык."
+    ],
+    "note": "В нескольких строках используется псевдокириллица из-за ограничений внешнего шрифта.",
+    "downloads": [
+      {
+        "label": "Out.There.Somewhere.RU.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/out-there-somewhere/refs/heads/main/Out.There.Somewhere.RU.zip"
+      }
+    ],
+    "image": "/images/out-there-somewhere.jpg",
+    "screenshot": "/images/out-there-somewhere-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/154753e5-d0f6-49e6-a203-bf8bb56dbb4a",
+    "repository": "https://github.com/KoinEZ/out-there-somewhere"
+  },
+  {
+    "slug": "fireside-feelings",
+    "title": "Fireside Feelings",
+    "appId": 2990600,
+    "genre": "Медитативная",
+    "status": "beta",
+    "version": "BETA",
+    "description": "Разговоры у костра на вашем языке. Переведены интерфейс и сообщения игроков; русский текст отправляется на английском.",
+    "installation": [
+      "Распакуйте архив в папку, желательно без кириллицы в пути.",
+      "Запустите install.bat — скрипт найдёт игру.",
+      "У костра подождите 5–10 секунд, затем нажмите ЛКМ или пробел.",
+      "Чтобы отключить перевод чата, запустите chat_off.bat рядом с .exe."
+    ],
+    "note": "Бета-версия. Для чата нужен интернет; скорость и доступность перевода зависят от внешних сервисов.",
+    "downloads": [
+      {
+        "label": "FiresideFeelings_ru.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/fireside-feelings/refs/heads/main/FiresideFeelings_ru.zip"
+      }
+    ],
+    "image": "/images/fireside-feelings.jpg",
+    "screenshot": "/images/fireside-feelings-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/2de56be2-e793-4cea-ac6b-1a3141095318",
+    "repository": "https://github.com/KoinEZ/fireside-feelings"
+  },
+  {
+    "slug": "seen",
+    "title": "Seen",
+    "appId": 1069740,
+    "genre": "Платформер",
+    "status": "partial",
+    "version": "0.7",
+    "description": "История в мире света и тени. Переведена только часть игры; работа отложена из-за технических ограничений.",
+    "installation": [
+      "Запустите install.bat из архива.",
+      "Либо перенесите файлы в папку игры → MG3 → Content → Paks с заменой."
+    ],
+    "note": "Перевод не завершён. Часть текста остаётся на английском.",
+    "downloads": [
+      {
+        "label": "Seen-RU-v0.7.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/seen/refs/heads/main/Seen-RU-v0.7.zip"
+      }
+    ],
+    "image": "/images/seen.jpg",
+    "screenshot": "/images/seen.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/8165712d-60fa-46b2-ad81-492a18c7e38e",
+    "repository": "https://github.com/KoinEZ/seen"
+  },
+  {
+    "slug": "psycho-sleuth",
+    "title": "Psycho-Sleuth",
+    "appId": 3432860,
+    "genre": "Новелла",
+    "status": "archive",
+    "version": "1.0",
+    "description": "Детективная игра в духе Danganronpa. Автор завершил работу над этой версией.",
+    "installation": [],
+    "note": "Файлов для скачивания в репозитории и релизе сейчас нет. Обновления не планируются; для лицензии автор рекомендует другие переводы.",
+    "downloads": [],
+    "image": "/images/psycho-sleuth.jpg",
+    "screenshot": "/images/psycho-sleuth-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/d0bbf242-0fe3-4900-84a4-22d7549aebc5",
+    "repository": "https://github.com/KoinEZ/psycho-sleuth"
+  }
+]

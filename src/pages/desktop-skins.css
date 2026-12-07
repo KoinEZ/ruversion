@@ -1,0 +1,390 @@
+/* Every edition uses desktop.css for panel geometry and responsive layout. */
+.theme-desktop-lagoon {
+  --accent: #536e70;
+  --surface: #f2f1e9;
+  --ink: #303b3a;
+  --retro-bg: #9baead;
+  --retro-ink: #303b3a;
+  --retro-muted: #626964;
+  --retro-border: #4a5552;
+  --retro-seam: #c6c8bf;
+  --retro-panel: #e9eae2;
+  --retro-input: #f7f7ef;
+  --retro-toolbar: #e1e3db;
+  --retro-titlebar: linear-gradient(90deg, #536b6c, #6b8180);
+  --retro-welcome-titlebar: #64736f;
+  --retro-title-ink: #f8f7ed;
+  --retro-highlight: #fffef7;
+  --retro-shade: #b8bdb3;
+  --retro-shadow: #374c4233;
+  --retro-hover: #e4e9e2;
+  --retro-heading-accent: #a16b59;
+  --retro-note: #e9dbb0;
+  --retro-note-ink: #75674d;
+  --retro-ready: #61765d;
+  --retro-beta: #927b4d;
+  --retro-partial: #a16c5b;
+  --retro-folder: #dfc78c;
+  --retro-folder-line: #555548;
+  --retro-folder-shade: #b99b5f;
+  --retro-globe: #a2b7b2;
+  --retro-shortcut: #344947;
+  --retro-caption: #dce5da70;
+}
+
+.theme-desktop-sakura {
+  --accent: #75616c;
+  --surface: #f5f1e9;
+  --ink: #3d383d;
+  --retro-bg: #aaa5af;
+  --retro-ink: #3d383d;
+  --retro-muted: #6e676a;
+  --retro-border: #575057;
+  --retro-seam: #cec8c3;
+  --retro-panel: #eeebe4;
+  --retro-input: #faf7f0;
+  --retro-toolbar: #e6e2dc;
+  --retro-titlebar: #6b606d;
+  --retro-welcome-titlebar: #726773;
+  --retro-title-ink: #fbf6ee;
+  --retro-highlight: #fffdf6;
+  --retro-shade: #beb7b5;
+  --retro-shadow: #5144512b;
+  --retro-hover: #ece6e8;
+  --retro-heading-accent: #9b6c78;
+  --retro-note: #e8e0ca;
+  --retro-note-ink: #7e715e;
+  --retro-ready: #6c7a65;
+  --retro-beta: #917a4c;
+  --retro-partial: #a2736c;
+  --retro-folder: #ddc596;
+  --retro-folder-line: #62564d;
+  --retro-folder-shade: #b39a6e;
+  --retro-globe: #a6b6b2;
+  --retro-shortcut: #414047;
+  --retro-caption: #efebe354;
+}
+
+.theme-desktop-dune {
+  --accent: #656e58;
+  --surface: #f3efe5;
+  --ink: #3e4036;
+  --retro-bg: #bcb19c;
+  --retro-ink: #3e4036;
+  --retro-muted: #696659;
+  --retro-border: #585b4c;
+  --retro-seam: #cbc6b8;
+  --retro-panel: #eae6d9;
+  --retro-input: #f8f5eb;
+  --retro-toolbar: #e2dece;
+  --retro-titlebar: #606b57;
+  --retro-welcome-titlebar: #686d57;
+  --retro-title-ink: #f8f5e9;
+  --retro-highlight: #fffdf1;
+  --retro-shade: #b8b39f;
+  --retro-shadow: #5e594330;
+  --retro-hover: #e8e8db;
+  --retro-heading-accent: #a1684d;
+  --retro-note: #e6d4aa;
+  --retro-note-ink: #786849;
+  --retro-ready: #6f7a55;
+  --retro-beta: #947c45;
+  --retro-partial: #a26f54;
+  --retro-folder: #d8bf89;
+  --retro-folder-line: #615c46;
+  --retro-folder-shade: #ad925c;
+  --retro-globe: #a7b1a0;
+  --retro-shortcut: #424b3e;
+  --retro-caption: #eae5d465;
+}
+
+.theme-desktop-orbit {
+  --accent: #c6b48e;
+  --surface: #303338;
+  --ink: #e5e4dc;
+  --retro-bg: #7b8791;
+  --retro-ink: #e5e4dc;
+  --retro-muted: #a1a4a4;
+  --retro-border: #24272c;
+  --retro-seam: #4a4e54;
+  --retro-panel: #34383e;
+  --retro-input: #292d32;
+  --retro-toolbar: #30343a;
+  --retro-titlebar: linear-gradient(180deg, #535960, #424850);
+  --retro-welcome-titlebar: #454a52;
+  --retro-title-ink: #f0f0e9;
+  --retro-highlight: #60656b;
+  --retro-shade: #25282e;
+  --retro-shadow: #20262d40;
+  --retro-hover: #3b4148;
+  --retro-heading-accent: #b7c4cf;
+  --retro-note: #d9d3c2;
+  --retro-note-ink: #6b6255;
+  --retro-ready: #a6b497;
+  --retro-beta: #cbb98f;
+  --retro-partial: #c9a497;
+  --retro-folder: #c8b995;
+  --retro-folder-line: #42474b;
+  --retro-folder-shade: #998d72;
+  --retro-globe: #9aafb0;
+  --retro-shortcut: #edf0eb;
+  --retro-caption: #343f4b4d;
+  color-scheme: dark;
+}
+
+/* Paint and surface treatments; panel sizes, positions and outlines stay shared. */
+.desktop-skinned { background: var(--retro-bg); color: var(--retro-ink); }
+.desktop-skinned .desktop-wallpaper::after { opacity: .055; }
+.desktop-skinned .desktop-menubar {
+  background: var(--retro-panel);
+  border-color: var(--retro-border);
+  box-shadow: 0 2px 0 var(--retro-highlight);
+}
+.desktop-skinned .desktop-system-logo > span,
+.desktop-skinned .desktop-start > span { color: var(--accent); }
+.desktop-skinned .desktop-menubar nav > button:hover { color: var(--accent); }
+.desktop-skinned .desktop-menu-right > span:first-child { color: var(--retro-muted); }
+.desktop-skinned .desktop-menu-right i,
+.desktop-skinned .explorer-statusbar i { background: var(--retro-ready); }
+.desktop-skinned .desktop-language { border-color: var(--retro-muted); }
+.desktop-skinned .desktop-shortcuts > button:hover,
+.desktop-skinned .desktop-shortcuts > a:hover { background: #ffffff16; outline-color: var(--retro-shortcut); }
+.desktop-skinned .desktop-shortcuts > button > span:last-child,
+.desktop-skinned .desktop-shortcuts > a > span:last-child { background: var(--retro-caption); color: var(--retro-shortcut); }
+.desktop-skinned .desktop-shortcut-art { color: #515856; filter: drop-shadow(2px 2px 0 #ffffff26); }
+.desktop-skinned .desktop-shortcut-art > svg { background: #efeee4; }
+.desktop-skinned .globe-shortcut > svg:first-child { background: radial-gradient(circle, var(--retro-globe) 0 58%, transparent 59%); fill: none; color: #505e5d; }
+.desktop-skinned .globe-shortcut > svg:last-child { color: #515856; background: #efeee4; border-color: #515856; }
+.desktop-skinned .support-shortcut > svg { background: transparent; }
+.desktop-skinned .retro-window {
+  border-color: var(--retro-border);
+  background: var(--retro-panel);
+  box-shadow: inset 1px 1px 0 var(--retro-highlight), 5px 5px 0 var(--retro-shadow);
+}
+.desktop-skinned .retro-titlebar {
+  background: var(--retro-titlebar);
+  border-color: var(--retro-border);
+  color: var(--retro-title-ink);
+}
+.desktop-skinned .welcome-window .retro-titlebar { background: var(--retro-welcome-titlebar); }
+.desktop-skinned .retro-titlebar > button,
+.desktop-skinned .retro-window-controls > button {
+  background: var(--retro-panel);
+  color: var(--retro-ink);
+  border-color: var(--retro-border);
+  box-shadow: inset 1px 1px 0 var(--retro-highlight), inset -1px -1px 0 var(--retro-shade);
+}
+.desktop-skinned .retro-titlebar button:hover { background: var(--retro-input); }
+.desktop-skinned .retro-titlebar button:active { box-shadow: inset 1px 1px 0 var(--retro-shade); }
+.desktop-skinned .welcome-content {
+  background-image: radial-gradient(#454b3f0c .55px, transparent .55px);
+  background-size: 5px 5px;
+}
+.desktop-skinned .welcome-disk { color: var(--accent); }
+.desktop-skinned .welcome-disk > span { background: var(--retro-panel); }
+.desktop-skinned .welcome-kicker,
+.desktop-skinned .welcome-content > p:not(.welcome-kicker),
+.desktop-skinned .welcome-stats { color: var(--retro-muted); }
+.desktop-skinned .welcome-content h1 em { color: var(--retro-heading-accent); }
+.desktop-skinned .welcome-stats { border-color: var(--retro-seam); }
+.desktop-skinned .retro-button {
+  background: var(--retro-panel);
+  border-color: var(--retro-border);
+  box-shadow: inset 2px 2px 0 var(--retro-highlight), inset -2px -2px 0 var(--retro-shade), 1px 1px 0 var(--retro-border);
+}
+.desktop-skinned .retro-button:active,
+.desktop-skinned .desktop-start.active { box-shadow: inset 2px 2px 0 var(--retro-shade), inset -2px -2px 0 var(--retro-highlight); }
+.desktop-skinned .welcome-open > svg:last-child { color: var(--retro-muted); }
+.desktop-skinned .explorer-menu,
+.desktop-skinned .explorer-address { border-color: var(--retro-seam); }
+.desktop-skinned .explorer-address > span { color: var(--retro-muted); }
+.desktop-skinned .explorer-address > div {
+  background: var(--retro-input);
+  border-color: var(--retro-seam);
+  box-shadow: inset 1px 1px 0 var(--retro-shade);
+}
+.desktop-skinned .explorer-address > button { border-color: var(--retro-seam); box-shadow: inset 1px 1px 0 var(--retro-highlight); }
+.desktop-skinned .explorer-toolbar { background: var(--retro-toolbar); border-color: var(--retro-seam); }
+.desktop-skinned .explorer-search,
+.desktop-skinned .explorer-toolbar > select { background: var(--retro-input); border-color: var(--retro-seam); color: var(--retro-muted); }
+.desktop-skinned .explorer-search > svg { color: var(--retro-muted); }
+.desktop-skinned .explorer-search > input { color: var(--retro-ink); }
+.desktop-skinned .explorer-search > input::placeholder { color: var(--retro-muted); }
+.desktop-skinned .explorer-search:focus-within { border-color: var(--accent); }
+.desktop-skinned .explorer-view > button { color: var(--retro-muted); }
+.desktop-skinned .explorer-view > button.active {
+  color: var(--accent);
+  border-color: var(--retro-seam);
+  box-shadow: inset 1px 1px 0 var(--retro-shade), inset -1px -1px 0 var(--retro-highlight);
+}
+.desktop-skinned .explorer-files { background: var(--retro-input); border-color: var(--retro-seam); scrollbar-color: var(--retro-shade) var(--retro-panel); }
+.desktop-skinned .desktop-game:hover,
+.desktop-skinned .desktop-game:focus-visible { border-color: var(--accent); background: var(--retro-hover); }
+.desktop-skinned .desktop-game-thumbnail { border-color: var(--retro-seam); box-shadow: 2px 2px 0 var(--retro-panel); }
+.desktop-skinned .desktop-game-thumbnail > img,
+.desktop-skinned .desktop-game:hover img { filter: none; }
+.desktop-skinned .desktop-game-thumbnail > span { background: var(--retro-panel); color: var(--retro-ink); border-color: var(--retro-border); }
+.desktop-skinned .desktop-file-status { color: var(--retro-ready); }
+.desktop-skinned .file-beta { color: var(--retro-beta); }
+.desktop-skinned .file-partial { color: var(--retro-partial); }
+.desktop-skinned .file-archive { color: var(--retro-muted); }
+.desktop-skinned .explorer-statusbar { color: var(--retro-muted); }
+.desktop-skinned .explorer-statusbar > span { border-color: var(--retro-seam); box-shadow: inset 1px 1px 0 var(--retro-shade); }
+.desktop-skinned .resize-grip { background: repeating-linear-gradient(135deg, transparent 0 2px, var(--retro-muted) 2px 3px); }
+.desktop-skinned .explorer-list-heading { background: var(--retro-panel); border-color: var(--retro-seam); }
+.desktop-skinned .list-view .desktop-game { border-color: var(--retro-seam); }
+.desktop-skinned .list-view .desktop-game-genre { color: var(--retro-muted); }
+.desktop-skinned .desktop-postit { background: var(--retro-note); box-shadow: 2px 3px 0 var(--retro-shadow); }
+.desktop-skinned .postit-tape { background: color-mix(in srgb, var(--retro-highlight) 55%, transparent); }
+.desktop-skinned .desktop-postit > svg,
+.desktop-skinned .desktop-postit > p,
+.desktop-skinned .desktop-postit > p > strong,
+.desktop-skinned .desktop-postit > span:last-child { color: var(--retro-note-ink); }
+.desktop-skinned .desktop-restore { color: var(--retro-shortcut); }
+.desktop-skinned .desktop-taskbar { background: var(--retro-panel); border-color: var(--retro-highlight); box-shadow: 0 -1px 0 var(--retro-border); }
+.desktop-skinned .taskbar-separator { border-left-color: var(--retro-shade); border-right-color: var(--retro-highlight); }
+.desktop-skinned .desktop-task { border-color: var(--retro-seam); box-shadow: inset 1px 1px 0 var(--retro-highlight), 1px 1px 0 var(--retro-shade); }
+.desktop-skinned .desktop-task.task-active { background: var(--retro-input); border-color: var(--retro-shade); box-shadow: inset 1px 1px 0 var(--retro-shade), 1px 1px 0 var(--retro-highlight); }
+.desktop-skinned .taskbar-right { color: var(--retro-muted); border-color: var(--retro-seam); box-shadow: inset 1px 1px 0 var(--retro-shade); }
+.desktop-skinned .taskbar-right > i { border-color: var(--retro-seam); }
+.desktop-skinned .desktop-start-menu { background: var(--retro-panel); border-color: var(--retro-border); box-shadow: inset 2px 2px 0 var(--retro-highlight), 4px 4px 0 var(--retro-shadow); }
+.desktop-skinned .start-menu-brand { background: var(--retro-titlebar); color: var(--retro-title-ink); }
+.desktop-skinned .desktop-start-menu button:hover,
+.desktop-skinned .desktop-start-menu a:hover { background: var(--accent); color: var(--retro-input); }
+
+/* Lagoon: sea glass, chalk-white panels and small clay-coloured details. */
+.desktop-lagoon .desktop-wallpaper {
+  background: linear-gradient(160deg, #b7c7c2, #8caaa7);
+}
+.desktop-lagoon .desktop-wallpaper-sun { background: #e9dfc8; opacity: .65; }
+.desktop-lagoon .mountain-one { background: #77928e; }
+.desktop-lagoon .mountain-two { background: #91a8a0; }
+.desktop-lagoon .desktop-wallpaper-grid { background-image: linear-gradient(#e8eee314 1px, transparent 1px), linear-gradient(90deg, #e8eee314 1px, transparent 1px); }
+.desktop-lagoon .desktop-wallpaper-type { color: #eaf0e580; }
+.desktop-lagoon .desktop-wallpaper-label { color: #405d58; }
+.desktop-lagoon .welcome-content { background-image: none; }
+.desktop-lagoon .retro-window { box-shadow: inset 1px 1px 0 var(--retro-highlight), inset -1px -1px 0 var(--retro-shade), 5px 5px 0 var(--retro-shadow); }
+
+/* Sakura: warm greys and plum ink against a dusty lilac landscape. */
+.desktop-sakura .desktop-wallpaper { background: linear-gradient(145deg, #bdb5bf, #aaa7b4); }
+.desktop-sakura .desktop-wallpaper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(ellipse at center, #f1e9e540 0 2px, transparent 3px), radial-gradient(ellipse at center, #f1e9e526 0 2px, transparent 3px);
+  background-size: 213px 237px, 277px 197px;
+  background-position: 27px 19px, 68px 70px;
+  transform: rotate(-13deg) scale(1.2);
+}
+.desktop-sakura .desktop-wallpaper-sun { background: #e5d9d3; opacity: .55; }
+.desktop-sakura .desktop-mountain { clip-path: polygon(0 72%, 12% 60%, 22% 57%, 36% 36%, 45% 32%, 59% 42%, 70% 55%, 82% 61%, 100% 67%, 100% 100%, 0 100%); }
+.desktop-sakura .mountain-one { background: #918b9c; }
+.desktop-sakura .mountain-two { background: #a39baa; }
+.desktop-sakura .desktop-wallpaper-grid { background-image: linear-gradient(#f6ecea10 1px, transparent 1px), linear-gradient(90deg, #f6ecea10 1px, transparent 1px); }
+.desktop-sakura .desktop-wallpaper-type { color: #f6efe580; }
+.desktop-sakura .desktop-wallpaper-label { color: #524e60; }
+.desktop-sakura .retro-window { box-shadow: 5px 5px 0 var(--retro-shadow); }
+.desktop-sakura .welcome-content { background-image: radial-gradient(#6d5a640d .6px, transparent .6px); background-size: 6px 6px; }
+.desktop-sakura .retro-button { box-shadow: inset 1px 1px 0 var(--retro-highlight), inset -1px -1px 0 var(--retro-shade), 1px 1px 0 var(--retro-border); }
+
+/* Dune: sand, olive-grey chrome and a restrained burnt-sienna accent. */
+.desktop-dune .desktop-wallpaper { background: linear-gradient(160deg, #c9c0ad, #b9ac94); }
+.desktop-dune .desktop-wallpaper::after { opacity: .08; }
+.desktop-dune .desktop-wallpaper-sun { background: #e2cdb0; opacity: .7; }
+.desktop-dune .desktop-mountain { clip-path: polygon(0 55%, 14% 42%, 27% 39%, 45% 56%, 58% 60%, 76% 40%, 89% 32%, 100% 35%, 100% 100%, 0 100%); }
+.desktop-dune .mountain-one { background: #999d87; }
+.desktop-dune .mountain-two { background: #afb19a; }
+.desktop-dune .desktop-wallpaper-grid { background-image: linear-gradient(#f5eee016 1px, transparent 1px), linear-gradient(90deg, #f5eee016 1px, transparent 1px); }
+.desktop-dune .desktop-wallpaper-type { color: #f3eedc80; }
+.desktop-dune .desktop-wallpaper-label { color: #555d49; }
+.desktop-dune .welcome-content { background-image: radial-gradient(#6e644c0d .6px, transparent .6px); background-size: 4px 4px; }
+
+/* Orbit: neutral graphite windows, a slate desktop and warm metallic details. */
+.desktop-orbit .desktop-wallpaper {
+  background-image: radial-gradient(circle at 8% 16%, #ebece456 0 .8px, transparent 1.3px), radial-gradient(circle at 77% 38%, #ebece438 0 .7px, transparent 1.2px), linear-gradient(145deg, #88949e, #667583);
+  background-size: 223px 251px, 307px 283px, 100% 100%;
+  background-color: #7b8791;
+}
+.desktop-orbit .desktop-wallpaper::after { opacity: .04; }
+.desktop-orbit .desktop-wallpaper-sun {
+  background: radial-gradient(circle at 32% 28%, #cbc9bc, #a2a8a9 43%, #71808c 71%);
+  opacity: .5;
+  box-shadow: inset -20px -20px 50px #4e5b6530;
+}
+.desktop-orbit .desktop-wallpaper-sun::after {
+  content: '';
+  position: absolute;
+  inset: 20% -30%;
+  border: 1px solid #e1ded24d;
+  border-radius: 50%;
+  transform: rotate(-28deg) scaleY(.55);
+  box-shadow: 0 0 0 7px #e1ded208, 0 0 0 8px #e1ded220;
+}
+.desktop-orbit .mountain-one { background: #616e7a; }
+.desktop-orbit .mountain-two { background: #73818c; }
+.desktop-orbit .desktop-wallpaper-grid { background-image: linear-gradient(#dce1dd12 1px, transparent 1px), linear-gradient(90deg, #dce1dd12 1px, transparent 1px); }
+.desktop-orbit .desktop-wallpaper-type { color: #d3dce080; }
+.desktop-orbit .desktop-wallpaper-label { color: #e1e6e2a6; }
+.desktop-orbit .retro-window { box-shadow: inset 1px 1px 0 #68707970, 5px 5px 0 var(--retro-shadow); }
+.desktop-orbit .retro-titlebar > span { text-shadow: 0 1px 0 #282c32; }
+.desktop-orbit .welcome-content { background-image: none; }
+.desktop-orbit .welcome-disk { color: #c5bcaa; }
+.desktop-orbit .welcome-open { background: linear-gradient(180deg, #444950, #373c43); }
+.desktop-orbit .desktop-start-menu button:hover,
+.desktop-orbit .desktop-start-menu a:hover { color: #292d32; }
+
+/* Dialogs inherit each edition's palette while retaining the rectangular frame. */
+.theme-retro .detail-dialog { border: 3px solid var(--retro-border); border-radius: 0; box-shadow: 7px 7px 0 var(--retro-shadow); }
+.theme-retro .dialog-close { border-radius: 0; background: var(--retro-panel); color: var(--retro-ink); border: 2px solid var(--retro-border); }
+.theme-retro .download-link { background: var(--accent); box-shadow: inset 2px 2px 0 #ffffff40, inset -2px -2px 0 #0003; }
+.theme-retro .download-link.alternate-download { background: transparent; box-shadow: none; }
+.theme-retro .status-ready { color: var(--retro-ready); }
+.theme-retro .status-beta { color: var(--retro-beta); }
+.theme-retro .status-partial { color: var(--retro-partial); }
+.theme-retro .status-archive { color: var(--retro-muted); }
+.theme-retro .detail-note { background: var(--retro-toolbar); border-color: var(--retro-seam); }
+.theme-retro .detail-note svg { color: var(--accent); }
+.theme-desktop-orbit .download-link { color: #292d32; }
+.theme-desktop-orbit .alternate-download { color: var(--ink); }
+
+/* The selector shows four editions at a time and links between collections. */
+.retro-versions.version-switcher {
+  bottom: 58px;
+  background: #f8f5e9;
+  color: #3b3d3b;
+  border: 2px solid #353247;
+  border-radius: 0;
+  box-shadow: inset 1px 1px 0 #fff, 4px 4px 0 #172b3733;
+}
+.retro-versions.version-switcher a { border-radius: 0; padding: 10px 11px; transition: none; }
+.retro-versions.version-switcher a:hover { background: #3532470c; }
+.retro-versions.version-switcher a.selected { background: #353247; color: #fff9ea; }
+.retro-versions .retro-original { font-weight: 600; gap: 7px; }
+.retro-original > span:first-child { font-size: 18px; line-height: 1; }
+.retro-switcher-divider { width: 1px; height: 24px; background: #35324729; margin: 0 3px; }
+.retro-versions.version-switcher .retro-group-link { border-left: 1px solid #35324726; margin-left: 3px; font-family: 'IBM Plex Mono', monospace; font-size: 9px; gap: 5px; }
+.retro-versions.version-switcher .switcher-other { color: #6d6b73; border-left-color: #35324726; padding: 10px 8px; }
+.retro-versions.version-switcher .switcher-other:hover { color: #353247; }
+.dot-desktop-lagoon { background: #7b9794; }
+.dot-desktop-sakura { background: #a58d9e; }
+.dot-desktop-dune { background: #aa9d7c; }
+.dot-desktop-orbit { background: #8293a2; }
+.theme-retro .retro-versions.version-switcher { background: var(--retro-panel); color: var(--retro-ink); border-color: var(--retro-border); box-shadow: inset 1px 1px 0 var(--retro-highlight), 4px 4px 0 var(--retro-shadow); }
+.theme-retro .retro-versions.version-switcher a:hover { background: var(--retro-hover); }
+.theme-retro .retro-versions.version-switcher a.selected { background: var(--retro-titlebar); color: var(--retro-title-ink); }
+.theme-retro .retro-switcher-divider { background: var(--retro-seam); }
+.theme-retro .retro-versions.version-switcher .retro-group-link { border-color: var(--retro-seam); }
+.theme-retro .retro-versions.version-switcher .switcher-other { color: var(--retro-muted); border-color: var(--retro-seam); }
+.theme-retro .retro-versions.version-switcher .switcher-other:hover { color: var(--retro-ink); }
+
+@media (max-width: 700px) {
+  .retro-versions.version-switcher { gap: 1px; padding: 4px; }
+  .retro-versions.version-switcher a { padding: 10px 8px; font-size: 10px; gap: 5px; }
+  .retro-original-label, .retro-previous { display: none !important; }
+  .retro-switcher-divider { margin: 0 2px; }
+  .retro-versions.version-switcher .switcher-other { padding: 10px 7px; }
+  .retro-versions.version-switcher .retro-group-link { padding: 10px 5px; font-size: 8px; gap: 3px; margin-left: 1px; }
+  .retro-group-link > svg { display: none; }
+}
+@media (max-width: 400px) { .retro-versions.version-switcher a { padding-inline: 6px; font-size: 9px; gap: 4px; }.retro-versions.version-switcher .switcher-other { padding-inline: 5px; } }
+@media (max-width: 580px) { .retro-versions.version-switcher { bottom: 53px; } }
