@@ -3,11 +3,9 @@ import { ArrowUpRight, LayoutGrid, List, Minus, Square, X, ChevronRight, Chevron
 import { games, asset, statusLabels, countByStatus } from '../data'
 import { useCatalog } from '../hooks'
 import { EmptyState } from '../components/Shared'
-import { desktopSkins } from '../data/desktopSkins'
-import type { DesktopSkin, PageProps } from '../types'
+import type { PageProps } from '../types'
 import './desktop.css'
-import './desktop-skins.css'
-import './desktop-studio.css'
+import './blueprint.css'
 
 function PixelFolder({ color = 'var(--retro-folder, #f6d16c)', small = false }: { color?: string; small?: boolean }) {
   return <svg className={small ? 'pixel-folder small' : 'pixel-folder'} viewBox="0 0 64 56" fill="none" aria-hidden="true"><path d="M4 12V6h22l6 6h26v38H4V12Z" fill={color} stroke="var(--retro-folder-line, #282527)" strokeWidth="3" /><path d="M4 20h56l-5 30H4V20Z" fill={color} stroke="var(--retro-folder-line, #282527)" strokeWidth="3" /><path d="M7 24h48M8 28h44" stroke="white" strokeOpacity=".65" strokeWidth="2" /><path d="M9 46h42" stroke="var(--retro-folder-shade, #b58d43)" strokeWidth="2" /></svg>
@@ -34,9 +32,7 @@ function useDrag() {
   return { style: { transform: `translate(${offset.x}px, ${offset.y}px)` }, events: { onPointerDown, onPointerMove, onPointerUp: () => { start.current = null } }, reset: () => setOffset({ x: 0, y: 0 }) }
 }
 
-export default function Desktop({ onOpen, onInfo, skin }: PageProps & { skin?: DesktopSkin }) {
-  const edition = desktopSkins.find(edition => edition.id === skin)
-  const isStudio = edition?.collection === 'studio'
+export default function Desktop({ onOpen, onInfo }: PageProps) {
   const catalog = useCatalog()
   const [showArchive, setShowArchive] = useState(true)
   const [showWelcome, setShowWelcome] = useState(true)
@@ -55,9 +51,9 @@ export default function Desktop({ onOpen, onInfo, skin }: PageProps & { skin?: D
     return () => window.removeEventListener('keydown', close)
   }, [startMenu])
   const openArchive = () => { setShowArchive(true); setActiveWindow('archive'); setStartMenu(false) }
-  return <div className={`desktop-page${skin ? ` desktop-skinned ${skin}` : ''}${isStudio ? ' desktop-studio' : ''}`}>
-    <header className="desktop-menubar"><a className="desktop-system-logo" href={`#/${skin || 'desktop'}`}><span>✳</span>KoinOS<sup>98</sup></a><nav><button onClick={openArchive}>Архив</button><button onClick={() => onInfo('help')}>Справка</button><button onClick={() => onInfo('about')}>О системе</button></nav><div className="desktop-menu-right"><span><i />В сети</span><span className="desktop-language">RU</span><Volume2 size={15} /><time>{clock.toLocaleTimeString('ru', { hour: '2-digit', minute: '2-digit' })}</time></div></header>
-    <main className="desktop-workspace"><div className="desktop-wallpaper" aria-hidden="true"><div className="desktop-wallpaper-sun" /><div className="desktop-mountain mountain-one" /><div className="desktop-mountain mountain-two" /><div className="desktop-wallpaper-grid" /><div className="desktop-wallpaper-type">{isStudio ? <>LOCAL<br /><em>FILES / RU</em></> : <>make yourself<br /><em>understood.</em></>}</div><div className="desktop-wallpaper-label">{edition?.label || 'KOINEZ PERSONAL TRANSLATION SYSTEM'}<br />VERSION 19.0 / LANGUAGE: RUSSIAN</div></div>
+  return <div className="desktop-page desktop-blueprint">
+    <header className="desktop-menubar"><a className="desktop-system-logo" href="./"><span>✳</span>ПереводыОС<sup>761</sup></a><nav><button onClick={openArchive}>Архив</button><button onClick={() => onInfo('help')}>Справка</button><button onClick={() => onInfo('about')}>О системе</button></nav><div className="desktop-menu-right"><span><i />В сети</span><span className="desktop-language">RU</span><Volume2 size={15} /><time>{clock.toLocaleTimeString('ru', { hour: '2-digit', minute: '2-digit' })}</time></div></header>
+    <main className="desktop-workspace"><div className="desktop-wallpaper" aria-hidden="true"><div className="desktop-wallpaper-sun" /><div className="desktop-wallpaper-grid" /><div className="desktop-wallpaper-type">LOCAL<br /><em>FILES / RU</em></div><div className="desktop-wallpaper-label">BLUEPRINT / LANGUAGE ENGINEERING DEPT.<br />VERSION 761 / LANGUAGE: RUSSIAN</div></div>
       <div className="desktop-shortcuts"><button onClick={openArchive}><PixelFolder /><span>Мои переводы</span></button><button onClick={() => onInfo('help')}><span className="desktop-shortcut-art"><BookOpen size={38} strokeWidth={1.3} /></span><span>Прочти меня.txt</span></button><a href="https://github.com/KoinEZ" target="_blank" rel="noreferrer"><span className="desktop-shortcut-art globe-shortcut"><Globe2 size={42} strokeWidth={1.3} /><ArrowUpRight size={16} /></span><span>Интернет</span></a><a href="https://boosty.to/koinez" target="_blank" rel="noreferrer"><span className="desktop-shortcut-art support-shortcut"><HandCoins size={38} strokeWidth={1.4} /></span><span>Поддержать</span></a></div>
       {showWelcome && <section
         className="retro-window welcome-window"
@@ -71,9 +67,9 @@ export default function Desktop({ onOpen, onInfo, skin }: PageProps & { skin?: D
         </div>
         <div className="welcome-content">
           <div className="welcome-disk"><HardDrive size={42} strokeWidth={1.5} /><span>РУ</span></div>
-          <p className="welcome-kicker">{isStudio ? 'НЕЗАВИСИМАЯ ЛОКАЛИЗАЦИЯ' : 'ХОРОШО, ЧТО ВЫ ЗДЕСЬ.'}</p>
-          <h1>{isStudio ? <>Игры.<br />На вашем<br /><em>языке.</em></> : <>Ваши игры.<br />Ваш язык.<br /><em>Ваш мир.</em></>}</h1>
-          <p>{isStudio ? <>Русификаторы для инди-игр.<br />Файлы, версии и инструкции.</> : <>Небольшая коллекция переводов<br />для больших впечатлений.</>}</p>
+          <p className="welcome-kicker">НЕЗАВИСИМАЯ ЛОКАЛИЗАЦИЯ</p>
+          <h1>Игры.<br />На вашем<br /><em>языке.</em></h1>
+          <p>Русификаторы для инди-игр.<br />Файлы, версии и инструкции.</p>
           <button className="retro-button welcome-open" onClick={openArchive}><PixelFolder small />Открыть архив<CornerDownLeft size={15} /></button>
           <div className="welcome-stats"><span>{games.length} игр</span><span>100% бесплатно</span><span>EN → RU</span></div>
         </div>
@@ -104,7 +100,7 @@ export default function Desktop({ onOpen, onInfo, skin }: PageProps & { skin?: D
       <div className="desktop-postit"><span className="postit-tape" /><Pin size={18} /><p>Переводы игр.<br />Открытый архив.<br /><strong>Без регистрации.</strong></p><span>KOINEZ / EN → RU</span></div>
       {!showArchive && <button className="desktop-restore" onClick={openArchive}><PixelFolder />Архив свёрнут. Открыть?</button>}
     </main>
-    {startMenu && <><button className="desktop-menu-backdrop" aria-label="Закрыть меню Пуск" onClick={() => setStartMenu(false)} /><div className="desktop-start-menu"><div className="start-menu-brand">KoinOS<span>98</span></div><div><button onClick={openArchive}><FolderOpen size={19} />Мои переводы<ChevronRight size={14} /></button><button onClick={() => { setShowWelcome(true); setStartMenu(false) }}><Star size={19} />Приветствие</button><button onClick={() => { onInfo('help'); setStartMenu(false) }}><BookOpen size={19} />Как установить</button><button onClick={() => { onInfo('about'); setStartMenu(false) }}><Info size={19} />О системе</button><a href="https://github.com/KoinEZ" target="_blank" rel="noreferrer"><Globe2 size={19} />GitHub<ArrowUpRight size={14} /></a></div></div></>}
+    {startMenu && <><button className="desktop-menu-backdrop" aria-label="Закрыть меню Пуск" onClick={() => setStartMenu(false)} /><div className="desktop-start-menu"><div className="start-menu-brand">ПереводыОС<span>761</span></div><div><button onClick={openArchive}><FolderOpen size={19} />Мои переводы<ChevronRight size={14} /></button><button onClick={() => { setShowWelcome(true); setStartMenu(false) }}><Star size={19} />Приветствие</button><button onClick={() => { onInfo('help'); setStartMenu(false) }}><BookOpen size={19} />Как установить</button><button onClick={() => { onInfo('about'); setStartMenu(false) }}><Info size={19} />О системе</button><a href="https://github.com/KoinEZ" target="_blank" rel="noreferrer"><Globe2 size={19} />GitHub<ArrowUpRight size={14} /></a></div></div></>}
     <footer className="desktop-taskbar">
       <button className={`desktop-start retro-button ${startMenu ? 'active' : ''}`} aria-expanded={startMenu} onClick={() => setStartMenu(!startMenu)}><span aria-hidden="true">✳</span>Пуск</button>
       <span className="taskbar-separator" />

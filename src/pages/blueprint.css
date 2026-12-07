@@ -1,0 +1,220 @@
+.theme-desktop-blueprint {
+  --accent: #285c8b;
+  --surface: #f0f3f3;
+  --ink: #283b4b;
+  --retro-bg: #263d56;
+  --retro-ink: #283b4b;
+  --retro-muted: #657483;
+  --retro-border: #233d53;
+  --retro-seam: #b5c3cb;
+  --retro-panel: #e0e7e9;
+  --retro-input: #f6f9f8;
+  --retro-toolbar: #d3dde2;
+  --retro-titlebar: #305676;
+  --retro-welcome-titlebar: #49667c;
+  --retro-title-ink: #f5f9f5;
+  --retro-highlight: #ffffff;
+  --retro-shade: #a5b6c2;
+  --retro-shadow: #101f3266;
+  --retro-hover: #e2ecf0;
+  --retro-heading-accent: #285c8b;
+  --retro-note: #dce3df;
+  --retro-note-ink: #4e6370;
+  --retro-ready: #4e715b;
+  --retro-beta: #896f3e;
+  --retro-partial: #9a6552;
+  --retro-folder: #aac2cb;
+  --retro-folder-line: #344c5d;
+  --retro-folder-shade: #7c9aa8;
+  --retro-globe: #a8c3bf;
+  --retro-shortcut: #e1eaf0;
+  --retro-caption: #1c314b99;
+}
+
+.desktop-blueprint { background: var(--retro-bg); color: var(--retro-ink); }
+.desktop-blueprint .desktop-wallpaper::after { opacity: .025; }
+.desktop-blueprint .desktop-menubar {
+  background: var(--retro-panel);
+  border-color: var(--retro-border);
+  box-shadow: 0 2px 0 var(--retro-highlight);
+}
+.desktop-blueprint .desktop-system-logo > span,
+.desktop-blueprint .desktop-start > span { color: var(--accent); }
+.desktop-blueprint .desktop-menubar nav > button:hover { color: var(--accent); }
+.desktop-blueprint .desktop-menu-right > span:first-child { color: var(--retro-muted); }
+.desktop-blueprint .desktop-menu-right i,
+.desktop-blueprint .explorer-statusbar i { background: var(--retro-ready); }
+.desktop-blueprint .desktop-language { border-color: var(--retro-muted); }
+.desktop-blueprint .desktop-shortcuts > button:hover,
+.desktop-blueprint .desktop-shortcuts > a:hover { background: #ffffff16; outline-color: var(--retro-shortcut); }
+.desktop-blueprint .desktop-shortcuts > button > span:last-child,
+.desktop-blueprint .desktop-shortcuts > a > span:last-child { background: var(--retro-caption); color: var(--retro-shortcut); }
+.desktop-blueprint .desktop-shortcut-art { color: #505b55; filter: drop-shadow(2px 2px 0 #ffffff1a); }
+.desktop-blueprint .desktop-shortcut-art > svg { background: #e2e7dc; }
+.desktop-blueprint .globe-shortcut > svg:first-child { background: radial-gradient(circle, var(--retro-globe) 0 58%, transparent 59%); fill: none; color: #505e5d; }
+.desktop-blueprint .globe-shortcut > svg:last-child { color: #515856; background: #efeee4; border-color: #515856; }
+.desktop-blueprint .support-shortcut { color: #bdcccf; }
+.desktop-blueprint .support-shortcut > svg { background: transparent; }
+.desktop-blueprint .retro-window {
+  border-color: var(--retro-border);
+  background: var(--retro-panel);
+  box-shadow: 5px 5px 0 var(--retro-shadow);
+}
+.desktop-blueprint .retro-titlebar {
+  background: var(--retro-titlebar);
+  background-image: repeating-linear-gradient(90deg, transparent 0 23px, #c0d7e909 23px 24px);
+  border-color: var(--retro-border);
+  color: var(--retro-title-ink);
+}
+.desktop-blueprint .welcome-window .retro-titlebar { background: var(--retro-welcome-titlebar); }
+.desktop-blueprint .retro-titlebar > button,
+.desktop-blueprint .retro-window-controls > button {
+  background: var(--retro-panel);
+  color: var(--retro-ink);
+  border-color: var(--retro-border);
+  box-shadow: inset 1px 1px 0 var(--retro-highlight), inset -1px -1px 0 var(--retro-shade);
+}
+.desktop-blueprint .retro-titlebar button:hover { background: var(--retro-input); }
+.desktop-blueprint .retro-titlebar button:active { box-shadow: inset 1px 1px 0 var(--retro-shade); }
+.desktop-blueprint .retro-window-controls > button:last-child:hover { background: #a84d3b; color: #fff; }
+.desktop-blueprint .welcome-content {
+  background-image: linear-gradient(#516e8210 1px, transparent 1px), linear-gradient(90deg, #516e8210 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+.desktop-blueprint .welcome-disk { color: var(--accent); }
+.desktop-blueprint .welcome-disk > span { background: var(--retro-panel); }
+.desktop-blueprint .welcome-kicker,
+.desktop-blueprint .welcome-content > p:not(.welcome-kicker),
+.desktop-blueprint .welcome-stats { color: var(--retro-muted); }
+.desktop-blueprint .welcome-content h1 { font-weight: 700; }
+.desktop-blueprint .welcome-content h1 em {
+  font-family: 'Golos Text', sans-serif;
+  color: var(--retro-heading-accent);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1em;
+}
+.desktop-blueprint .welcome-stats { border-color: var(--retro-seam); }
+.desktop-blueprint .retro-button {
+  background: var(--retro-panel);
+  border-color: var(--retro-border);
+  box-shadow: inset 2px 2px 0 var(--retro-highlight), inset -2px -2px 0 var(--retro-shade), 1px 1px 0 var(--retro-border);
+}
+.desktop-blueprint .retro-button:active,
+.desktop-blueprint .desktop-start.active { box-shadow: inset 2px 2px 0 var(--retro-shade), inset -2px -2px 0 var(--retro-highlight); }
+.desktop-blueprint .welcome-open { border-color: #345e7b; box-shadow: inset 0 0 0 1px #fff9, 1px 1px 0 var(--retro-shade); }
+.desktop-blueprint .welcome-open > svg:last-child { color: var(--retro-muted); }
+.desktop-blueprint .welcome-open:hover { background: #d3e2e8; }
+.desktop-blueprint .explorer-menu,
+.desktop-blueprint .explorer-address { border-color: var(--retro-seam); }
+.desktop-blueprint .explorer-address > span { color: var(--retro-muted); }
+.desktop-blueprint .explorer-address > div { background: var(--retro-input); border-color: var(--retro-seam); box-shadow: none; }
+.desktop-blueprint .explorer-address > button { border-color: var(--retro-seam); box-shadow: inset 1px 1px 0 var(--retro-highlight); }
+.desktop-blueprint .explorer-toolbar { background: var(--retro-toolbar); border-color: var(--retro-seam); }
+.desktop-blueprint .explorer-search,
+.desktop-blueprint .explorer-toolbar > select { background: var(--retro-input); border-color: var(--retro-seam); color: var(--retro-muted); }
+.desktop-blueprint .explorer-search > svg { color: var(--retro-muted); }
+.desktop-blueprint .explorer-search > input { color: var(--retro-ink); }
+.desktop-blueprint .explorer-search > input::placeholder { color: var(--retro-muted); }
+.desktop-blueprint .explorer-search:focus-within { border-color: var(--accent); }
+.desktop-blueprint .explorer-view > button { color: var(--retro-muted); }
+.desktop-blueprint .explorer-view > button.active {
+  color: var(--accent);
+  border-color: var(--retro-seam);
+  box-shadow: inset 1px 1px 0 var(--retro-shade), inset -1px -1px 0 var(--retro-highlight);
+}
+.desktop-blueprint .explorer-files { background: var(--retro-input); border-color: var(--retro-seam); scrollbar-color: var(--retro-shade) var(--retro-panel); }
+.desktop-blueprint .desktop-game:hover,
+.desktop-blueprint .desktop-game:focus-visible { border-color: var(--accent); background: var(--retro-hover); }
+.desktop-blueprint .desktop-game-name { font-weight: 500; }
+.desktop-blueprint .desktop-game-thumbnail { border-color: var(--retro-seam); box-shadow: none; }
+.desktop-blueprint .desktop-game-thumbnail > img,
+.desktop-blueprint .desktop-game:hover img { filter: none; }
+.desktop-blueprint .desktop-game-thumbnail > span { background: #305676; color: #f5f9f5; border-color: var(--retro-border); }
+.desktop-blueprint .desktop-file-status { color: var(--retro-ready); }
+.desktop-blueprint .file-beta { color: var(--retro-beta); }
+.desktop-blueprint .file-partial { color: var(--retro-partial); }
+.desktop-blueprint .file-archive { color: var(--retro-muted); }
+.desktop-blueprint .explorer-statusbar { color: var(--retro-muted); }
+.desktop-blueprint .explorer-statusbar > span { border-color: var(--retro-seam); box-shadow: inset 1px 1px 0 var(--retro-shade); }
+.desktop-blueprint .resize-grip { background: repeating-linear-gradient(135deg, transparent 0 2px, var(--retro-muted) 2px 3px); }
+.desktop-blueprint .explorer-list-heading { background: var(--retro-panel); border-color: var(--retro-seam); }
+.desktop-blueprint .list-view .desktop-game { border-color: var(--retro-seam); }
+.desktop-blueprint .list-view .desktop-game-genre { color: var(--retro-muted); }
+.desktop-blueprint .desktop-postit {
+  background: var(--retro-note);
+  box-shadow: 2px 3px 0 var(--retro-shadow);
+  background-image: linear-gradient(var(--retro-note-ink), var(--retro-note-ink));
+  background-size: 32px 2px;
+  background-position: 17px 11px;
+  background-repeat: no-repeat;
+}
+.desktop-blueprint .postit-tape { background: color-mix(in srgb, var(--retro-highlight) 55%, transparent); }
+.desktop-blueprint .desktop-postit > svg,
+.desktop-blueprint .desktop-postit > p,
+.desktop-blueprint .desktop-postit > p > strong,
+.desktop-blueprint .desktop-postit > span:last-child { color: var(--retro-note-ink); }
+.desktop-blueprint .desktop-postit > p { font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-style: normal; line-height: 1.95; }
+.desktop-blueprint .desktop-postit > span:last-child { font-family: 'IBM Plex Mono', monospace; font-size: 7px; }
+.desktop-blueprint .desktop-restore { color: var(--retro-shortcut); }
+.desktop-blueprint .desktop-taskbar { background: var(--retro-panel); border-color: var(--retro-highlight); box-shadow: 0 -1px 0 var(--retro-border); }
+.desktop-blueprint .taskbar-separator { border-left-color: var(--retro-shade); border-right-color: var(--retro-highlight); }
+.desktop-blueprint .desktop-task { border-color: var(--retro-seam); box-shadow: inset 1px 1px 0 var(--retro-highlight), 1px 1px 0 var(--retro-shade); }
+.desktop-blueprint .desktop-task.task-active { background: var(--retro-input); border-color: var(--retro-shade); box-shadow: inset 1px 1px 0 var(--retro-shade), 1px 1px 0 var(--retro-highlight); }
+.desktop-blueprint .taskbar-right { color: var(--retro-muted); border-color: var(--retro-seam); box-shadow: inset 1px 1px 0 var(--retro-shade); }
+.desktop-blueprint .taskbar-right > i { border-color: var(--retro-seam); }
+.desktop-blueprint .desktop-start-menu { background: var(--retro-panel); border-color: var(--retro-border); box-shadow: inset 2px 2px 0 var(--retro-highlight), 4px 4px 0 var(--retro-shadow); }
+.desktop-blueprint .start-menu-brand { background: var(--retro-titlebar); color: var(--retro-title-ink); }
+.desktop-blueprint .desktop-start-menu button:hover,
+.desktop-blueprint .desktop-start-menu a:hover { background: var(--accent); color: var(--retro-input); }
+
+.desktop-blueprint .welcome-kicker,
+.desktop-blueprint .retro-titlebar > span,
+.desktop-blueprint .desktop-wallpaper-label { font-family: 'IBM Plex Mono', monospace; }
+.desktop-blueprint .desktop-wallpaper { background: #263d56; }
+.desktop-blueprint .desktop-wallpaper::before { content: ''; position: absolute; inset: 22px; border: 1px solid #c7dceb26; }
+.desktop-blueprint .desktop-wallpaper-type {
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 400;
+  font-size: clamp(42px, 5vw, 74px);
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: -.05em;
+  transform: none;
+  color: #d0e3ef40;
+}
+.desktop-blueprint .desktop-wallpaper-type em { font-style: normal; font-weight: inherit; }
+.desktop-blueprint .desktop-wallpaper-sun { background: none; opacity: 1; border: 1px solid #d6e5ef48; box-shadow: 0 0 0 23px #c7dceb09, 0 0 0 24px #c7dceb29; }
+.desktop-blueprint .desktop-wallpaper-sun::before,
+.desktop-blueprint .desktop-wallpaper-sun::after { content: ''; position: absolute; background: #d6e5ef36; }
+.desktop-blueprint .desktop-wallpaper-sun::before { left: 50%; top: -20%; width: 1px; height: 140%; }
+.desktop-blueprint .desktop-wallpaper-sun::after { top: 50%; left: -20%; height: 1px; width: 140%; }
+.desktop-blueprint .desktop-wallpaper-grid {
+  inset: 0;
+  width: auto;
+  height: auto;
+  transform: none;
+  background-size: 90px 90px, 90px 90px, 18px 18px, 18px 18px;
+  background-image: linear-gradient(#c7dceb10 1px, transparent 1px), linear-gradient(90deg, #c7dceb10 1px, transparent 1px), linear-gradient(#c7dceb0c 1px, transparent 1px), linear-gradient(90deg, #c7dceb0c 1px, transparent 1px);
+}
+.desktop-blueprint .desktop-wallpaper-label { color: #b2cbdc; }
+
+.theme-desktop-blueprint .detail-dialog { border: 3px solid var(--retro-border); border-radius: 0; box-shadow: 7px 7px 0 var(--retro-shadow); }
+.theme-desktop-blueprint .dialog-close { border-radius: 0; background: var(--retro-panel); color: var(--retro-ink); border: 2px solid var(--retro-border); }
+.theme-desktop-blueprint .download-link { background: var(--accent); box-shadow: inset 2px 2px 0 #ffffff40, inset -2px -2px 0 #0003; }
+.theme-desktop-blueprint .download-link.alternate-download { background: transparent; box-shadow: none; }
+.theme-desktop-blueprint .status-ready { color: var(--retro-ready); }
+.theme-desktop-blueprint .status-beta { color: var(--retro-beta); }
+.theme-desktop-blueprint .status-partial { color: var(--retro-partial); }
+.theme-desktop-blueprint .status-archive { color: var(--retro-muted); }
+.theme-desktop-blueprint .detail-note { background: var(--retro-toolbar); border-color: var(--retro-seam); }
+.theme-desktop-blueprint .detail-note svg { color: var(--accent); }
+.theme-desktop-blueprint .detail-content h2 { font-weight: 650; }
+
+@media (max-width: 760px) {
+  .desktop-blueprint .desktop-wallpaper-type { font-size: 52px; }
+}
+@media (max-width: 580px) {
+  .desktop-blueprint .desktop-postit > p { font-size: 8px; }
+  .desktop-blueprint .desktop-wallpaper-label { max-width: 190px; }
+}

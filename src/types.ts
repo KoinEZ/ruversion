@@ -1,7 +1,4 @@
 export type Status = 'ready' | 'beta' | 'partial' | 'archive'
-export type DesktopVariant = 'phosphor' | 'obscura' | 'nexus' | 'midnight'
-export type DesktopSkin = 'desktop-lagoon' | 'desktop-sakura' | 'desktop-dune' | 'desktop-orbit' | 'desktop-bureau' | 'desktop-foundry' | 'desktop-blueprint' | 'desktop-raster'
-export type Theme = 'paper' | 'signal' | 'arcade' | 'desktop' | DesktopVariant | DesktopSkin
 export interface Game {
   slug: string
   title: string
