@@ -1,0 +1,19 @@
+CREATE TABLE IF NOT EXISTS suggestions (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  app_id INTEGER NOT NULL UNIQUE,
+  name TEXT NOT NULL,
+  genres TEXT NOT NULL,
+  developers TEXT NOT NULL,
+  publishers TEXT NOT NULL,
+  release_date TEXT NOT NULL,
+  steam_url TEXT NOT NULL,
+  image_url TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'new',
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS suggestion_limits (
+  key TEXT PRIMARY KEY,
+  attempts INTEGER NOT NULL DEFAULT 1,
+  expires_at INTEGER NOT NULL
+);

@@ -8,7 +8,11 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "sync": "node scripts/sync-content.mjs",
-    "test": "playwright test"
+    "test": "playwright test",
+    "test:api": "node --test scripts/tests/suggestions-worker.test.mjs",
+    "api:dev": "wrangler dev --port 8787",
+    "api:deploy": "wrangler deploy",
+    "api:db:local": "wrangler d1 execute ruversion-suggestions --local --file scripts/suggestions-schema.sql"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
@@ -21,7 +25,9 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.4",
+    "miniflare": "^5.20261201.0-beta",
     "typescript": "~5.7.2",
-    "vite": "^6.0.5"
+    "vite": "^6.0.5",
+    "wrangler": "^4.171.0"
   }
 }

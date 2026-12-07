@@ -18,7 +18,7 @@ for (const size of [
     await expect(page.locator('.desktop-blueprint')).toBeVisible()
     await expect(page.locator('.desktop-wallpaper')).toHaveCSS('background-color', 'rgb(38, 61, 86)')
     await expect(page.getByRole('link', { name: '✳ ПереводыОС 671' })).toBeVisible()
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('На вашем')
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Какую игру')
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
     await expect(page.getByRole('navigation', { name: 'Выбор версии сайта' })).toHaveCount(0)
     await mkdir('artifacts', { recursive: true })
@@ -77,7 +77,7 @@ test('Blueprint is the only layout, including at old theme addresses and after r
   for (const theme of oldThemes) {
     await page.goto(`/#/${theme}`)
     await expect(page.locator('.desktop-blueprint')).toBeVisible()
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('На вашем')
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Какую игру')
     await expect(page.getByRole('navigation', { name: 'Выбор версии сайта' })).toHaveCount(0)
     await expect(page.locator('a[href^="#/"]')).toHaveCount(0)
   }
@@ -135,7 +135,7 @@ test('Blueprint windows: view modes, drag, maximize, minimize and restore', asyn
   await expect(page.locator('.desktop-start-menu')).toHaveCount(0)
 })
 
-test('Blueprint: help, about and welcome remain available', async ({ page }) => {
+test('Blueprint: help, about and suggestions remain available', async ({ page }) => {
   await page.goto('/')
   await page.locator('.desktop-menubar').getByRole('button', { name: 'Справка', exact: true }).click()
   const help = page.getByRole('dialog')
@@ -148,10 +148,10 @@ test('Blueprint: help, about and welcome remain available', async ({ page }) => 
   await expect(page.getByRole('dialog')).toContainText('Все мои русификаторы бесплатны')
   await expect(page.getByRole('dialog').getByRole('link', { name: 'Читать меня на Boosty' })).toBeVisible()
   await page.keyboard.press('Escape')
-  await page.locator('.welcome-window').getByRole('heading').click()
-  await page.getByRole('button', { name: 'Закрыть приветствие', exact: true }).click()
-  await expect(page.locator('.welcome-window')).toHaveCount(0)
+  await page.locator('.suggestion-window').getByRole('heading').click()
+  await page.getByRole('button', { name: 'Закрыть предложения', exact: true }).click()
+  await expect(page.locator('.suggestion-window')).toHaveCount(0)
   await page.getByRole('button', { name: 'Пуск', exact: true }).click()
-  await page.locator('.desktop-start-menu').getByRole('button', { name: 'Приветствие', exact: true }).click()
-  await expect(page.locator('.welcome-window')).toBeVisible()
+  await page.locator('.desktop-start-menu').getByRole('button', { name: 'Предложить игру', exact: true }).click()
+  await expect(page.locator('.suggestion-window')).toBeVisible()
 })
