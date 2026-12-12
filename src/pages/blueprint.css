@@ -1,4 +1,5 @@
 .theme-desktop-blueprint {
+  color-scheme: light;
   --accent: #285c8b;
   --surface: #f0f3f3;
   --ink: #283b4b;
@@ -30,6 +31,49 @@
   --retro-shortcut: #e1eaf0;
   --retro-caption: #1c314b99;
 }
+
+.theme-desktop-blueprint[data-theme='dark'] {
+  color-scheme: dark;
+  --accent: #8eb9dc;
+  --surface: #202b37;
+  --ink: #dce5ed;
+  --retro-bg: #111c2a;
+  --retro-ink: #dce5ed;
+  --retro-muted: #a1b1c0;
+  --retro-border: #0b131d;
+  --retro-seam: #435568;
+  --retro-panel: #293746;
+  --retro-input: #1b2734;
+  --retro-toolbar: #243240;
+  --retro-titlebar: #304e68;
+  --retro-welcome-titlebar: #344b60;
+  --retro-title-ink: #eef4fa;
+  --retro-highlight: #516173;
+  --retro-shade: #182532;
+  --retro-shadow: #060d1680;
+  --retro-hover: #30475a;
+  --retro-heading-accent: #8eb9dc;
+  --retro-note: #293b44;
+  --retro-note-ink: #bacbd0;
+  --retro-ready: #95caaa;
+  --retro-beta: #e0c287;
+  --retro-partial: #e0a18b;
+  --retro-folder: #91afbf;
+  --retro-folder-line: #203647;
+  --retro-folder-shade: #658397;
+  --retro-globe: #789e9b;
+  --retro-shortcut: #d4e1ed;
+  --retro-caption: #101b2ac4;
+}
+
+html[data-theme='dark'] { background: #111c2a; }
+.theme-desktop-blueprint[data-theme='dark'] .desktop-shortcut-art { color: #cfdae3; }
+.theme-desktop-blueprint[data-theme='dark'] .desktop-shortcut-art > svg { background: #344655; }
+.theme-desktop-blueprint[data-theme='dark'] .globe-shortcut > svg:first-child { background: radial-gradient(circle, var(--retro-globe) 0 58%, transparent 59%); color: #d0e5e0; }
+.theme-desktop-blueprint[data-theme='dark'] .globe-shortcut > svg:last-child { background: var(--retro-panel); border-color: var(--retro-muted); color: var(--retro-ink); }
+.theme-desktop-blueprint[data-theme='dark'] .support-shortcut > svg { background: transparent; }
+.theme-desktop-blueprint[data-theme='dark'] .download-link:not(.alternate-download) { background: #38678f; }
+.theme-desktop-blueprint[data-theme='dark'] .suggestion-error { color: #f1a08d; }
 
 .desktop-blueprint { background: var(--retro-bg); color: var(--retro-ink); }
 .desktop-blueprint .desktop-wallpaper::after { opacity: .025; }
@@ -171,7 +215,7 @@
 .desktop-blueprint .welcome-kicker,
 .desktop-blueprint .retro-titlebar > span,
 .desktop-blueprint .desktop-wallpaper-label { font-family: 'IBM Plex Mono', monospace; }
-.desktop-blueprint .desktop-wallpaper { background: #263d56; }
+.desktop-blueprint .desktop-wallpaper { background: var(--retro-bg); }
 .desktop-blueprint .desktop-wallpaper::before { content: ''; position: absolute; inset: 22px; border: 1px solid #c7dceb26; }
 .desktop-blueprint .desktop-wallpaper-type {
   font-family: 'IBM Plex Mono', monospace;
