@@ -13,7 +13,7 @@ export function Details({ game, info, onClose }: { game: Game | null; info: 'hel
     document.body.style.overflow = 'hidden'
     return () => { document.body.style.overflow = overflow; previousFocus?.focus() }
   }, [])
-  return <dialog ref={ref} className={`detail-dialog ${game ? '' : 'info-dialog'}${info === 'about' ? ' about-dialog' : ''}`} aria-labelledby={info === 'about' ? undefined : 'dialog-title'} aria-label={info === 'about' ? 'О проекте' : undefined} onCancel={event => { event.preventDefault(); onClose() }} onClick={event => { if (event.target === event.currentTarget) onClose() }}>
+  return <dialog ref={ref} className={`detail-dialog ${game ? '' : 'info-dialog'}${info === 'about' ? ' about-dialog' : ''}`} aria-labelledby={game ? 'dialog-title' : undefined} aria-label={game ? undefined : info === 'help' ? 'Справка' : 'О проекте'} onCancel={event => { event.preventDefault(); onClose() }} onClick={event => { if (event.target === event.currentTarget) onClose() }}>
     <button className="dialog-close" onClick={onClose} aria-label="Закрыть"><X size={21} /></button>
     {game ? <>
       <div className="detail-cover"><img src={asset(game.screenshot)} alt={`Кадр из ${game.title}`} /><span className="detail-cover-caption">KOINEZ / РУССКИЙ ПЕРЕВОД</span></div>
@@ -27,10 +27,12 @@ export function Details({ game, info, onClose }: { game: Game | null; info: 'hel
     </> : info === 'help' ? <div className="info-content">
       <span className="info-symbol"><FolderOpen size={38} /></span>
       <p className="eyebrow">СПРАВКА</p>
-      <h2 id="dialog-title">Всё гениальное просто</h2>
-      <p>Способ установки зависит от игры, он указан в карточке каждого перевода. Русификаторы могут некорректно работать на неподходящих версиях игры</p>
-      <ol className="help-steps"><li><span>01</span><div><h3>Выберите игру</h3><p>Проверьте статус перевода и совместимую версию.</p></div></li><li><span>02</span><div><h3>Скачайте архив</h3><p>По ссылкам вы скачаете мои оригинальные файлы с GitHub.</p></div></li><li><span>03</span><div><h3>Следуйте инструкции</h3><p>Перед заменой сохраните копию оригинальных файлов. Для некоторых игр нужно запустить установщик или выбрать русский язык в настройках.</p></div></li></ol>
-      <div className="detail-note"><Info size={18} /><p>Если после обновления игры перевод пропал, проверьте совместимость в моём репозитории.</p></div>
+      <ol className="help-steps">
+        <li><span>01</span><div><h3>Выбери игру</h3><p>Версия игры, совместимая с переводом, обычно указана в README-файле.</p></div></li>
+        <li><span>02</span><div><h3>Скачайте удобным способом</h3><p>Ссылки на Google Drive есть в гайдах Steam. Также можно скачать с <a href="https://forum.zoneofgames.ru/forum/22-rusifikatory/" target="_blank" rel="noreferrer">форума ZoG</a>.</p></div></li>
+        <li><span>03</span><div><h3>Установите согласно инструкции</h3><p>В 90% случаев установка — просто перенос файлов в папку игры. Стараюсь не добавлять лишние установщики.</p></div></li>
+      </ol>
+      <div className="detail-note"><Info size={18} /><p>Обновления игры в Steam могут откатывать русификатор — в таких случаях его нужно поставить на игру заново.</p></div>
     </div> : <div className="about-content">
       <div className="about-label"><Info size={15} aria-hidden="true" /><span className="eyebrow">О ПРОЕКТЕ</span></div>
       <div className="about-letter">
