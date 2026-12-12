@@ -124,7 +124,6 @@ export function Suggestions({ onOpen }: { onOpen: (game: Game) => void }) {
   }
 
   return <div className="suggestion-content">
-    <p className="suggestion-kicker">СЛЕДУЮЩИЙ ПЕРЕВОД</p>
     <h1>Какую игру<br />перевести?</h1>
     <p className="suggestion-intro">Выберите игру в Steam и предложите её для перевода.</p>
     <div className="suggestion-picker" onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setExpanded(false) }}>
