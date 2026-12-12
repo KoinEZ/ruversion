@@ -1,5 +1,4 @@
 .suggestion-content { padding: 23px 20px 17px; display: grid; gap: 13px; background-image: linear-gradient(#516e8209 1px, transparent 1px), linear-gradient(90deg, #516e8209 1px, transparent 1px); background-size: 18px 18px; }
-.suggestion-kicker { font-family: 'IBM Plex Mono', monospace; font-size: 7px; letter-spacing: 1px; color: var(--retro-muted); }
 .suggestion-content h1 { font-size: 32px; line-height: 1.1; letter-spacing: -1.4px; font-weight: 650; }
 .suggestion-intro { font-size: 10px; line-height: 1.7; color: var(--retro-muted); }
 .suggestion-picker { position: relative; min-width: 0; }
