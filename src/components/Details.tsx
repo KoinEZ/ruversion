@@ -6,6 +6,7 @@ import type { Game } from '../types'
 
 export function Details({ game, info, onClose }: { game: Game | null; info: 'help' | 'about' | null; onClose: () => void }) {
   const ref = useRef<HTMLDialogElement>(null)
+  const installation = game?.installation.length ? game.installation : ['Распакуйте архив.', 'Скопируйте содержимое архива в папку с игрой.']
   useEffect(() => {
     const previousFocus = document.activeElement as HTMLElement | null
     ref.current?.showModal()
@@ -20,7 +21,7 @@ export function Details({ game, info, onClose }: { game: Game | null; info: 'hel
       <div className="detail-content"><div className="detail-eyebrow"><StatusBadge status={game.status} /><span>{game.genre}{game.version ? ` / v${game.version}` : ''}</span></div>
         <h2 id="dialog-title">{game.title}</h2><p className="detail-description">{game.description}</p>
         {game.note && <div className="detail-note"><Info size={18} /><p>{game.note}</p></div>}
-        <section className="detail-install"><h3><FolderOpen size={19} />Установка</h3>{game.installation.length > 0 ? <ol>{game.installation.map(step => <li key={step}>{step}</li>)}</ol> : <p>Подробности ищите в <a href={game.repository + '#readme'} target="_blank" rel="noreferrer">README проекта <ArrowUpRight size={12} /></a> и публикации о переводе.</p>}</section>
+        <section className="detail-install"><h3><FolderOpen size={19} />Установка</h3><ol>{installation.map(step => <li key={step}>{step}</li>)}</ol></section>
         <div className="download-list">{game.downloads.map((download, index) => <a key={download.url} className={`download-link ${index > 0 ? 'alternate-download' : ''}`} href={download.url} target="_blank" rel="noreferrer"><ArrowDownToLine size={20} /><span><strong>{index === 0 ? 'Скачать русификатор' : 'Другой вариант'}</strong><small>{download.label}</small></span><ArrowUpRight size={18} /></a>)}{!game.downloads.length && <a className="download-link" href={game.repository} target="_blank" rel="noreferrer"><Github size={20} /><span><strong>Открыть репозиторий</strong><small>Файлы для скачивания не опубликованы</small></span><ArrowUpRight size={18} /></a>}</div>
         <div className="detail-links"><a href={game.repository} target="_blank" rel="noreferrer"><Github size={15} />Исходная страница<ArrowUpRight size={13} /></a>{game.postUrl && <a href={game.postUrl} target="_blank" rel="noreferrer">Публикация о переводе<ArrowUpRight size={13} /></a>}<a href={`https://store.steampowered.com/app/${game.appId}/`} target="_blank" rel="noreferrer">Игра в Steam<ArrowUpRight size={13} /></a></div>
       </div>
