@@ -87,6 +87,40 @@ test('Blueprint is the only layout, including at old theme addresses and after r
   await expect(page).toHaveURL(/\/$/)
 })
 
+test('Blueprint: persisted dark theme and Steam translation requests', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 })
+  await page.goto('/')
+
+  const theme = page.getByRole('switch', { name: 'Тёмная тема' })
+  await expect(theme).toHaveAttribute('aria-checked', 'false')
+  await theme.click()
+  await expect(theme).toHaveAttribute('aria-checked', 'true')
+  await expect(page.locator('.desktop-wallpaper')).toHaveCSS('background-color', 'rgb(17, 28, 42)')
+  await expect(page.locator('.explorer-files')).toHaveCSS('background-color', 'rgb(27, 39, 52)')
+
+  const requests = page.getByRole('region', { name: 'Запросы на перевод' })
+  const games = [
+    ['Siralim', 362090, 'siralim-icon.jpg'],
+    ['Card City Nights', 271820, 'card-city-nights-icon.jpg'],
+    ['Erannorth Reborn', 1055990, 'erannorth-reborn-icon.jpg'],
+  ] as const
+  await expect(requests.locator('li')).toHaveCount(3)
+  for (const [title, appId, image] of games) {
+    const link = requests.getByRole('link', { name: `${title} — открыть в Steam` })
+    await expect(link).toHaveAttribute('href', `https://store.steampowered.com/app/${appId}/`)
+    await expect(link).toHaveAttribute('target', '_blank')
+    await expect(link.locator('img')).toHaveAttribute('src', `/images/${image}`)
+    await expect(link.locator('img')).toHaveJSProperty('naturalWidth', 32)
+    await expect(link.locator('img')).toHaveCSS('width', '48px')
+  }
+
+  await page.reload()
+  await expect(page.getByRole('switch', { name: 'Тёмная тема' })).toHaveAttribute('aria-checked', 'true')
+  await expect(page.locator('html')).toHaveJSProperty('dataset.theme', 'dark')
+  await page.getByRole('switch', { name: 'Тёмная тема' }).click()
+  await expect(page.locator('.desktop-wallpaper')).toHaveCSS('background-color', 'rgb(38, 61, 86)')
+})
+
 test('Blueprint: all catalogue artwork and download destinations are present', async ({ page }) => {
   await page.goto('/')
   const broken = await page.locator('img').evaluateAll(async images => {
