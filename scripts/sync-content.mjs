@@ -1,6 +1,13 @@
 import { access, mkdir, writeFile } from 'node:fs/promises'
+import { githubDownloads } from './github-downloads.mjs'
 
 const projects = [
+  ['forty-five', '.Forty-Five', 2691350, 'Стратегия', 'ready', 'rc241127', 'Бесплатная карточная игра про ковбоев с картами-патронами и необычным дизайном. Доступен русский перевод.', ['Распакуйте архив в папку игры.', 'Подтвердите замену файлов.'], 'Перевод подготовлен для версии игры rc241127.'],
+  ['spellbound-and-shelved', 'Spellbound & Shelved', 5097840, 'Медитативная', 'ready', '', 'Гномы собирают книги, разбросанные по библиотеке. Спокойное наблюдение за их работой теперь доступно на русском.', ['Откройте подпапку windows в папке Spellbound & Shelved.', 'Скопируйте в неё содержимое архива с заменой файлов.']],
+  ['the-secret-of-tremendous-corporation', 'The Secret of Tremendous Corporation', 380140, 'Приключение', 'ready', '', 'Бесплатный сатирический квест про разработку игр. Русский добавлен отдельным языком через восстановленный лаунчер; в роликах есть русские субтитры.', ['Распакуйте архив в папку игры с заменой файлов, сохранив подпапку portable.', 'В лаунчере игры выберите русский язык.'], 'Русская и английская версии используют отдельные слоты сохранений. Английский прогресс автоматически не переносится в русскую версию.'],
+  ['silence-of-the-sleep', 'Silence of the Sleep', 321870, 'Хоррор', 'ready', '1.1', 'Мрачное приключение с русским текстом. Кириллица работает несмотря на ограничения движка — без транслита.', ['Откройте папку игры через Steam → Свойства → Установленные файлы → Обзор.', 'Скопируйте winmm.dll и dialogue_english.ini из архива рядом с sots.exe, подтвердив замену файлов.'], 'Русификатор 1.1, компактная сборка. Для Steam-версии игры под Windows, Build ID 417364.'],
+  ['deified', 'Deified', 3623530, 'Стратегия', 'ready', '1.0.1a', 'Пошаговый рогалик про поиск проклятых реликвий. Доступен русский перевод игры.', ['Распакуйте архив и скопируйте папку Deified_Data в папку игры с заменой файлов.', 'Запустите игру и выберите «Русский» в настройках языка.'], 'Для версии игры 1.0.1a (Build 26053212), Windows. Русификатор использует слот английского языка en_US.'],
+  ['diaries-of-a-spaceport-janitor', 'Diaries of a Spaceport Janitor', 436500, 'Симулятор', 'ready', '7.6', 'Повседневная жизнь уборщицы инопланетного космопорта. Собирать мусор и разбираться в местных делах теперь проще с русским переводом.', ['Откройте папку игры, в которой находится Diaries_7.6_win_Data.', 'Распакуйте в неё содержимое архива и подтвердите замену файлов.'], 'Для версии игры 7.6 под Windows, Steam.'],
   ['fooles-world', "Foole’s World", 5134970, 'Новелла', 'ready', '', 'Небольшая тест-новелла с приятным визуалом. Теперь и на русском.', ['Распакуйте архив.', 'Скопируйте содержимое в папку игры с заменой файлов.']],
   ['babbdi', 'BABBDI', 2240530, 'Приключение', 'ready', '1.0', 'Затерянный город, странные жители и путь наружу. Сохранена атмосфера оригинала — вместе с его опечатками.', ['Распакуйте архив.', 'Перенесите содержимое в папку с игрой, подтвердив замену файлов.']],
   ['missed-messages', 'missed messages.', 812810, 'Новелла', 'ready', '', 'Тихая история о сообщениях, которые могут изменить всё.', ['Распакуйте архив.', 'Скопируйте содержимое архива в папку с игрой.']],
@@ -19,8 +26,9 @@ const projects = [
   ['out-there-somewhere', 'Out There Somewhere', 263980, 'Платформер', 'ready', '', 'Пазл-платформер с портальной пушкой. Переведены диалоги, интерфейс, меню и обучение на русский.', ['Перенесите ots.swf из архива в папку игры или запустите install.bat.', 'В настройках выберите русский язык.'], 'В нескольких строках используется псевдокириллица из-за ограничений внешнего шрифта.'],
   ['fireside-feelings', 'Fireside Feelings', 3583330, 'Медитативная', 'beta', 'BETA', 'Разговоры у костра на вашем языке. Переведены интерфейс и сообщения игроков; русский текст отправляется на английском.', ['Распакуйте архив в папку, желательно без кириллицы в пути.', 'Запустите install.bat — скрипт найдёт игру.', 'У костра подождите 5–10 секунд, затем нажмите ЛКМ или пробел.', 'Чтобы отключить перевод чата, запустите chat_off.bat рядом с .exe.'], 'Бета-версия. Для чата нужен интернет; скорость и доступность перевода зависят от внешних сервисов.'],
   ['seen', 'Seen', 1069740, 'Платформер', 'partial', '0.7', 'История в мире света и тени. Переведена часть игры; работа приостановлена из-за технических ограничений.', ['Запустите install.bat из архива.', 'Либо перенесите файлы в папку игры → MG3 → Content → Paks с заменой.'], 'Перевод не завершён. Часть текста остаётся на английском.'],
-  ['psycho-sleuth', 'Psycho-Sleuth', 3432860, 'Новелла', 'archive', '1.0', 'Детективная игра в духе Danganronpa. Работа над этой версией завершена.', [], 'Файлов для скачивания в репозитории и релизе сейчас нет. Обновления этой версии не планируются; для лицензионной игры рекомендуются другие переводы.'],
+  ['psycho-sleuth', 'Psycho-Sleuth', 3432860, 'Новелла', 'archive', '0.15', 'Детективная игра в духе Danganronpa. Доступна архивная бета русского перевода v0.15.', [], 'На GitHub доступна бета v0.15. Финальная версия 1.0 опубликована на Boosty; для скачивания нужен вход. Обновления перевода не планируются; для лицензионной игры рекомендуются другие русификаторы.'],
 ]
+const translatedScreenshots = new Set(['forty-five', 'spellbound-and-shelved', 'the-secret-of-tremendous-corporation', 'silence-of-the-sleep', 'deified', 'diaries-of-a-spaceport-janitor'])
 
 await mkdir('public/images', { recursive: true })
 await mkdir('public/fonts', { recursive: true })
@@ -51,10 +59,8 @@ for (let i = 0; i < projects.length; i += 4) {
     const readmeResponse = await fetch(`https://raw.githubusercontent.com/KoinEZ/${slug}/main/README.md`)
     if (!readmeResponse.ok) throw new Error(`README unavailable: ${slug}`)
     const readme = await readmeResponse.text()
-    const downloads = [...readme.matchAll(/\[([^\]]+)\]\(([^)]+\.zip)\)/gi)].map(([, label, href]) => ({
-      label: label.replaceAll('`', ''),
-      url: href.startsWith('https://') ? href : `https://raw.githubusercontent.com/KoinEZ/${slug}/refs/heads/main/${href}`,
-    }))
+    const downloads = await githubDownloads(slug, readme)
+    if (!downloads.length) throw new Error(`Downloads unavailable for ${title}. Existing catalogue preserved.`)
     let image = `/images/${slug}.jpg`
     let screenshot = `/images/${slug}-scene.jpg`
     try {
@@ -68,7 +74,7 @@ for (let i = 0; i < projects.length; i += 4) {
         const result = await response.json()
         const data = result[appId]?.data
         await saveAsset(data?.header_image || `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appId}/header.jpg`, `public${image}`)
-        if (data?.screenshots?.[0]) await saveAsset(data.screenshots[0].path_full, `public${screenshot}`)
+        if (data?.screenshots?.[0] && !translatedScreenshots.has(slug)) await saveAsset(data.screenshots[0].path_full, `public${screenshot}`)
       }
     } catch (error) {
       console.warn(`Artwork: ${slug}: ${error.message}`)
@@ -77,6 +83,9 @@ for (let i = 0; i < projects.length; i += 4) {
     if (slug === 'fooles-world') {
       screenshot = '/images/fooles-world-scene.jpg'
       await saveAsset('https://raw.githubusercontent.com/KoinEZ/fooles-world/main/screenshot.jpg', `public${screenshot}`)
+    }
+    if (translatedScreenshots.has(slug)) {
+      await saveAsset(`https://raw.githubusercontent.com/KoinEZ/${slug}/main/screenshot.jpg`, `public${screenshot}`)
     }
     if (!await exists(`public${screenshot}`)) screenshot = image
     const postUrl = readme.match(/https:\/\/boosty\.to\/koinez\/posts\/[a-z0-9-]+/)?.[0]

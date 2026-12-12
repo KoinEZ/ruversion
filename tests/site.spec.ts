@@ -40,7 +40,7 @@ for (const size of [
     await expect(page.getByText('Пока ничего не нашлось')).toBeVisible()
     await page.getByRole('button', { name: 'Сбросить фильтры', exact: true }).last().click()
     await expect(search).toHaveValue('')
-    await expect(page.locator('.desktop-game')).toHaveCount(19)
+    await expect(page.locator('.desktop-game')).toHaveCount(25)
     expect(errors).toEqual([])
   })
 }
@@ -63,9 +63,8 @@ test('Blueprint: project statuses and original downloads', async ({ page }) => {
   await status.selectOption('archive')
   await expect(page.locator('.desktop-game')).toHaveCount(1)
   await page.locator('.desktop-game').click()
-  await expect(dialog).toContainText('Файлов для скачивания')
-  await expect(dialog.getByRole('link', { name: /Открыть репозиторий/ })).toHaveAttribute('href', 'https://github.com/KoinEZ/psycho-sleuth')
-  await expect(dialog.getByRole('link', { name: /Скачать русификатор/ })).toHaveCount(0)
+  await expect(dialog).toContainText('На GitHub доступна бета v0.15')
+  await expect(dialog.getByRole('link', { name: /Скачать русификатор/ })).toHaveAttribute('href', /raw\.githubusercontent\.com\/KoinEZ\/psycho-sleuth\/.+\/PsychoSleuth_RU_v0\.15\.zip/)
 })
 
 test('Blueprint is the only layout, including at old theme addresses and after reload', async ({ page }) => {
@@ -98,11 +97,32 @@ test('Blueprint: all catalogue artwork and download destinations are present', a
     return images.filter(image => !image.naturalWidth).map(image => image.src)
   })
   expect(broken).toEqual([])
-  await expect(page.locator('.desktop-game')).toHaveCount(19)
+  await expect(page.locator('.desktop-game')).toHaveCount(25)
   for (const title of ['Alice Nation', 'The Letter']) {
     await page.getByRole('searchbox').fill(title)
     await page.locator('.desktop-game').click()
     await expect(page.getByRole('dialog').locator('.download-link')).toHaveCount(2)
+    await page.keyboard.press('Escape')
+  }
+})
+
+test('Blueprint: new Boosty translations link to release files and show installation requirements', async ({ page }) => {
+  await page.goto('/')
+  const games = [
+    ['.Forty-Five', 'forty-five', 'Forty-Five_RU.zip', 'rc241127'],
+    ['Spellbound & Shelved', 'spellbound-and-shelved', 'SpellboundShelved_RU.zip', 'подпапку windows'],
+    ['The Secret of Tremendous Corporation', 'the-secret-of-tremendous-corporation', 'TSoTC_RU.zip', 'отдельные слоты сохранений'],
+    ['Silence of the Sleep', 'silence-of-the-sleep', 'Silence_of_the_Sleep_RU.zip', 'Build ID 417364'],
+    ['Deified', 'deified', 'Deified_RU.zip', 'Build 26053212'],
+    ['Diaries of a Spaceport Janitor', 'diaries-of-a-spaceport-janitor', 'Diaries_of_a_Spaceport_Janitor_RU.zip', 'Diaries_7.6_win_Data'],
+  ]
+  for (const [title, slug, filename, requirement] of games) {
+    await page.getByRole('searchbox', { name: 'Поиск игры' }).fill(title)
+    await expect(page.locator('.desktop-game')).toHaveCount(1)
+    await page.locator('.desktop-game').click()
+    const dialog = page.getByRole('dialog')
+    await expect(dialog.getByRole('link', { name: /Скачать русификатор/ })).toHaveAttribute('href', `https://github.com/KoinEZ/${slug}/releases/download/translation/${filename}`)
+    await expect(dialog).toContainText(requirement)
     await page.keyboard.press('Escape')
   }
 })

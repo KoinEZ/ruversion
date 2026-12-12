@@ -66,7 +66,7 @@ test('Steam suggestions API with real D1 SQLite', async t => {
   await t.test('cross-origin requests, spam fields and translated games are rejected', async () => {
     assert.equal((await call('suggestions', { method: 'POST', headers: { Origin: 'https://untrusted.example' } })).status, 403)
     assert.equal((await post({ appId: 367520, website: 'spam' })).status, 400)
-    assert.equal((await post({ appId: 2240530 })).status, 409)
+    for (const game of JSON.parse(projects)) assert.equal((await post({ appId: game.appId })).status, 409, game.title)
     assert.equal((await post({ appId: '367520' })).status, 400)
   })
   await t.test('daily rate limit is enforced in SQLite without storing raw IPs', async () => {

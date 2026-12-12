@@ -1,5 +1,149 @@
 [
   {
+    "slug": "forty-five",
+    "title": ".Forty-Five",
+    "appId": 2691350,
+    "genre": "Стратегия",
+    "status": "ready",
+    "version": "rc241127",
+    "description": "Бесплатная карточная игра про ковбоев с картами-патронами и необычным дизайном. Доступен русский перевод.",
+    "installation": [
+      "Распакуйте архив в папку игры.",
+      "Подтвердите замену файлов."
+    ],
+    "note": "Перевод подготовлен для версии игры rc241127.",
+    "downloads": [
+      {
+        "label": "Forty-Five_RU.zip",
+        "url": "https://github.com/KoinEZ/forty-five/releases/download/translation/Forty-Five_RU.zip"
+      }
+    ],
+    "image": "/images/forty-five.jpg",
+    "screenshot": "/images/forty-five-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/b8c8e75d-6e35-48fa-bc5a-8fb4e378abea",
+    "repository": "https://github.com/KoinEZ/forty-five"
+  },
+  {
+    "slug": "spellbound-and-shelved",
+    "title": "Spellbound & Shelved",
+    "appId": 5097840,
+    "genre": "Медитативная",
+    "status": "ready",
+    "version": "",
+    "description": "Гномы собирают книги, разбросанные по библиотеке. Спокойное наблюдение за их работой теперь доступно на русском.",
+    "installation": [
+      "Откройте подпапку windows в папке Spellbound & Shelved.",
+      "Скопируйте в неё содержимое архива с заменой файлов."
+    ],
+    "note": "",
+    "downloads": [
+      {
+        "label": "SpellboundShelved_RU.zip",
+        "url": "https://github.com/KoinEZ/spellbound-and-shelved/releases/download/translation/SpellboundShelved_RU.zip"
+      }
+    ],
+    "image": "/images/spellbound-and-shelved.jpg",
+    "screenshot": "/images/spellbound-and-shelved-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/9b465acd-e9d7-4641-b46f-88029ad9a23a",
+    "repository": "https://github.com/KoinEZ/spellbound-and-shelved"
+  },
+  {
+    "slug": "the-secret-of-tremendous-corporation",
+    "title": "The Secret of Tremendous Corporation",
+    "appId": 380140,
+    "genre": "Приключение",
+    "status": "ready",
+    "version": "",
+    "description": "Бесплатный сатирический квест про разработку игр. Русский добавлен отдельным языком через восстановленный лаунчер; в роликах есть русские субтитры.",
+    "installation": [
+      "Распакуйте архив в папку игры с заменой файлов, сохранив подпапку portable.",
+      "В лаунчере игры выберите русский язык."
+    ],
+    "note": "Русская и английская версии используют отдельные слоты сохранений. Английский прогресс автоматически не переносится в русскую версию.",
+    "downloads": [
+      {
+        "label": "TSoTC_RU.zip",
+        "url": "https://github.com/KoinEZ/the-secret-of-tremendous-corporation/releases/download/translation/TSoTC_RU.zip"
+      }
+    ],
+    "image": "/images/the-secret-of-tremendous-corporation.jpg",
+    "screenshot": "/images/the-secret-of-tremendous-corporation-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/42d1a7ac-269f-47df-90fc-db6c094e06c3",
+    "repository": "https://github.com/KoinEZ/the-secret-of-tremendous-corporation"
+  },
+  {
+    "slug": "silence-of-the-sleep",
+    "title": "Silence of the Sleep",
+    "appId": 321870,
+    "genre": "Хоррор",
+    "status": "ready",
+    "version": "1.1",
+    "description": "Мрачное приключение с русским текстом. Кириллица работает несмотря на ограничения движка — без транслита.",
+    "installation": [
+      "Откройте папку игры через Steam → Свойства → Установленные файлы → Обзор.",
+      "Скопируйте winmm.dll и dialogue_english.ini из архива рядом с sots.exe, подтвердив замену файлов."
+    ],
+    "note": "Русификатор 1.1, компактная сборка. Для Steam-версии игры под Windows, Build ID 417364.",
+    "downloads": [
+      {
+        "label": "Silence_of_the_Sleep_RU.zip",
+        "url": "https://github.com/KoinEZ/silence-of-the-sleep/releases/download/translation/Silence_of_the_Sleep_RU.zip"
+      }
+    ],
+    "image": "/images/silence-of-the-sleep.jpg",
+    "screenshot": "/images/silence-of-the-sleep-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/4b52e319-d4f5-4904-8332-429365708948",
+    "repository": "https://github.com/KoinEZ/silence-of-the-sleep"
+  },
+  {
+    "slug": "deified",
+    "title": "Deified",
+    "appId": 3623530,
+    "genre": "Стратегия",
+    "status": "ready",
+    "version": "1.0.1a",
+    "description": "Пошаговый рогалик про поиск проклятых реликвий. Доступен русский перевод игры.",
+    "installation": [
+      "Распакуйте архив и скопируйте папку Deified_Data в папку игры с заменой файлов.",
+      "Запустите игру и выберите «Русский» в настройках языка."
+    ],
+    "note": "Для версии игры 1.0.1a (Build 26053212), Windows. Русификатор использует слот английского языка en_US.",
+    "downloads": [
+      {
+        "label": "Deified_RU.zip",
+        "url": "https://github.com/KoinEZ/deified/releases/download/translation/Deified_RU.zip"
+      }
+    ],
+    "image": "/images/deified.jpg",
+    "screenshot": "/images/deified-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/8b592e76-cb92-441e-ae50-dd297e2e3442",
+    "repository": "https://github.com/KoinEZ/deified"
+  },
+  {
+    "slug": "diaries-of-a-spaceport-janitor",
+    "title": "Diaries of a Spaceport Janitor",
+    "appId": 436500,
+    "genre": "Симулятор",
+    "status": "ready",
+    "version": "7.6",
+    "description": "Повседневная жизнь уборщицы инопланетного космопорта. Собирать мусор и разбираться в местных делах теперь проще с русским переводом.",
+    "installation": [
+      "Откройте папку игры, в которой находится Diaries_7.6_win_Data.",
+      "Распакуйте в неё содержимое архива и подтвердите замену файлов."
+    ],
+    "note": "Для версии игры 7.6 под Windows, Steam.",
+    "downloads": [
+      {
+        "label": "Diaries_of_a_Spaceport_Janitor_RU.zip",
+        "url": "https://github.com/KoinEZ/diaries-of-a-spaceport-janitor/releases/download/translation/Diaries_of_a_Spaceport_Janitor_RU.zip"
+      }
+    ],
+    "image": "/images/diaries-of-a-spaceport-janitor.jpg",
+    "screenshot": "/images/diaries-of-a-spaceport-janitor-scene.jpg",
+    "postUrl": "https://boosty.to/koinez/posts/5727d17c-03d1-4fde-b52f-fc63bc645222",
+    "repository": "https://github.com/KoinEZ/diaries-of-a-spaceport-janitor"
+  },
+  {
     "slug": "fooles-world",
     "title": "Foole’s World",
     "appId": 5134970,
@@ -432,11 +576,16 @@
     "appId": 3432860,
     "genre": "Новелла",
     "status": "archive",
-    "version": "1.0",
-    "description": "Детективная игра в духе Danganronpa. Работа над этой версией завершена.",
+    "version": "0.15",
+    "description": "Детективная игра в духе Danganronpa. Доступна архивная бета русского перевода v0.15.",
     "installation": [],
-    "note": "Файлов для скачивания в репозитории и релизе сейчас нет. Обновления этой версии не планируются; для лицензионной игры рекомендуются другие переводы.",
-    "downloads": [],
+    "note": "На GitHub доступна бета v0.15. Финальная версия 1.0 опубликована на Boosty; для скачивания нужен вход. Обновления перевода не планируются; для лицензионной игры рекомендуются другие русификаторы.",
+    "downloads": [
+      {
+        "label": "Архивная бета v0.15 — PsychoSleuth_RU_v0.15.zip",
+        "url": "https://raw.githubusercontent.com/KoinEZ/psycho-sleuth/%D0%A0%D1%83%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80/PsychoSleuth_RU_v0.15.zip"
+      }
+    ],
     "image": "/images/psycho-sleuth.jpg",
     "screenshot": "/images/psycho-sleuth-scene.jpg",
     "postUrl": "https://boosty.to/koinez/posts/d0bbf242-0fe3-4900-84a4-22d7549aebc5",
