@@ -41,6 +41,5 @@
   .desktop-blueprint .desktop-workspace { display: flex; flex-direction: column; align-items: stretch; gap: 26px; padding: 142px 15px 220px; min-height: 1290px; }
   .desktop-blueprint .suggestion-window { position: relative; top: auto; left: auto; margin: 0 auto; width: min(326px, 100%); }
   .desktop-blueprint .explorer-window, .desktop-blueprint .explorer-window.maximized { position: relative; inset: auto; width: 100%; }
-  .desktop-blueprint .desktop-postit { top: auto; bottom: 35px; right: 8%; }
 }
 @media (max-width: 580px) { .desktop-blueprint .desktop-workspace { padding: 127px 10px 220px; } }
