@@ -19,8 +19,6 @@
   --retro-shadow: #101f3266;
   --retro-hover: #e2ecf0;
   --retro-heading-accent: #285c8b;
-  --retro-note: #dce3df;
-  --retro-note-ink: #4e6370;
   --retro-ready: #4e715b;
   --retro-beta: #896f3e;
   --retro-partial: #9a6552;
@@ -53,8 +51,6 @@
   --retro-shadow: #060d1680;
   --retro-hover: #30475a;
   --retro-heading-accent: #8eb9dc;
-  --retro-note: #293b44;
-  --retro-note-ink: #bacbd0;
   --retro-ready: #95caaa;
   --retro-beta: #e0c287;
   --retro-partial: #e0a18b;
@@ -185,21 +181,6 @@ html[data-theme='dark'] { background: #111c2a; }
 .desktop-blueprint .explorer-list-heading { background: var(--retro-panel); border-color: var(--retro-seam); }
 .desktop-blueprint .list-view .desktop-game { border-color: var(--retro-seam); }
 .desktop-blueprint .list-view .desktop-game-genre { color: var(--retro-muted); }
-.desktop-blueprint .desktop-postit {
-  background: var(--retro-note);
-  box-shadow: 2px 3px 0 var(--retro-shadow);
-  background-image: linear-gradient(var(--retro-note-ink), var(--retro-note-ink));
-  background-size: 32px 2px;
-  background-position: 17px 11px;
-  background-repeat: no-repeat;
-}
-.desktop-blueprint .postit-tape { background: color-mix(in srgb, var(--retro-highlight) 55%, transparent); }
-.desktop-blueprint .desktop-postit > svg,
-.desktop-blueprint .desktop-postit > p,
-.desktop-blueprint .desktop-postit > p > strong,
-.desktop-blueprint .desktop-postit > span:last-child { color: var(--retro-note-ink); }
-.desktop-blueprint .desktop-postit > p { font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-style: normal; line-height: 1.95; }
-.desktop-blueprint .desktop-postit > span:last-child { font-family: 'IBM Plex Mono', monospace; font-size: 7px; }
 .desktop-blueprint .desktop-restore { color: var(--retro-shortcut); }
 .desktop-blueprint .desktop-taskbar { background: var(--retro-panel); border-color: var(--retro-highlight); box-shadow: 0 -1px 0 var(--retro-border); }
 .desktop-blueprint .taskbar-separator { border-left-color: var(--retro-shade); border-right-color: var(--retro-highlight); }
@@ -259,6 +240,5 @@ html[data-theme='dark'] { background: #111c2a; }
   .desktop-blueprint .desktop-wallpaper-type { font-size: 52px; }
 }
 @media (max-width: 580px) {
-  .desktop-blueprint .desktop-postit > p { font-size: 8px; }
   .desktop-blueprint .desktop-wallpaper-label { max-width: 190px; }
 }

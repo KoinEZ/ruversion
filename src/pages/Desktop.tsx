@@ -1,5 +1,5 @@
 import { useRef, useState, useEffect, type PointerEvent } from 'react'
-import { ArrowUpRight, LayoutGrid, List, Minus, Square, X, ChevronRight, ChevronUp, FolderOpen, Globe2, BookOpen, HandCoins, Pin, Volume2, Search, Info, Gamepad2, Moon, Sun, Languages } from 'lucide-react'
+import { ArrowUpRight, LayoutGrid, List, Minus, Square, X, ChevronRight, ChevronUp, FolderOpen, Globe2, BookOpen, HandCoins, Volume2, Search, Info, Gamepad2, Moon, Sun, Languages } from 'lucide-react'
 import { asset, statusLabels, countByStatus } from '../data'
 import { useCatalog } from '../hooks'
 import { EmptyState } from '../components/Shared'
@@ -115,7 +115,6 @@ export default function Desktop({ onOpen, onInfo, theme, onToggleTheme }: PagePr
         </div>
         <div className={`explorer-files ${listView ? 'list-view' : ''}`}>{listView && <div className="explorer-list-heading"><span>Имя</span><span>Тип</span><span>Статус</span></div>}{catalog.filtered.map(game => <button className="desktop-game" key={game.slug} onClick={() => onOpen(game)}><div className="desktop-game-thumbnail"><img loading="lazy" src={asset(game.image)} alt="" /><span>RU</span></div><span className="desktop-game-name">{game.title}</span><span className="desktop-game-genre">{game.genre}</span><span className={`desktop-file-status file-${game.status}`}><i />{statusLabels[game.status]}</span></button>)}{!catalog.filtered.length && <EmptyState onReset={catalog.reset} />}</div>
         <div className="explorer-statusbar"><span>{catalog.filtered.length} объектов</span><span><i />{countByStatus('ready')} готовых переводов</span><span>0 ₽<span className="resize-grip" /></span></div></section>}
-      <div className="desktop-postit"><span className="postit-tape" /><Pin size={18} /><p>Переводы игр.<br />Открытый архив.<br /><strong>Без регистрации.</strong></p><span>KOINEZ / EN → RU</span></div>
       {!showArchive && <button className="desktop-restore" onClick={openArchive}><PixelFolder />Архив свёрнут. Открыть?</button>}
     </main>
     {startMenu && <><button className="desktop-menu-backdrop" aria-label="Закрыть меню Пуск" onClick={() => setStartMenu(false)} /><div className="desktop-start-menu"><div className="start-menu-brand">ПереводыОС<span>671</span></div><div><button onClick={openArchive}><FolderOpen size={19} />Мои переводы<ChevronRight size={14} /></button><button onClick={openSuggestions}><Gamepad2 size={19} />Предложить игру</button><button onClick={openRequests}><Languages size={19} />Запросы на перевод</button><button onClick={() => { onInfo('help'); setStartMenu(false) }}><BookOpen size={19} />Справка</button><button onClick={() => { onInfo('about'); setStartMenu(false) }}><Info size={19} />О системе</button><a href="https://github.com/KoinEZ" target="_blank" rel="noreferrer"><Globe2 size={19} />GitHub<ArrowUpRight size={14} /></a></div></div></>}
