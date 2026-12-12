@@ -82,7 +82,7 @@ test('Blueprint is the only layout, including at old theme addresses and after r
   }
   await page.reload()
   await expect(page.locator('.desktop-blueprint')).toBeVisible()
-  await expect(page).toHaveTitle('RUversion - Русификаторы для игр')
+  await expect(page).toHaveTitle('RuVersion - Русификаторы для игр (KoinEZ)')
   await page.getByRole('link', { name: '✳ ПереводыОС 671' }).click()
   await expect(page).toHaveURL(/\/$/)
 })
